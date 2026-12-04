@@ -12,6 +12,7 @@ import numpy as np
 import pandas as pd
 
 from src.technical.indicators import analyze
+from src.analysis.laplace_tail import estimate_terminal_target_probability
 
 
 SCHEMA_VERSION = "1.0.0"
@@ -223,6 +224,7 @@ def build_opportunity(
         "score_raw": None,
         "score_adjusted": None,
         "score_components": {},
+        "laplace_terminal_target": None,
         "missing_evidence": [],
         "risk_flags": [],
     }
@@ -266,6 +268,24 @@ def build_opportunity(
         result["status"] = "watchlist"
         result["risk_flags"].append("no_valid_structural_stop_or_target")
         return result
+
+    # Estimate a 4-hour terminal-close tail from completed hourly candles only.
+    # This remains informational until separately calibrated; it never changes
+    # the score, status, stop, target, or position size.
+    hourly_close = hourly["Close"].astype(float)
+    horizon_returns = np.log(hourly_close / hourly_close.shift(4)).replace([np.inf, -np.inf], np.nan).dropna()
+    laplace = estimate_terminal_target_probability(
+        horizon_returns.iloc[-500:], entry, target, direction, min_samples=100
+    )
+    result["laplace_terminal_target"] = {
+        **laplace,
+        "status": laplace["status"],
+        "metric": "probability_4h_close_beyond_target",
+        "forecast_horizon_bars": 4,
+        "base_timeframe": "1h",
+        "calibrated": False,
+        "use_in_ranking": False,
+    }
     reward = target - entry if direction == "bullish" else entry - target
     gross_rr = reward / risk if reward > 0 else None
     result["targets"] = [{"price": target, "allocation_pct": 100, "basis": "nearest_confirmed_4h_swing"}]

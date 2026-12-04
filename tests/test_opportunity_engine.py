@@ -5,6 +5,41 @@ import numpy as np
 import pandas as pd
 
 from src.analysis.opportunity_engine import resample_completed_4h, completed_hourly_candles, rank_opportunities, build_opportunity, calculate_net_rr
+from src.analysis.laplace_tail import fit_laplace, laplace_upper_tail, estimate_terminal_target_probability
+
+
+class LaplaceTailTests(unittest.TestCase):
+    def test_fit_uses_median_and_mean_absolute_deviation(self):
+        fitted = fit_laplace([-2, -1, 0, 1, 2], min_samples=5)
+        self.assertEqual(fitted["status"], "ok")
+        self.assertEqual(fitted["mu"], 0.0)
+        self.assertEqual(fitted["b"], 1.2)
+
+    def test_fit_does_not_estimate_with_insufficient_history(self):
+        fitted = fit_laplace([0.01, -0.01], min_samples=3)
+        self.assertEqual(fitted["status"], "insufficient_history")
+        self.assertIsNone(fitted["b"])
+
+    def test_upper_tail_covers_both_sides_of_location(self):
+        self.assertAlmostEqual(laplace_upper_tail(1.0, 0.0, 1.0), 0.5 * np.exp(-1.0))
+        self.assertAlmostEqual(laplace_upper_tail(-1.0, 0.0, 1.0), 1.0 - 0.5 * np.exp(-1.0))
+
+    def test_terminal_target_probability_supports_bearish_direction(self):
+        returns = np.tile(np.array([-0.02, -0.01, 0.0, 0.01, 0.02]), 30)
+        result = estimate_terminal_target_probability(
+            returns, entry=100.0, target=95.0, direction="bearish", min_samples=100
+        )
+        self.assertEqual(result["status"], "ok")
+        self.assertGreater(result["probability"], 0.0)
+        self.assertLess(result["probability"], 1.0)
+        self.assertAlmostEqual(result["threshold"], abs(np.log(95.0 / 100.0)))
+
+    def test_terminal_probability_rejects_target_on_wrong_side(self):
+        result = estimate_terminal_target_probability(
+            [0.01] * 100, entry=100.0, target=105.0, direction="bearish"
+        )
+        self.assertEqual(result["status"], "target_not_in_trade_direction")
+        self.assertIsNone(result["probability"])
 
 
 class MultiTimeframeDataTests(unittest.TestCase):
@@ -138,6 +173,9 @@ class OpportunityRankingTests(unittest.TestCase):
             self.assertIsNone(result["net_rr"])
             self.assertNotEqual(result["status"], "active")
             self.assertIn("instrument_specific_round_trip_cost_not_configured", result["missing_evidence"])
+            self.assertEqual(result["laplace_terminal_target"]["metric"], "probability_4h_close_beyond_target")
+            self.assertFalse(result["laplace_terminal_target"]["calibrated"])
+            self.assertFalse(result["laplace_terminal_target"]["use_in_ranking"])
 
     def test_ranking_never_fills_ten_with_watchlist_or_conditional(self):
         rows = [
