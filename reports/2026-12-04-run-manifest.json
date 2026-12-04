@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "6974de68cd5c9503a457",
-  "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
-  "generated_at_utc": "2026-12-04T13:39:46.738943+00:00",
+  "run_id": "98df399a92c110bfb94e",
+  "analysis_cutoff_utc": "2026-12-04T13:45:05.183695+00:00",
+  "generated_at_utc": "2026-12-04T13:47:56.538512+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -19,207 +19,513 @@
       "EURUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GBPUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "AUDUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "NZDUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USDJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USDCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USDCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "EURGBP": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "EURJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "EURCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "EURCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "EURAUD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "EURNZD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GBPJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GBPCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GBPCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GBPAUD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GBPNZD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "AUDJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "AUDNZD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "AUDCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "AUDCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "NZDJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "NZDCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "NZDCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "CADJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "CADCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "CHFJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "XAUUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00"
+        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "XAGUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00"
+        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "WTI": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00"
+        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "BRENT": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00"
+        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "BTCUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance",
+          "CohenD/fin-data-mcp",
+          "OKX"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available",
+          "OKX via fin-data-mcp": "error"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "ETHUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00"
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "sources_checked": [
+          "Yahoo Finance",
+          "CohenD/fin-data-mcp",
+          "OKX"
+        ],
+        "provider_status": {
+          "Yahoo Finance": "available",
+          "OKX via fin-data-mcp": "error"
+        },
+        "source_candidates": 1,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USD_IRR": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       },
       "GOLD_18K_IRR": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USDT_IRR": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USD_IRR_FREE": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       },
       "USD_IRT_FREE": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       },
       "BTC_IRT": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       },
       "ETH_IRT": {
         "provider": "not_configured",
         "status": "unavailable",
-        "market_timestamp": "—"
+        "market_timestamp": "—",
+        "sources_checked": [],
+        "provider_status": {},
+        "source_candidates": null,
+        "mcp_quote_proxy_crosscheck": null
       }
     },
     "global_calendar": "available",
@@ -236,8 +542,8 @@
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "3c035b43fdbf10bcfbd8c734c3071da9c1ada1a6c3bd3b7af2b0cbf45e69b188",
-  "opportunities_json_sha256": "4ae922d4d8e40e75d34d581d9014a2abe4ab6da6dbae9c6dd837378c87ada030",
+  "report_sha256": "5d97672617efa545ab8d79db523e4c56120550b8da0d45b1e1b0348bf8c79c9a",
+  "opportunities_json_sha256": "ee5f3cfe04e282bf46904c06526369099150ff0a96f479be37b2f169bedd55f1",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
