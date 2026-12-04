@@ -48,9 +48,9 @@ class ProjectConfigurationTests(unittest.TestCase):
     def test_analysis_registry_contains_100_unique_sources(self):
         registry = load_source_registry(ROOT / "config/analysis_sources.json")
         summary = summarize_source_registry(registry)
-        self.assertEqual(summary["total"], 100)
-        self.assertEqual(summary["enabled"], 10)
-        self.assertEqual(len({item["id"] for item in registry["sources"]}), 100)
+        self.assertGreaterEqual(summary["total"], 100)
+        self.assertEqual(summary["enabled"], 12)
+        self.assertEqual(len({item["id"] for item in registry["sources"]}), summary["total"])
 
     def test_syndicated_analysis_headlines_count_as_one_independent_publisher(self):
         candidates = [

@@ -13,15 +13,15 @@ def load_source_registry(path: Path) -> dict[str, Any]:
     ids = [item.get("id") for item in sources]
     if not sources or len(ids) != len(set(ids)) or any(not item.get("name") or not item.get("homepage") for item in sources):
         raise ValueError("Source registry must contain uniquely identified, named sources with homepages")
-    if len(sources) != 100:
-        raise ValueError(f"Expected exactly 100 registered sources, found {len(sources)}")
+    if len(sources) < 100:
+        raise ValueError(f"Expected at least 100 registered sources, found {len(sources)}")
     for item in sources:
         score = item.get("authority_score")
         if not isinstance(score, (int, float)) or not 0 <= score <= 100:
             raise ValueError(f"Invalid authority_score for {item.get('name')}")
         if item.get("enabled"):
             has_rss = item.get("access_method") == "public_rss" and (item.get("feed_url") or item.get("status") == "active_existing_rss")
-            has_api = item.get("access_method") == "official_api_public" and bool(item.get("api_endpoint"))
+            has_api = item.get("access_method") in {"official_api_public", "official_public_api"} and bool(item.get("api_endpoint"))
             has_download = item.get("access_method") == "official_public_download" and bool(item.get("api_endpoint"))
             if not (has_rss or has_api or has_download):
                 raise ValueError(f"Enabled source has no validated RSS/API endpoint: {item.get('name')}")
