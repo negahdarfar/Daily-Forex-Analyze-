@@ -1,0 +1,243 @@
+{
+  "manifest_schema_version": "1.0.0",
+  "run_id": "498111457fc0e69050a1",
+  "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+  "generated_at_utc": "2026-12-04T13:28:40.716000+00:00",
+  "python_version": "3.11.18",
+  "config_sha256": {
+    "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
+    "settings.json": "0db3a17abb05eaf948426f8a351c334f8aa066958eb386fa86fc6e53c32c3b39",
+    "ranking.json": "d17adee153c5bec749dde43567ea501816843d1902b2666f39fb2e1a9beafb07",
+    "risk.json": "7df2be1de64db1c114ef168c9e37bd0c20a766956d332e9ae9ac1f2bd8edefe4",
+    "markets.json": "6755226abc6bd4fe3ec0991d0263f41c178b0a99b50d53118b699785a135efb0",
+    "backtest.json": "ec9fb57c022f706586875643bd72ea70692732b1024cece8b6704df0badb3d00",
+    "analysis_sources.json": "b36dad341384093dcfc7aaccb59b947b8989ff7fb4da6a6e2f8f9fb75ae134f1",
+    "news_sources.json": "3883fc6a9c72beb7da28aac5b42b0a53c15976e948149dba390ac6991eb2b513"
+  },
+  "source_statuses": {
+    "market_assets": {
+      "EURUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "GBPUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "AUDUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "NZDUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "USDJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "USDCHF": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "USDCAD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "EURGBP": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "EURJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "EURCHF": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "EURCAD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "EURAUD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "EURNZD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "GBPJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "GBPCHF": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "GBPCAD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "GBPAUD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "GBPNZD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "AUDJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "AUDNZD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "AUDCAD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "AUDCHF": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "NZDJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "NZDCAD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "NZDCHF": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "CADJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "CADCHF": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "CHFJPY": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "XAUUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T05:00:00+00:00"
+      },
+      "XAGUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T05:00:00+00:00"
+      },
+      "WTI": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T05:00:00+00:00"
+      },
+      "BRENT": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T05:00:00+00:00"
+      },
+      "BTCUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "ETHUSD": {
+        "provider": "Yahoo Finance",
+        "status": "available",
+        "market_timestamp": "2026-12-04T00:00:00+00:00"
+      },
+      "USD_IRR": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      },
+      "GOLD_18K_IRR": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      },
+      "USDT_IRR": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      },
+      "USD_IRR_FREE": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      },
+      "USD_IRT_FREE": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      },
+      "BTC_IRT": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      },
+      "ETH_IRT": {
+        "provider": "not_configured",
+        "status": "unavailable",
+        "market_timestamp": "—"
+      }
+    },
+    "global_calendar": "available",
+    "BIS_policy_rates": "available",
+    "ECB_reference_crosscheck": "available"
+  },
+  "counts": {
+    "market_assets": 41,
+    "available_assets": 34,
+    "news_items": 61,
+    "analysis_candidates": 6,
+    "ranked_fx_pairs": 10,
+    "verified_expert_symbols": 0
+  },
+  "backtest_status": "awaiting_timestamped_signal_records",
+  "paper_trading_status": "forward_paper_validation_not_yet_run",
+  "report_sha256": "8536e775450da389620eac387b4a28f1d495b1a498f962858575edd5e9c7635f",
+  "opportunities_json_sha256": "9cf76487a95884b38336a40e15ae9af40ec1ef9ea3d484dd91b4d99b967a41bb",
+  "secret_values_included": false,
+  "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
+}
