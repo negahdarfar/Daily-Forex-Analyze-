@@ -243,9 +243,9 @@ def fetch_asset_history(
             "sources_checked": checked, "reason": reasons or "No valid provider returned data.",
         }
 
-    selected = dict(max(candidates, key=lambda item: pd.Timestamp(item.get("market_timestamp")).timestamp()))
+    selected = dict(max(candidates, key=_candidate_timestamp))
     selected["sources_checked"] = list(dict.fromkeys(checked))
-    selected["source_selection"] = "freshest_valid_timestamp"
+    selected["source_selection"] = "freshest_available_timestamp"
     selected["source_status"] = {
         item.get("provider", "source"): item.get("status", "unknown")
         for item in ([yahoo] + ([central] if central is not None else []) + ([mcp_crypto] if mcp_crypto is not None else []) + ([binance] if binance else []))
