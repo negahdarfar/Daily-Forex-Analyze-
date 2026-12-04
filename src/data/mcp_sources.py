@@ -25,6 +25,14 @@ _BARS = {
 _CACHE: dict[tuple[str, str, int], tuple[float, dict[str, Any]]] = {}
 
 
+def _exception_detail(exc: BaseException) -> str:
+    """Unwrap Python 3.11 exception groups so provider failures remain actionable."""
+    if isinstance(exc, BaseExceptionGroup):
+        nested = " | ".join(_exception_detail(item) for item in exc.exceptions)
+        return nested or type(exc).__name__
+    return f"{type(exc).__name__}: {exc}"
+
+
 def _decode_tool_result(result: Any) -> Any:
     structured = getattr(result, "structuredContent", None)
     if isinstance(structured, (dict, list)):
@@ -185,7 +193,7 @@ def fetch_mcp_crypto_history(
             "symbol": symbol,
             "status": "error",
             "provider": "OKX via fin-data-mcp",
-            "reason": f"{type(exc).__name__}: {exc}",
+            "reason": _exception_detail(exc)[:400],
             "collected_at": datetime.now(timezone.utc).isoformat(),
             "sources_checked": ["CohenD/fin-data-mcp", "OKX"],
         }
