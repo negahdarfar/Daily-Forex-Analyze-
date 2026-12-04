@@ -162,7 +162,10 @@ class FxRankerTests(unittest.TestCase):
         confirmed = rank_fx_pairs(
             [row("EURUSD")],
             directional_evidence={"EURUSD": {
-                "net_bias": 0.8, "bullish_publishers": 2, "bearish_publishers": 0
+                "net_bias": 0.8, "verified_analyst_publishers": 2,
+                "verified_trade_sample_size": 30,
+                "performance_verification_status": "independently_verified",
+                "verified_expectancy_r": 0.2, "verified_profit_factor": 1.4,
             }},
         )["opportunities"][0]
         self.assertEqual(confirmed["expert_publishers"], 2)
