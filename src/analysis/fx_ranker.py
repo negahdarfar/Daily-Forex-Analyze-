@@ -126,20 +126,34 @@ def rank_fx_pairs(
             fundamental_status = "policy_rate_carry_and_90d_change_proxy"
         calendar_score = None
         calendar_status = "currency_calendar_not_covered"
-        covered_currencies = set(
-            economic_calendar.get("covered_currencies")
-            or economic_calendar.get("scope")
-            or []
-        )
+        covered_currencies = {
+            str(code).upper() for code in (
+                economic_calendar.get("covered_currencies")
+                or economic_calendar.get("scope")
+                or []
+            )
+        }
         pair_currencies = {base, quote}
-        if pair_currencies.issubset(covered_currencies) and economic_calendar.get("status") == "available":
+        calendar_state = str(economic_calendar.get("status") or "unavailable").lower()
+        if calendar_state == "stale":
+            calendar_status = (
+                "stale_us_calendar_unknown" if "USD" in pair_currencies
+                else "stale_calendar_unknown"
+            )
+        elif calendar_state != "available":
+            calendar_status = (
+                "us_calendar_unavailable_unknown" if "USD" in pair_currencies
+                else "calendar_unavailable_unknown"
+            )
+        else:
+            covered_pair_currencies = pair_currencies & covered_currencies
             now = datetime.now(timezone.utc)
             before = float(policy.get("event_blackout_minutes_before", 30))
             after = float(policy.get("event_blackout_minutes_after", 30))
             near_high, near_medium = [], []
             for event in economic_calendar.get("events", []):
                 event_currency = str(event.get("currency") or event.get("currency_scope") or "").upper()
-                if event_currency not in pair_currencies:
+                if event_currency not in covered_pair_currencies:
                     continue
                 if str(event.get("status", "")).lower() in {"cancelled", "canceled"}:
                     continue
@@ -155,18 +169,27 @@ def rank_fx_pairs(
                         (near_high if impact == "high" else near_medium).append(event)
                 except (TypeError, ValueError):
                     continue
-            calendar_score = 0.0 if near_high else (50.0 if near_medium else 100.0)
-            calendar_status = (
-                "high_impact_pair_currency_blackout" if near_high
-                else "medium_impact_pair_currency_caution" if near_medium
-                else "covered_pair_currencies_no_near_scheduled_release"
-            )
-        elif economic_calendar.get("status") == "stale":
-            calendar_status = "stale_calendar_unknown"
-        elif economic_calendar.get("status") != "available":
-            calendar_status = "calendar_unavailable_unknown"
-        else:
-            calendar_status = "partial_pair_currency_coverage_unknown"
+
+            if near_high:
+                calendar_score = 0.0
+                has_us_event = any(
+                    str(event.get("currency") or event.get("currency_scope") or "").upper() == "USD"
+                    for event in near_high
+                )
+                calendar_status = (
+                    "high_impact_us_event_blackout" if has_us_event
+                    else "high_impact_pair_currency_blackout"
+                )
+            elif near_medium:
+                calendar_score = 50.0
+                calendar_status = "medium_impact_pair_currency_caution"
+            elif pair_currencies.issubset(covered_currencies):
+                calendar_score = 100.0
+                calendar_status = "covered_pair_currencies_no_near_scheduled_release"
+            elif "USD" not in pair_currencies:
+                calendar_status = "non_us_currency_calendar_not_covered"
+            else:
+                calendar_status = "partial_pair_currency_coverage_unknown"
         candidate = candidate_by_symbol.get(symbol, {})
         timeframe_analyses = candidate.get("timeframes", {})
         required_timeframes = ("1d", "4h", "1h")
