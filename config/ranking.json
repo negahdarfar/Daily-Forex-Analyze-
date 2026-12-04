@@ -2,6 +2,7 @@
   "schema_version": "1.0.0",
   "max_opportunities": 10,
   "minimum_net_rr": 2,
+  "laplace_probability_weight": 10,
   "weights": {
     "technical": 25,
     "net_rr": 20,
@@ -11,7 +12,7 @@
     "independent_evidence": 10,
     "liquidity": 5
   },
-  "score_interpretation": "Rule-based ranking score, not a win probability.",
+  "score_interpretation": "Rule-based ranking score, not a win probability. A 10% experimental Laplace terminal-target probability component is included when sufficient completed return history is available; it is not yet calibrated.",
   "missing_data_policy": "null_and_renormalize_available_components; hard gates still block active status.",
   "correlation_threshold": 0.85,
   "correlation_penalty_points": 10,

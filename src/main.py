@@ -101,6 +101,7 @@ def main() -> None:
     settings["ranking"].update({
         "max_top_setups": min(10, int(ranking_policy.get("max_opportunities", 10))),
         "minimum_net_rr": float(ranking_policy.get("minimum_net_rr", 2.0)),
+        "laplace_probability_weight": float(ranking_policy.get("laplace_probability_weight", 10.0)),
         "weights": ranking_policy.get("weights", settings["ranking"].get("weights", {})),
     })
     settings["risk"].update({

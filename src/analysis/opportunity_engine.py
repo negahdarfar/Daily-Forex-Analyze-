@@ -127,6 +127,43 @@ def calculate_net_rr(direction: str, entry: float, stop: float, target: float, r
     }
 
 
+def _weighted_score(
+    components: dict[str, Any],
+    base_weights: dict[str, Any],
+    laplace_weight_pct: float = 10.0,
+) -> tuple[float | None, list[str], dict[str, float]]:
+    """Score available components, assigning Laplace a configured share of total weight."""
+    available = {
+        key: float(value)
+        for key, value in components.items()
+        if isinstance(value, (int, float)) and np.isfinite(value)
+    }
+    weights = {
+        key: float(value)
+        for key, value in base_weights.items()
+        if isinstance(value, (int, float)) and np.isfinite(value) and value > 0
+    }
+    base_total = sum(weights.values())
+    if base_total <= 0:
+        return None, [], {}
+
+    laplace_share = float(np.clip(laplace_weight_pct, 0.0, 100.0)) / 100.0
+    effective_weights = {
+        key: value / base_total * (1.0 - laplace_share)
+        for key, value in weights.items()
+    }
+    effective_weights["laplace_probability"] = laplace_share
+    effective_available = {
+        key: value for key, value in available.items()
+        if effective_weights.get(key, 0.0) > 0
+    }
+    denominator = sum(effective_weights[key] for key in effective_available)
+    if denominator <= 0:
+        return None, [], effective_weights
+    score = sum(effective_available[key] * effective_weights[key] for key in effective_available) / denominator
+    return round(float(score), 2), sorted(effective_available), effective_weights
+
+
 def _setup_signal(hourly: pd.DataFrame, direction: str, atr: float) -> str | None:
     if len(hourly) < 30 or atr is None or not np.isfinite(atr) or atr <= 0:
         return None
@@ -284,7 +321,8 @@ def build_opportunity(
         "forecast_horizon_bars": 4,
         "base_timeframe": "1h",
         "calibrated": False,
-        "use_in_ranking": False,
+        "use_in_ranking": True,
+        "ranking_weight_pct": float(settings.get("ranking", {}).get("laplace_probability_weight", 10.0)),
     }
     reward = target - entry if direction == "bullish" else entry - target
     gross_rr = reward / risk if reward > 0 else None
@@ -328,15 +366,22 @@ def build_opportunity(
         "data_quality": evidence.get("data_quality_score"),
         "independent_evidence": evidence.get("independent_evidence_score"),
         "liquidity": evidence.get("liquidity_score"),
+        "laplace_probability": (
+            float(result["laplace_terminal_target"]["probability"]) * 100.0
+            if isinstance(result.get("laplace_terminal_target"), dict)
+            and isinstance(result["laplace_terminal_target"].get("probability"), (int, float))
+            else None
+        ),
     }
-    available = {key: float(value) for key, value in components.items() if isinstance(value, (int, float))}
-    denom = sum(float(weights[key]) for key in available)
-    raw = sum(available[key] * float(weights[key]) for key in available) / denom if denom else None
+    score, coverage, effective_weights = _weighted_score(
+        components, weights, ranking.get("laplace_probability_weight", 10.0)
+    )
     result["score_components"] = components
-    result["score_raw"] = round(raw, 2) if raw is not None else None
+    result["score_weights_effective"] = effective_weights
+    result["score_raw"] = score
     result["score_adjusted"] = result["score_raw"]
-    result["score_coverage"] = sorted(available)
-    result["score_method"] = "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active"
+    result["score_coverage"] = coverage
+    result["score_method"] = "weighted_available_components_renormalized; Laplace terminal-target probability has configured experimental weight; score is not a win probability; incomplete coverage cannot be active"
     return result
 
 

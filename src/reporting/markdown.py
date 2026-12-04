@@ -408,24 +408,27 @@ def render_report(results: list[dict], settings: dict, local_now: datetime, news
     lines += [
         "", "## حداکثر ۱۰ فرصت واجد شرایط — تأیید ۱D / ۴H / ۱H", "",
         "فقط وضعیت active در جدول رتبه‌بندی می‌شود. فرصت‌های conditional و watchlist جدا می‌مانند؛ کمتر از ۱۰ مورد نتیجه معتبر است.",
+        "احتمال لاپلاسِ ستون آخر با وزن آزمایشی ۱۰٪ در امتیاز خام اثر دارد؛ این احتمال کالیبره نشده و فقط شانس بسته‌شدن ۴ساعته در آن‌سوی هدف را تخمین می‌زند.",
         f"تعداد فرصت فعال: {opportunity_ranking.get('count', 0)} | مشروط: {opportunity_ranking.get('conditional_count', 0)} | پایش: {opportunity_ranking.get('watchlist_count', 0)} | غیرقابل رتبه‌بندی: {opportunity_ranking.get('unrankable_count', 0)}",
         f"بررسی همبستگی: {opportunity_ranking.get('correlation_checked_count', 0)} مورد | داده همبستگی ناکافی: {opportunity_ranking.get('correlation_unavailable_count', 0)} | مجموع جریمه تنوع: {opportunity_ranking.get('total_diversification_penalty_points', 0)} امتیاز",
-        "", "| رتبه | نماد | جهت | ستاپ | ورود | حد ضرر | هدف | R/R خالص | امتیاز خام | امتیاز تعدیل‌شده | بیشینه همبستگی |", "|---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|"
+        "", "| رتبه | نماد | جهت | ستاپ | ورود | حد ضرر | هدف | R/R خالص | احتمال لاپلاس هدف | امتیاز خام | امتیاز تعدیل‌شده | بیشینه همبستگی |", "|---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"
     ]
     ranked = opportunity_ranking.get("opportunities", [])
     if ranked:
         for item in ranked:
             target = item.get("targets", [{}])[0].get("price") if item.get("targets") else None
             entry = item.get("entry_trigger", {}).get("close")
+            laplace = item.get("laplace_terminal_target", {}).get("probability") if isinstance(item.get("laplace_terminal_target"), dict) else None
             fmt = lambda value: f"{value:.6f}" if isinstance(value, (int, float)) else "—"
+            fmt_pct = lambda value: f"{value * 100:.1f}%" if isinstance(value, (int, float)) else "—"
             lines.append(
                 f"| {item.get('rank')} | {item.get('symbol')} | {item.get('direction')} | "
                 f"{item.get('setup_type')} | {fmt(entry)} | {fmt(item.get('stop_loss'))} | "
-                f"{fmt(target)} | {fmt(item.get('net_rr'))} | {fmt(item.get('score_raw'))} | "
+                f"{fmt(target)} | {fmt(item.get('net_rr'))} | {fmt_pct(laplace)} | {fmt(item.get('score_raw'))} | "
                 f"{fmt(item.get('score_adjusted'))} | {fmt(item.get('max_abs_correlation_to_higher_ranked'))} |"
             )
     else:
-        lines.append("| — | در این اجرا فرصت فعالِ دارای داده، هزینه و شواهد کافی تأیید نشد | — | — | — | — | — | — | — | — | — |")
+        lines.append("| — | در این اجرا فرصت فعالِ دارای داده، هزینه و شواهد کافی تأیید نشد | — | — | — | — | — | — | — | — | — | — |")
     conditional = [item for item in opportunity_candidates if item.get("status") == "conditional"]
     watchlist = [item for item in opportunity_candidates if item.get("status") == "watchlist"]
     if conditional:

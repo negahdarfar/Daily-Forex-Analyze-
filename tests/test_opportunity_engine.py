@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-from src.analysis.opportunity_engine import resample_completed_4h, completed_hourly_candles, rank_opportunities, build_opportunity, calculate_net_rr
+from src.analysis.opportunity_engine import resample_completed_4h, completed_hourly_candles, rank_opportunities, build_opportunity, calculate_net_rr, _weighted_score
 from src.analysis.laplace_tail import fit_laplace, laplace_upper_tail, estimate_terminal_target_probability
 
 
@@ -40,6 +40,24 @@ class LaplaceTailTests(unittest.TestCase):
         )
         self.assertEqual(result["status"], "target_not_in_trade_direction")
         self.assertIsNone(result["probability"])
+
+    def test_laplace_probability_changes_ranking_score_at_configured_weight(self):
+        score, coverage, weights = _weighted_score(
+            {"technical": 80.0, "laplace_probability": 100.0},
+            {"technical": 100.0},
+            laplace_weight_pct=10.0,
+        )
+        self.assertEqual(score, 82.0)
+        self.assertEqual(coverage, ["laplace_probability", "technical"])
+        self.assertEqual(weights["laplace_probability"], 0.1)
+
+    def test_unavailable_laplace_output_does_not_change_base_score(self):
+        score, _, _ = _weighted_score(
+            {"technical": 80.0, "laplace_probability": None},
+            {"technical": 100.0},
+            laplace_weight_pct=10.0,
+        )
+        self.assertEqual(score, 80.0)
 
 
 class MultiTimeframeDataTests(unittest.TestCase):
@@ -175,7 +193,8 @@ class OpportunityRankingTests(unittest.TestCase):
             self.assertIn("instrument_specific_round_trip_cost_not_configured", result["missing_evidence"])
             self.assertEqual(result["laplace_terminal_target"]["metric"], "probability_4h_close_beyond_target")
             self.assertFalse(result["laplace_terminal_target"]["calibrated"])
-            self.assertFalse(result["laplace_terminal_target"]["use_in_ranking"])
+            self.assertTrue(result["laplace_terminal_target"]["use_in_ranking"])
+            self.assertIn("laplace_probability", result["score_components"])
 
     def test_ranking_never_fills_ten_with_watchlist_or_conditional(self):
         rows = [
