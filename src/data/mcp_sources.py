@@ -137,7 +137,18 @@ def fetch_mcp_crypto_history(
     """Fetch public OKX OHLC through MCP; disabled unless explicitly enabled."""
     if os.getenv("KOROUSH_FIN_DATA_MCP_ENABLED", "false").strip().lower() not in {"1", "true", "yes"}:
         return None
-    if shutil.which("npx") is None:
+    entrypoint = os.getenv("KOROUSH_FIN_DATA_MCP_ENTRYPOINT", "").strip()
+    require_local = os.getenv("KOROUSH_FIN_DATA_MCP_REQUIRE_LOCAL_ENTRYPOINT", "false").strip().lower() in {"1", "true", "yes"}
+    if (require_local and not entrypoint) or (entrypoint and not os.path.isfile(entrypoint)):
+        return {
+            "symbol": symbol, "status": "unavailable",
+            "provider": "OKX via fin-data-mcp",
+            "reason": "The pinned local MCP server entrypoint is missing; using other configured sources.",
+            "collected_at": datetime.now(timezone.utc).isoformat(),
+            "sources_checked": ["CohenD/fin-data-mcp", "OKX"],
+        }
+    command, _ = _mcp_server_command()
+    if shutil.which(command) is None:
         return None
     bar = _BARS.get(interval)
     if bar is None:
