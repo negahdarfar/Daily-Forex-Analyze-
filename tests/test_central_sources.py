@@ -117,6 +117,21 @@ class CentralSourceTests(unittest.TestCase):
 
 
 class MCPMarketDataTests(unittest.TestCase):
+    def test_mcp_structured_content_data_wrapper_is_unwrapped(self):
+        from types import SimpleNamespace
+        from src.data.mcp_sources import _decode_tool_result
+        payload = [["ts", "open", "high", "low", "close", "volume", "v", "q", "1"]]
+        self.assertEqual(
+            _decode_tool_result(SimpleNamespace(structuredContent={"data": payload})),
+            payload,
+        )
+        self.assertEqual(
+            _decode_tool_result(SimpleNamespace(
+                content=[SimpleNamespace(text='{"data": [["row"]]}')]
+            )),
+            [["row"]],
+        )
+
     def test_mcp_candle_limit_stays_below_text_response_cap(self):
         from src.data.mcp_sources import _bounded_candle_limit
         self.assertEqual(_bounded_candle_limit(300), 100)

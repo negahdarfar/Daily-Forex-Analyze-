@@ -39,10 +39,17 @@ def _exception_detail(exc: BaseException) -> str:
     return f"{type(exc).__name__}: {exc}"
 
 
+def _unwrap_tool_payload(value: Any) -> Any:
+    """Unwrap the MCP server's structuredContent wrapper for array results."""
+    if isinstance(value, dict) and isinstance(value.get("data"), list):
+        return value["data"]
+    return value
+
+
 def _decode_tool_result(result: Any) -> Any:
     structured = getattr(result, "structuredContent", None)
     if isinstance(structured, (dict, list)):
-        return structured
+        return _unwrap_tool_payload(structured)
     content = getattr(result, "content", None) or []
     previews: list[str] = []
     for item in content:
@@ -56,7 +63,7 @@ def _decode_tool_result(result: Any) -> Any:
             if "[truncated " in compact.lower():
                 raise ValueError("MCP server truncated the tool result at its character limit")
             try:
-                return json.loads(text)
+                return _unwrap_tool_payload(json.loads(text))
             except json.JSONDecodeError:
                 continue
     detail = f"; response: {previews[0]}" if previews else ""
