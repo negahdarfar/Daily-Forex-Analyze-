@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "c2146548e9245671851f",
-  "analysis_cutoff_utc": "2026-12-04T13:51:33.141021+00:00",
-  "generated_at_utc": "2026-12-04T13:54:26.692394+00:00",
+  "run_id": "2cc41af76c1f22514999",
+  "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+  "generated_at_utc": "2026-12-04T14:00:41.811039+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -31,16 +31,14 @@
         "mcp_status_detail": null
       },
       "GBPUSD": {
-        "provider": "Yahoo Finance",
-        "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "provider": "multi-source",
+        "status": "unavailable",
+        "market_timestamp": "—",
         "sources_checked": [
           "Yahoo Finance"
         ],
-        "provider_status": {
-          "Yahoo Finance": "available"
-        },
-        "source_candidates": 1,
+        "provider_status": {},
+        "source_candidates": null,
         "mcp_quote_proxy_crosscheck": null,
         "mcp_status_detail": null
       },
@@ -481,7 +479,7 @@
         "mcp_quote_proxy_crosscheck": null,
         "mcp_status_detail": {
           "status": "error",
-          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"
+          "reason": "ValueError: MCP tool returned no structured JSON content"
         }
       },
       "ETHUSD": {
@@ -501,7 +499,7 @@
         "mcp_quote_proxy_crosscheck": null,
         "mcp_status_detail": {
           "status": "error",
-          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"
+          "reason": "ValueError: MCP tool returned no structured JSON content"
         }
       },
       "USD_IRR": {
@@ -581,7 +579,7 @@
   },
   "counts": {
     "market_assets": 41,
-    "available_assets": 34,
+    "available_assets": 33,
     "news_items": 61,
     "analysis_candidates": 8,
     "ranked_fx_pairs": 10,
@@ -589,8 +587,8 @@
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "8e41fb3e4dc27e4e322a1d89e46826bd41bddc50265d79c4df2fdb7c6dbbe96d",
-  "opportunities_json_sha256": "f01b11532be3b836bc87193b8181bfc9ad6fb4014403e80838c2dbb12025fbba",
+  "report_sha256": "71c45f427ba86e041438e1f3a5d44a921e7c286e3b8579332e01291459335a18",
+  "opportunities_json_sha256": "99757a23a5e7a5b408d69662a036cca47316255024c8d2bcc8f5d1aabef95e48",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
