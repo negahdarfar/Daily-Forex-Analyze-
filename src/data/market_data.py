@@ -215,10 +215,19 @@ def fetch_asset_history(
                     mcp_quote_proxy_crosscheck = mcp_crypto
                 else:
                     candidates.append(mcp_crypto)
-        binance = fetch_binance_history(asset["symbol"], interval=interval)
-        checked.append("Binance public API")
-        if binance.get("status") == "available":
-            candidates.append(binance)
+        quote_currency = str(asset.get("quote_currency") or "").upper()
+        # Binance spot symbols are USDT-quoted. Never substitute them for an
+        # explicitly USD-quoted instrument; that would silently mix currencies.
+        is_usdt_quote = quote_currency == "USDT" or (
+            not quote_currency and asset["symbol"] in BINANCE_SYMBOLS
+        )
+        if is_usdt_quote and asset["symbol"] in BINANCE_SYMBOLS:
+            binance = fetch_binance_history(asset["symbol"], interval=interval)
+            checked.append("Binance public API")
+            if binance.get("status") == "available":
+                candidates.append(binance)
+        else:
+            binance = None
     else:
         binance = None
 
