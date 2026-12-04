@@ -23,6 +23,12 @@ _BARS = {
     "12h": "12H", "1d": "1D", "1w": "1W", "1mo": "1M",
 }
 _CACHE: dict[tuple[str, str, int], tuple[float, dict[str, Any]]] = {}
+_MAX_TOOL_CANDLES = 100
+
+
+def _bounded_candle_limit(limit: int) -> int:
+    """Stay below fin-data-mcp's 25k text-response limit."""
+    return min(max(int(limit), 2), _MAX_TOOL_CANDLES)
 
 
 def _exception_detail(exc: BaseException) -> str:
@@ -47,6 +53,8 @@ def _decode_tool_result(result: Any) -> Any:
                 previews.append(compact[:240])
             if compact.lower().startswith("error:"):
                 raise ValueError(f"MCP tool returned an error: {compact[:240]}")
+            if "[truncated " in compact.lower():
+                raise ValueError("MCP server truncated the tool result at its character limit")
             try:
                 return json.loads(text)
             except json.JSONDecodeError:
@@ -139,7 +147,7 @@ async def _call_crypto_candles(inst_id: str, bar: str, limit: int) -> Any:
             await session.initialize()
             result = await session.call_tool(
                 "crypto_candles",
-                {"instId": inst_id, "bar": bar, "limit": min(max(int(limit), 2), 300)},
+                {"instId": inst_id, "bar": bar, "limit": _bounded_candle_limit(limit)},
             )
             if getattr(result, "isError", False):
                 raise RuntimeError("fin-data-mcp crypto_candles returned an MCP error")
@@ -177,7 +185,7 @@ def fetch_mcp_crypto_history(
         inst_id = inst_id[:-4] + "-USDT"
     if not inst_id.endswith("-USDT"):
         return None
-    cache_key = (inst_id, bar, min(max(int(limit), 2), 300))
+    cache_key = (inst_id, bar, _bounded_candle_limit(limit))
     now = time.monotonic()
     cached = _CACHE.get(cache_key)
     if cached and now < cached[0]:

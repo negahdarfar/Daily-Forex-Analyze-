@@ -117,6 +117,21 @@ class CentralSourceTests(unittest.TestCase):
 
 
 class MCPMarketDataTests(unittest.TestCase):
+    def test_mcp_candle_limit_stays_below_text_response_cap(self):
+        from src.data.mcp_sources import _bounded_candle_limit
+        self.assertEqual(_bounded_candle_limit(300), 100)
+        self.assertEqual(_bounded_candle_limit(50), 50)
+        self.assertEqual(_bounded_candle_limit(0), 2)
+
+    def test_mcp_truncated_text_response_is_reported_without_echoing_market_data(self):
+        from types import SimpleNamespace
+        from src.data.mcp_sources import _decode_tool_result
+        result = SimpleNamespace(content=[SimpleNamespace(
+            text='[ ["row data"] ] …[truncated 1000 characters]'
+        )])
+        with self.assertRaisesRegex(ValueError, "truncated the tool result"):
+            _decode_tool_result(result)
+
     def test_mcp_non_json_error_content_is_preserved_in_bounded_exception(self):
         from types import SimpleNamespace
         from src.data.mcp_sources import _decode_tool_result
