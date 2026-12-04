@@ -101,13 +101,22 @@ def normalize_okx_candles(
     }
 
 
+def _mcp_server_command() -> tuple[str, list[str]]:
+    """Use a locally built, pinned server in CI; retain the upstream npx fallback."""
+    entrypoint = os.getenv("KOROUSH_FIN_DATA_MCP_ENTRYPOINT", "").strip()
+    if entrypoint:
+        return "node", [entrypoint]
+    return "npx", ["--yes", "github:CohenD/fin-data-mcp"]
+
+
 async def _call_crypto_candles(inst_id: str, bar: str, limit: int) -> Any:
     from mcp import ClientSession, StdioServerParameters
     from mcp.client.stdio import stdio_client
 
+    command, args = _mcp_server_command()
     params = StdioServerParameters(
-        command="npx",
-        args=["--yes", "github:CohenD/fin-data-mcp#b4060af854e8ea4292156c675a1de9718893d5cb"],
+        command=command,
+        args=args,
         env={**os.environ, "NO_COLOR": "1"},
     )
     async with stdio_client(params) as (read_stream, write_stream):
@@ -128,7 +137,18 @@ def fetch_mcp_crypto_history(
     """Fetch public OKX OHLC through MCP; disabled unless explicitly enabled."""
     if os.getenv("KOROUSH_FIN_DATA_MCP_ENABLED", "false").strip().lower() not in {"1", "true", "yes"}:
         return None
-    if shutil.which("npx") is None:
+    entrypoint = os.getenv("KOROUSH_FIN_DATA_MCP_ENTRYPOINT", "").strip()
+    require_local = os.getenv("KOROUSH_FIN_DATA_MCP_REQUIRE_LOCAL_ENTRYPOINT", "false").strip().lower() in {"1", "true", "yes"}
+    if (require_local and not entrypoint) or (entrypoint and not os.path.isfile(entrypoint)):
+        return {
+            "symbol": symbol, "status": "unavailable",
+            "provider": "OKX via fin-data-mcp",
+            "reason": "The pinned local MCP server entrypoint is missing; using other configured sources.",
+            "collected_at": datetime.now(timezone.utc).isoformat(),
+            "sources_checked": ["CohenD/fin-data-mcp", "OKX"],
+        }
+    command, _ = _mcp_server_command()
+    if shutil.which(command) is None:
         return None
     bar = _BARS.get(interval)
     if bar is None:

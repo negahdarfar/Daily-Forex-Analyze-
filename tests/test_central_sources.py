@@ -139,6 +139,22 @@ class MCPMarketDataTests(unittest.TestCase):
             self.assertIsNone(mcp_sources.fetch_mcp_crypto_history("BTCUSDT", "1d"))
             call.assert_not_called()
 
+    def test_mcp_server_prefers_pinned_local_entrypoint(self):
+        from src.data import mcp_sources
+        with patch.dict(os.environ, {"KOROUSH_FIN_DATA_MCP_ENTRYPOINT": "/tmp/fin-data-mcp/dist/index.js"}):
+            self.assertEqual(
+                mcp_sources._mcp_server_command(),
+                ("node", ["/tmp/fin-data-mcp/dist/index.js"]),
+            )
+
+    def test_mcp_server_fallback_uses_upstream_documented_npx_command(self):
+        from src.data import mcp_sources
+        with patch.dict(os.environ, {"KOROUSH_FIN_DATA_MCP_ENTRYPOINT": ""}):
+            self.assertEqual(
+                mcp_sources._mcp_server_command(),
+                ("npx", ["--yes", "github:CohenD/fin-data-mcp"]),
+            )
+
     def test_mcp_crypto_symbol_normalization_and_interval_allowlist(self):
         from src.data import mcp_sources
         with patch.dict(os.environ, {"KOROUSH_FIN_DATA_MCP_ENABLED": "true"}), \
