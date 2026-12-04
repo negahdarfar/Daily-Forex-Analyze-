@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "run_id": "2cc41af76c1f22514999",
-  "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-  "generated_at_utc": "2026-12-04T14:00:41.653483+00:00",
+  "run_id": "b53e58110739d7085bab",
+  "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+  "generated_at_utc": "2026-12-04T14:06:46.803186+00:00",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
     "settings.json": "0db3a17abb05eaf948426f8a351c334f8aa066958eb386fa86fc6e53c32c3b39",
@@ -15,12 +15,12 @@
   },
   "ranking": {
     "schema_version": "1.0.0",
-    "ranked_at_utc": "2026-12-04T14:00:41.651397+00:00",
+    "ranked_at_utc": "2026-12-04T14:06:46.801341+00:00",
     "count": 0,
     "opportunities": [],
-    "conditional_count": 4,
-    "watchlist_count": 29,
-    "unrankable_count": 8,
+    "conditional_count": 7,
+    "watchlist_count": 27,
+    "unrankable_count": 7,
     "correlation_checked_count": 0,
     "correlation_unavailable_count": 0,
     "total_diversification_penalty_points": 0.0,
@@ -28,20 +28,20 @@
   },
   "fx_ranking": {
     "schema_version": "1.0.0",
-    "generated_at_utc": "2026-12-04T14:00:41.651346+00:00",
+    "generated_at_utc": "2026-12-04T14:06:46.801288+00:00",
     "ranking_type": "FX research shortlist; not an entry signal",
     "requested_max_pairs": 10,
     "ranked_count": 10,
-    "eligible_directional_pairs": 23,
+    "eligible_directional_pairs": 24,
     "opportunities": [
       {
         "symbol": "USDCHF",
         "direction": "bullish",
-        "score": 79.42,
+        "score": 77.16,
         "consensus": {
           "status": "available",
           "direction": "bullish",
-          "score": 72.96,
+          "score": 72.99,
           "coverage_pct": 100.0,
           "conflict_ratio": 0.0,
           "domains": {
@@ -63,7 +63,7 @@
             },
             "currency_strength": {
               "status": "included",
-              "score": 60.82,
+              "score": 60.89,
               "weight": 1.0,
               "direction": null,
               "source": "current-run relative FX closes",
@@ -79,14 +79,14 @@
         "score_coverage_pct": 71.0,
         "score_components": {
           "technical": 68.8,
-          "mtf_confluence": 82.18666666666667,
+          "mtf_confluence": 60.72,
           "fundamental": 89.26544728477735,
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
-          "currency_strength": 60.82,
+          "currency_strength": 60.89,
           "market_structure": 90.0
         },
         "available_components": [
@@ -107,7 +107,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 0.8483499884605408,
         "rsi": 67.01076004685225,
         "adx": 21.17874250587492,
@@ -119,93 +119,9 @@
         "rank": 1
       },
       {
-        "symbol": "USDJPY",
-        "direction": "bullish",
-        "score": 74.72,
-        "consensus": {
-          "status": "available",
-          "direction": "bullish",
-          "score": 65.34,
-          "coverage_pct": 100.0,
-          "conflict_ratio": 0.0,
-          "domains": {
-            "technical": {
-              "status": "included",
-              "score": 64.0,
-              "weight": 1.0,
-              "direction": null,
-              "source": "current-run technical analysis",
-              "as_of": null
-            },
-            "macro": {
-              "status": "included",
-              "score": 78.11,
-              "weight": 1.0,
-              "direction": null,
-              "source": "Bank for International Settlements (BIS)",
-              "as_of": null
-            },
-            "currency_strength": {
-              "status": "included",
-              "score": 53.91,
-              "weight": 1.0,
-              "direction": null,
-              "source": "current-run relative FX closes",
-              "as_of": null
-            }
-          },
-          "score_type": "pair_aligned_evidence_index_not_probability",
-          "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
-          "pair_direction": "bullish",
-          "alignment_status": "strong_alignment"
-        },
-        "score_type": "provisional_evidence_weighted_shortlist_not_probability",
-        "score_coverage_pct": 71.0,
-        "score_components": {
-          "technical": 64.0,
-          "mtf_confluence": 81.16,
-          "fundamental": 78.1094650759241,
-          "cot_positioning": null,
-          "news": null,
-          "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
-          "calendar_risk": 100.0,
-          "currency_strength": 53.905,
-          "market_structure": 90.0
-        },
-        "available_components": [
-          "calendar_risk",
-          "currency_strength",
-          "data_freshness",
-          "fundamental",
-          "market_structure",
-          "mtf_confluence",
-          "technical"
-        ],
-        "missing_evidence": [
-          "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
-          "paired_currency_cot_positioning",
-          "directional_currency_news",
-          "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
-          "two_or_more_independent_named_forex_analysts"
-        ],
-        "expert_publishers": 0,
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
-        "price": 160.5780029296875,
-        "rsi": 66.09494864217106,
-        "adx": 12.414959176761355,
-        "atr_pct": 0.566,
-        "confluence": "technical_only_or_insufficient_confirmation",
-        "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
-        "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
-        "execution_status": "not_trade_qualified",
-        "rank": 2
-      },
-      {
         "symbol": "NZDCAD",
         "direction": "bearish",
-        "score": 73.67,
+        "score": 75.13,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -247,12 +163,12 @@
         "score_coverage_pct": 84.0,
         "score_components": {
           "technical": 52.0,
-          "mtf_confluence": 78.89333333333333,
+          "mtf_confluence": 81.04,
           "fundamental": 100.0,
           "cot_positioning": 55.75,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
           "currency_strength": 54.644999999999996,
           "market_structure": 90.0
@@ -275,7 +191,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 0.7726600170135498,
         "rsi": 23.596203577473673,
         "adx": 25.713343780086166,
@@ -284,16 +200,16 @@
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
-        "rank": 3
+        "rank": 2
       },
       {
         "symbol": "GBPNZD",
         "direction": "bullish",
-        "score": 73.63,
+        "score": 74.38,
         "consensus": {
           "status": "available",
           "direction": "bullish",
-          "score": 65.64,
+          "score": 65.26,
           "coverage_pct": 100.0,
           "conflict_ratio": 0.0,
           "domains": {
@@ -315,7 +231,7 @@
             },
             "currency_strength": {
               "status": "included",
-              "score": 51.22,
+              "score": 50.08,
               "weight": 1.0,
               "direction": null,
               "source": "current-run relative FX closes",
@@ -331,14 +247,14 @@
         "score_coverage_pct": 84.0,
         "score_components": {
           "technical": 45.7,
-          "mtf_confluence": 85.46666666666667,
+          "mtf_confluence": 83.4,
           "fundamental": 100.0,
           "cot_positioning": 59.275,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
-          "currency_strength": 51.215,
+          "currency_strength": 50.075,
           "market_structure": 90.0
         },
         "available_components": [
@@ -359,7 +275,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 2.39667010307312,
         "rsi": 57.21685279885793,
         "adx": 20.636571987776726,
@@ -368,96 +284,12 @@
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
-        "rank": 4
-      },
-      {
-        "symbol": "NZDUSD",
-        "direction": "bearish",
-        "score": 73.05,
-        "consensus": {
-          "status": "available",
-          "direction": "bearish",
-          "score": 68.87,
-          "coverage_pct": 100.0,
-          "conflict_ratio": 0.0,
-          "domains": {
-            "technical": {
-              "status": "included",
-              "score": 46.8,
-              "weight": 1.0,
-              "direction": null,
-              "source": "current-run technical analysis",
-              "as_of": null
-            },
-            "macro": {
-              "status": "included",
-              "score": 100.0,
-              "weight": 1.0,
-              "direction": null,
-              "source": "Bank for International Settlements (BIS)",
-              "as_of": null
-            },
-            "currency_strength": {
-              "status": "included",
-              "score": 59.81,
-              "weight": 1.0,
-              "direction": null,
-              "source": "current-run relative FX closes",
-              "as_of": null
-            }
-          },
-          "score_type": "pair_aligned_evidence_index_not_probability",
-          "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
-          "pair_direction": "bearish",
-          "alignment_status": "strong_alignment"
-        },
-        "score_type": "provisional_evidence_weighted_shortlist_not_probability",
-        "score_coverage_pct": 71.0,
-        "score_components": {
-          "technical": 46.8,
-          "mtf_confluence": 79.26666666666667,
-          "fundamental": 100.0,
-          "cot_positioning": null,
-          "news": null,
-          "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
-          "calendar_risk": 100.0,
-          "currency_strength": 59.81,
-          "market_structure": 60.0
-        },
-        "available_components": [
-          "calendar_risk",
-          "currency_strength",
-          "data_freshness",
-          "fundamental",
-          "market_structure",
-          "mtf_confluence",
-          "technical"
-        ],
-        "missing_evidence": [
-          "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
-          "paired_currency_cot_positioning",
-          "directional_currency_news",
-          "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
-          "two_or_more_independent_named_forex_analysts"
-        ],
-        "expert_publishers": 0,
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
-        "price": 0.5430915951728821,
-        "rsi": 31.796977833154315,
-        "adx": 41.975794235119906,
-        "atr_pct": 0.817,
-        "confluence": "technical_only_or_insufficient_confirmation",
-        "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
-        "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
-        "execution_status": "not_trade_qualified",
-        "rank": 5
+        "rank": 3
       },
       {
         "symbol": "AUDNZD",
         "direction": "bearish",
-        "score": 72.75,
+        "score": 73.9,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -504,9 +336,9 @@
           "cot_positioning": 68.725,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
-          "currency_strength": 55.385000000000005,
+          "currency_strength": 55.39,
           "market_structure": 90.0
         },
         "available_components": [
@@ -527,7 +359,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 1.2218199968338013,
         "rsi": 46.973641927794276,
         "adx": 19.668536241782768,
@@ -536,12 +368,12 @@
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
-        "rank": 6
+        "rank": 4
       },
       {
         "symbol": "NZDJPY",
         "direction": "bearish",
-        "score": 72.51,
+        "score": 73.81,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -583,12 +415,12 @@
         "score_coverage_pct": 84.0,
         "score_components": {
           "technical": 51.8,
-          "mtf_confluence": 79.74666666666667,
+          "mtf_confluence": 80.81333333333333,
           "fundamental": 100.0,
           "cot_positioning": 65.4,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
           "currency_strength": 55.905,
           "market_structure": 60.0
@@ -611,7 +443,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 87.18900299072266,
         "rsi": 41.703263149154985,
         "adx": 27.364161851072488,
@@ -620,22 +452,22 @@
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
-        "rank": 7
+        "rank": 5
       },
       {
-        "symbol": "EURUSD",
-        "direction": "bearish",
-        "score": 70.34,
+        "symbol": "USDJPY",
+        "direction": "bullish",
+        "score": 72.65,
         "consensus": {
           "status": "available",
-          "direction": "bearish",
-          "score": 63.34,
+          "direction": "bullish",
+          "score": 65.36,
           "coverage_pct": 100.0,
           "conflict_ratio": 0.0,
           "domains": {
             "technical": {
               "status": "included",
-              "score": 60.7,
+              "score": 64.0,
               "weight": 1.0,
               "direction": null,
               "source": "current-run technical analysis",
@@ -643,7 +475,7 @@
             },
             "macro": {
               "status": "included",
-              "score": 69.38,
+              "score": 78.11,
               "weight": 1.0,
               "direction": null,
               "source": "Bank for International Settlements (BIS)",
@@ -651,7 +483,7 @@
             },
             "currency_strength": {
               "status": "included",
-              "score": 59.95,
+              "score": 53.97,
               "weight": 1.0,
               "direction": null,
               "source": "current-run relative FX closes",
@@ -660,22 +492,22 @@
           },
           "score_type": "pair_aligned_evidence_index_not_probability",
           "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
-          "pair_direction": "bearish",
+          "pair_direction": "bullish",
           "alignment_status": "strong_alignment"
         },
         "score_type": "provisional_evidence_weighted_shortlist_not_probability",
         "score_coverage_pct": 71.0,
         "score_components": {
-          "technical": 60.7,
-          "mtf_confluence": 78.01333333333334,
-          "fundamental": 69.38214055307537,
+          "technical": 64.0,
+          "mtf_confluence": 60.82666666666667,
+          "fundamental": 78.1094650759241,
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
-          "currency_strength": 59.945,
-          "market_structure": 75.0
+          "currency_strength": 53.97,
+          "market_structure": 90.0
         },
         "available_components": [
           "calendar_risk",
@@ -695,21 +527,105 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
-        "price": 1.0844104290008545,
-        "rsi": 25.10047171732127,
-        "adx": 40.87096029256763,
-        "atr_pct": 0.637,
+        "data_age_hours": 14.1,
+        "price": 160.5780029296875,
+        "rsi": 66.09494864217106,
+        "adx": 12.414959176761355,
+        "atr_pct": 0.566,
         "confluence": "technical_only_or_insufficient_confirmation",
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
-        "rank": 8
+        "rank": 6
+      },
+      {
+        "symbol": "NZDUSD",
+        "direction": "bearish",
+        "score": 70.78,
+        "consensus": {
+          "status": "available",
+          "direction": "bearish",
+          "score": 68.89,
+          "coverage_pct": 100.0,
+          "conflict_ratio": 0.0,
+          "domains": {
+            "technical": {
+              "status": "included",
+              "score": 46.8,
+              "weight": 1.0,
+              "direction": null,
+              "source": "current-run technical analysis",
+              "as_of": null
+            },
+            "macro": {
+              "status": "included",
+              "score": 100.0,
+              "weight": 1.0,
+              "direction": null,
+              "source": "Bank for International Settlements (BIS)",
+              "as_of": null
+            },
+            "currency_strength": {
+              "status": "included",
+              "score": 59.88,
+              "weight": 1.0,
+              "direction": null,
+              "source": "current-run relative FX closes",
+              "as_of": null
+            }
+          },
+          "score_type": "pair_aligned_evidence_index_not_probability",
+          "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
+          "pair_direction": "bearish",
+          "alignment_status": "strong_alignment"
+        },
+        "score_type": "provisional_evidence_weighted_shortlist_not_probability",
+        "score_coverage_pct": 71.0,
+        "score_components": {
+          "technical": 46.8,
+          "mtf_confluence": 57.760000000000005,
+          "fundamental": 100.0,
+          "cot_positioning": null,
+          "news": null,
+          "expert_consensus": null,
+          "data_freshness": 84.88333333333334,
+          "calendar_risk": 100.0,
+          "currency_strength": 59.875,
+          "market_structure": 60.0
+        },
+        "available_components": [
+          "calendar_risk",
+          "currency_strength",
+          "data_freshness",
+          "fundamental",
+          "market_structure",
+          "mtf_confluence",
+          "technical"
+        ],
+        "missing_evidence": [
+          "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
+          "paired_currency_cot_positioning",
+          "directional_currency_news",
+          "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
+          "two_or_more_independent_named_forex_analysts"
+        ],
+        "expert_publishers": 0,
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "data_age_hours": 14.1,
+        "price": 0.5430915951728821,
+        "rsi": 31.796977833154315,
+        "adx": 41.975794235119906,
+        "atr_pct": 0.817,
+        "confluence": "technical_only_or_insufficient_confirmation",
+        "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
+        "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
+        "execution_status": "not_trade_qualified",
+        "rank": 7
       },
       {
         "symbol": "CHFJPY",
         "direction": "bearish",
-        "score": 68.74,
+        "score": 69.89,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -735,7 +651,7 @@
             },
             "currency_strength": {
               "status": "included",
-              "score": 56.91,
+              "score": 56.92,
               "weight": 1.0,
               "direction": null,
               "source": "current-run relative FX closes",
@@ -756,9 +672,9 @@
           "cot_positioning": 47.45,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
-          "currency_strength": 56.915,
+          "currency_strength": 56.92,
           "market_structure": 90.0
         },
         "available_components": [
@@ -779,11 +695,95 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 189.25791931152344,
         "rsi": 40.696810473310016,
         "adx": 17.92699896847432,
         "atr_pct": 0.705,
+        "confluence": "technical_only_or_insufficient_confirmation",
+        "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
+        "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
+        "execution_status": "not_trade_qualified",
+        "rank": 8
+      },
+      {
+        "symbol": "CADCHF",
+        "direction": "bullish",
+        "score": 69.69,
+        "consensus": {
+          "status": "available",
+          "direction": "bullish",
+          "score": 66.41,
+          "coverage_pct": 100.0,
+          "conflict_ratio": 0.0,
+          "domains": {
+            "technical": {
+              "status": "included",
+              "score": 57.9,
+              "weight": 1.0,
+              "direction": null,
+              "source": "current-run technical analysis",
+              "as_of": null
+            },
+            "macro": {
+              "status": "included",
+              "score": 85.66,
+              "weight": 1.0,
+              "direction": null,
+              "source": "Bank for International Settlements (BIS)",
+              "as_of": null
+            },
+            "currency_strength": {
+              "status": "included",
+              "score": 55.66,
+              "weight": 1.0,
+              "direction": null,
+              "source": "current-run relative FX closes",
+              "as_of": null
+            }
+          },
+          "score_type": "pair_aligned_evidence_index_not_probability",
+          "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
+          "pair_direction": "bullish",
+          "alignment_status": "strong_alignment"
+        },
+        "score_type": "provisional_evidence_weighted_shortlist_not_probability",
+        "score_coverage_pct": 84.0,
+        "score_components": {
+          "technical": 57.9,
+          "mtf_confluence": 84.22666666666666,
+          "fundamental": 85.65626855066934,
+          "cot_positioning": 37.8,
+          "news": null,
+          "expert_consensus": null,
+          "data_freshness": 84.88333333333334,
+          "calendar_risk": 100.0,
+          "currency_strength": 55.66,
+          "market_structure": 75.0
+        },
+        "available_components": [
+          "calendar_risk",
+          "cot_positioning",
+          "currency_strength",
+          "data_freshness",
+          "fundamental",
+          "market_structure",
+          "mtf_confluence",
+          "technical"
+        ],
+        "missing_evidence": [
+          "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
+          "directional_currency_news",
+          "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
+          "two_or_more_independent_named_forex_analysts"
+        ],
+        "expert_publishers": 0,
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "data_age_hours": 14.1,
+        "price": 0.5960599780082703,
+        "rsi": 71.10489391052636,
+        "adx": 16.87333903908284,
+        "atr_pct": 0.727,
         "confluence": "technical_only_or_insufficient_confirmation",
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
@@ -793,11 +793,11 @@
       {
         "symbol": "GBPCHF",
         "direction": "bullish",
-        "score": 68.5,
+        "score": 69.24,
         "consensus": {
           "status": "available",
           "direction": "bullish",
-          "score": 62.88,
+          "score": 62.5,
           "coverage_pct": 100.0,
           "conflict_ratio": 0.0,
           "domains": {
@@ -819,7 +819,7 @@
             },
             "currency_strength": {
               "status": "included",
-              "score": 52.23,
+              "score": 51.09,
               "weight": 1.0,
               "direction": null,
               "source": "current-run relative FX closes",
@@ -835,14 +835,14 @@
         "score_coverage_pct": 84.0,
         "score_components": {
           "technical": 47.0,
-          "mtf_confluence": 81.54666666666667,
+          "mtf_confluence": 79.48,
           "fundamental": 89.41794660451421,
           "cot_positioning": 41.325,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 65.58888888888889,
+          "data_freshness": 84.88333333333334,
           "calendar_risk": 100.0,
-          "currency_strength": 52.225,
+          "currency_strength": 51.09,
           "market_structure": 90.0
         },
         "available_components": [
@@ -863,7 +863,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.0,
+        "data_age_hours": 14.1,
         "price": 1.104159951210022,
         "rsi": 54.79602036999321,
         "adx": 16.929318295356705,
@@ -876,7 +876,7 @@
       }
     ],
     "excluded": {
-      "unavailable": 1,
+      "unavailable": 0,
       "stale": 0,
       "invalid": 0,
       "neutral": 4
@@ -904,7 +904,7 @@
       "expert_consensus_threshold": 2,
       "us_calendar_status": "available",
       "us_calendar_scope": "major_fx_high_medium_with_us_official_schedule_supplement",
-      "us_calendar_updated_at": "2026-12-04T14:00:40+00:00",
+      "us_calendar_updated_at": "2026-12-04T14:06:45+00:00",
       "non_us_calendar_covered": false
     },
     "limitations": [
@@ -939,9 +939,9 @@
       "CHF"
     ],
     "coverage": "major_fx_high_medium_with_us_official_schedule_supplement",
-    "collected_at": "2026-12-04T14:00:40.305940+00:00",
-    "server_time": "2026-12-04T14:00:40+00:00",
-    "updated_at": "2026-12-04T14:00:40+00:00",
+    "collected_at": "2026-12-04T14:06:45.586709+00:00",
+    "server_time": "2026-12-04T14:06:45+00:00",
+    "updated_at": "2026-12-04T14:06:45+00:00",
     "age_minutes": 0.0,
     "server_clock_delta_minutes": 0.01,
     "events": [
@@ -3346,7 +3346,7 @@
       "AUD",
       "NZD"
     ],
-    "collected_at": "2026-12-04T14:00:41.038039+00:00",
+    "collected_at": "2026-12-04T14:06:46.272370+00:00",
     "start_period": "2025-10-30",
     "max_age_days": 14,
     "available_currency_count": 8,
@@ -3494,6 +3494,7 @@
       "GBPCHF",
       "GBPJPY",
       "GBPNZD",
+      "GBPUSD",
       "NZDCAD",
       "NZDCHF",
       "NZDJPY",
@@ -3502,55 +3503,55 @@
       "USDCHF",
       "USDJPY"
     ],
-    "coverage_pairs": 27,
+    "coverage_pairs": 28,
     "currencies": {
       "USD": {
-        "strength_pct": 3.22502,
-        "pair_count": 6,
+        "strength_pct": 3.25171,
+        "pair_count": 7,
         "status": "available",
-        "relative_score": 65.86
+        "relative_score": 66.26
       },
       "EUR": {
         "strength_pct": -0.75177,
         "pair_count": 7,
         "status": "available",
-        "relative_score": 45.97
+        "relative_score": 46.24
       },
       "GBP": {
-        "strength_pct": -0.21154,
-        "pair_count": 6,
+        "strength_pct": -0.66872,
+        "pair_count": 7,
         "status": "available",
-        "relative_score": 48.67
+        "relative_score": 46.66
       },
       "JPY": {
         "strength_pct": 1.66427,
         "pair_count": 7,
         "status": "available",
-        "relative_score": 58.05
+        "relative_score": 58.32
       },
       "CHF": {
         "strength_pct": -1.10302,
         "pair_count": 7,
         "status": "available",
-        "relative_score": 44.22
+        "relative_score": 44.48
       },
       "CAD": {
         "strength_pct": 1.1591,
         "pair_count": 7,
         "status": "available",
-        "relative_score": 55.53
+        "relative_score": 55.8
       },
       "AUD": {
         "strength_pct": -2.85309,
         "pair_count": 7,
         "status": "available",
-        "relative_score": 35.47
+        "relative_score": 35.73
       },
       "NZD": {
         "strength_pct": -0.69847,
         "pair_count": 7,
         "status": "available",
-        "relative_score": 46.24
+        "relative_score": 46.51
       }
     },
     "strongest": "USD",
@@ -3562,7 +3563,7 @@
   "ecb_fx_cross_checks": {
     "status": "available",
     "source": "European Central Bank",
-    "coverage_pairs": 27,
+    "coverage_pairs": 28,
     "discrepancy_threshold_pct": 0.75,
     "checks": [
       {
@@ -3766,6 +3767,16 @@
         "reference_type": "official_daily_ECB_reference_not_executable_spot"
       },
       {
+        "symbol": "GBPUSD",
+        "primary_provider": "Yahoo Finance",
+        "primary_close": 1.3017274141311646,
+        "ecb_reference_rate": 1.29820144,
+        "ecb_reference_date": "2026-12-03",
+        "difference_pct": 0.2716,
+        "status": "within_reference_band",
+        "reference_type": "official_daily_ECB_reference_not_executable_spot"
+      },
+      {
         "symbol": "NZDCAD",
         "primary_provider": "Yahoo Finance",
         "primary_close": 0.7726600170135498,
@@ -3854,8 +3865,8 @@
     {
       "schema_version": "1.0.0",
       "symbol": "EURUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURUSD",
         "category": "forex",
@@ -3951,39 +3962,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bearish",
-          "score": 40.6,
-          "bullish_score": 15.0,
-          "bearish_score": 40.6,
+          "direction": "bullish",
+          "score": 47.6,
+          "bullish_score": 47.6,
+          "bearish_score": 0.4,
           "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 0.5617391322746634,
+            "ema_alignment": 0.0,
+            "ema_slope": 0.0,
             "rsi_momentum": 15.0,
-            "macd_momentum": 0.0,
-            "trend_strength": 0.0,
-            "structure": 0.0,
+            "macd_momentum": 15.0,
+            "trend_strength": 2.6141250215811755,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 1.0804970264434814,
-          "ema_fast": 1.0812588586432397,
-          "ema_slow": 1.082814379763969,
-          "ema_slow_slope_pct": -0.0468,
-          "rsi14": 41.977710911317686,
-          "atr": 0.0009752908379030389,
-          "atr_pct": 0.09,
-          "adx": 18.21613187489512,
-          "plus_di": 14.94548375110936,
-          "minus_di": 19.71520910909355,
-          "macd_histogram": 1.824852921965465e-05,
-          "swing_high": 1.0824854373931885,
+          "close": 1.0837758779525757,
+          "ema_fast": 1.0814985747679382,
+          "ema_slow": 1.082852085575287,
+          "ema_slow_slope_pct": -0.0323,
+          "rsi14": 60.771296176107214,
+          "atr": 0.0012994776694015245,
+          "atr_pct": 0.12,
+          "adx": 20.22825004316235,
+          "plus_di": 37.514658375713125,
+          "minus_di": 13.739851152428292,
+          "macd_histogram": 0.00023657782018288327,
+          "swing_high": 1.085894227027893,
           "swing_low": 1.079563856124878,
-          "entry": 1.0804970264434814,
-          "stop_loss": 1.0819972912374158,
-          "take_profit": 1.0766372680664062,
-          "risk_reward": 2.57,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
-          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
+          "entry": 1.0837758779525757,
+          "stop_loss": 1.0794339083579378,
+          "take_profit": null,
+          "risk_reward": null,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
+          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -3991,9 +4002,9 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": "bearish",
+      "direction": null,
       "setup_type": null,
       "status": "watchlist",
       "entry_zone": null,
@@ -4012,7 +4023,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -7658,6 +7669,12 @@
             "pivot_index": "2026-12-04 08:00:00+00:00",
             "confirmed_at": "2026-12-04 11:00:00+00:00",
             "price": 1.0818997621536255
+          },
+          {
+            "type": "CHoCH",
+            "direction": "bullish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 1.0818997621536255
           }
         ],
         "pivot_left": 3,
@@ -7669,14 +7686,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPUSD",
         "category": "forex",
@@ -7695,8 +7712,42 @@
       },
       "timeframes": {
         "1d": {
-          "status": "invalid_ohlc",
-          "rows": 0
+          "status": "ok",
+          "direction": "bearish",
+          "score": 44.0,
+          "bullish_score": 0.0,
+          "bearish_score": 44.0,
+          "score_components": {
+            "ema_alignment": 25.0,
+            "ema_slope": 3.9653639274781494,
+            "rsi_momentum": 8.0,
+            "macd_momentum": 7.0,
+            "trend_strength": 0.0,
+            "structure": 0.0,
+            "volume_confirmation": null
+          },
+          "close": 1.3017274141311646,
+          "ema_fast": 1.3158111464065914,
+          "ema_slow": 1.3255025777673657,
+          "ema_slow_slope_pct": -0.3304,
+          "rsi14": 30.5652656493984,
+          "atr": 0.007638193974486137,
+          "atr_pct": 0.587,
+          "adx": 36.22535588352201,
+          "plus_di": 7.973040386474323,
+          "minus_di": 31.801273702219287,
+          "macd_histogram": -0.0016320672481930408,
+          "swing_high": 1.35023832321167,
+          "swing_low": 1.2954038381576538,
+          "entry": 1.3017274141311646,
+          "stop_loss": 1.3142202355275145,
+          "take_profit": 1.2518116235733032,
+          "risk_reward": 4.0,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
+          "execution_status": "watchlist_candidate_structural_RR",
+          "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
+          "score_type": "multi_factor_rule_based_strength_not_probability"
         },
         "4h": {
           "status": "ok",
@@ -7738,51 +7789,51 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "neutral",
-          "score": 22.0,
-          "bullish_score": 22.0,
-          "bearish_score": 15.8,
+          "direction": "bullish",
+          "score": 55.0,
+          "bullish_score": 55.0,
+          "bearish_score": 0.5,
           "score_components": {
             "ema_alignment": 0.0,
             "ema_slope": 0.0,
-            "rsi_momentum": 0.0,
+            "rsi_momentum": 15.0,
             "macd_momentum": 15.0,
-            "trend_strength": 0.0,
-            "structure": 7.0,
+            "trend_strength": 10.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 1.2954542636871338,
-          "ema_fast": 1.2953863557453322,
-          "ema_slow": 1.2975970471385085,
-          "ema_slow_slope_pct": -0.0651,
-          "rsi14": 47.07558458532978,
-          "atr": 0.0012276074328694362,
-          "atr_pct": 0.095,
-          "adx": 37.34409044285628,
-          "plus_di": 18.40515927233864,
-          "minus_di": 27.41570666837835,
-          "macd_histogram": 3.773074857012747e-05,
-          "swing_high": 1.2979427576065063,
+          "close": 1.2986844778060913,
+          "ema_fast": 1.2957004626082615,
+          "ema_slow": 1.2976396914784136,
+          "ema_slow_slope_pct": -0.0446,
+          "rsi14": 61.84558688355228,
+          "atr": 0.001576678479730778,
+          "atr_pct": 0.121,
+          "adx": 36.91965951692276,
+          "plus_di": 37.96839213140576,
+          "minus_di": 19.821254179491987,
+          "macd_histogram": 0.0003501691528483939,
+          "swing_high": 1.300931453704834,
           "swing_low": 1.291922926902771,
-          "entry": null,
-          "stop_loss": null,
+          "entry": 1.2986844778060913,
+          "stop_loss": 1.2917652590547979,
           "take_profit": null,
           "risk_reward": null,
-          "stop_basis": "not_applicable",
-          "target_basis": "not_applicable",
-          "execution_status": "direction_not_confirmed",
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
+          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
       },
       "last_candle_index_utc": {
-        "1d": null,
+        "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
-      "status": "unrankable",
+      "status": "watchlist",
       "entry_zone": null,
       "entry_trigger": null,
       "stop_loss": null,
@@ -7797,11 +7848,9 @@
       "score_raw": null,
       "score_adjusted": null,
       "score_components": {},
-      "missing_evidence": [
-        "insufficient_or_invalid_ohlc_for_1d_4h_1h"
-      ],
+      "missing_evidence": [],
       "risk_flags": [
-        "daily_data_unavailable_or_context_too_old"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -12077,6 +12126,12 @@
             "at": "2026-12-04 12:00:00+00:00",
             "low": 1.2932929992675781,
             "high": 1.2946324348449707
+          },
+          {
+            "type": "swing_low_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 1.291922926902771
           }
         ],
         "pivot_left": 3,
@@ -12084,18 +12139,18 @@
         "non_repainting_note": "Swing points are timestamped at confirmation, not at the pivot candle."
       },
       "data_sources": {
-        "daily": "multi-source",
+        "daily": "Yahoo Finance",
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": null
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDUSD",
         "category": "forex",
@@ -12192,38 +12247,38 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 48.7,
-          "bullish_score": 7.0,
-          "bearish_score": 48.7,
+          "score": 48.5,
+          "bullish_score": 14.6,
+          "bearish_score": 48.5,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 1.7209485952520254,
+            "ema_slope": 1.5336407709647393,
             "rsi_momentum": 15.0,
             "macd_momentum": 7.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 0.6575486660003662,
-          "ema_fast": 0.6594923906250587,
-          "ema_slow": 0.6612395541455602,
-          "ema_slow_slope_pct": -0.1434,
-          "rsi14": 33.91264605916351,
-          "atr": 0.0009433806850890515,
-          "atr_pct": 0.143,
-          "adx": 32.39032431308769,
-          "plus_di": 16.066086025190454,
-          "minus_di": 39.53209825833936,
-          "macd_histogram": -0.0003551493913344669,
+          "close": 0.6594566106796265,
+          "ema_fast": 0.6594889830112081,
+          "ema_slow": 0.661169634793955,
+          "ema_slow_slope_pct": -0.1278,
+          "rsi14": 46.714669347288236,
+          "atr": 0.0011424716873320979,
+          "atr_pct": 0.173,
+          "adx": 30.100384412350635,
+          "plus_di": 30.512879645898927,
+          "minus_di": 30.31145032609269,
+          "macd_histogram": -0.0001294956375863989,
           "swing_high": 0.6632179617881775,
           "swing_low": 0.6556947231292725,
-          "entry": 0.6575486660003662,
-          "stop_loss": 0.6630484896989105,
-          "take_profit": null,
-          "risk_reward": null,
+          "entry": 0.6594566106796265,
+          "stop_loss": 0.6630683987991348,
+          "take_profit": 0.6519333720207214,
+          "risk_reward": 2.08,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "no_valid_structural_target",
+          "execution_status": "watchlist_candidate_structural_RR",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -12231,7 +12286,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": null,
@@ -16516,6 +16571,12 @@
             "at": "2026-12-04 12:00:00+00:00",
             "low": 0.6565126180648804,
             "high": 0.6570733785629272
+          },
+          {
+            "type": "swing_low_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 0.6556947231292725
           }
         ],
         "pivot_left": 3,
@@ -16527,14 +16588,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDUSD",
         "category": "forex",
@@ -16630,39 +16691,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bearish",
-          "score": 48.4,
-          "bullish_score": 7.0,
-          "bearish_score": 48.4,
+          "direction": "bullish",
+          "score": 37.1,
+          "bullish_score": 37.1,
+          "bearish_score": 1.2,
           "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 1.391835040699041,
-            "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
-            "trend_strength": 0.0,
-            "structure": 0.0,
+            "ema_alignment": 0.0,
+            "ema_slope": 0.0,
+            "rsi_momentum": 8.0,
+            "macd_momentum": 15.0,
+            "trend_strength": 7.1301293565891495,
+            "structure": 7.0,
             "volume_confirmation": null
           },
-          "close": 0.5373743772506714,
-          "ema_fast": 0.5384205118569921,
-          "ema_slow": 0.5399288147060556,
-          "ema_slow_slope_pct": -0.116,
-          "rsi14": 36.754143418309425,
-          "atr": 0.0007389310522919521,
-          "atr_pct": 0.138,
-          "adx": 30.65732596510043,
-          "plus_di": 14.527935293217658,
-          "minus_di": 29.27158325778421,
-          "macd_histogram": -7.668132247623527e-05,
+          "close": 0.5389673709869385,
+          "ema_fast": 0.5384725936788918,
+          "ema_slow": 0.539891111030796,
+          "ema_slow_slope_pct": -0.0976,
+          "rsi14": 50.946420045324516,
+          "atr": 0.0008890104138609421,
+          "atr_pct": 0.165,
+          "adx": 29.2602587131783,
+          "plus_di": 28.23297798581483,
+          "minus_di": 22.592203907846656,
+          "macd_histogram": 6.093635684067955e-05,
           "swing_high": 0.5403652787208557,
           "swing_low": 0.5363655686378479,
-          "entry": 0.5373743772506714,
-          "stop_loss": 0.5396519732825363,
-          "take_profit": 0.5333746671676636,
-          "risk_reward": 1.76,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
-          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
+          "entry": 0.5389673709869385,
+          "stop_loss": 0.5362766675964618,
+          "take_profit": null,
+          "risk_reward": null,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
+          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -16670,9 +16731,9 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": "bearish",
+      "direction": null,
       "setup_type": null,
       "status": "watchlist",
       "entry_zone": null,
@@ -16691,7 +16752,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -21122,14 +21183,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "USDJPY",
         "category": "forex",
@@ -21225,38 +21286,38 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 47.5,
-          "bullish_score": 47.5,
-          "bearish_score": 0.0,
+          "direction": "bearish",
+          "score": 45.0,
+          "bullish_score": 0.3,
+          "bearish_score": 45.0,
           "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 0.4735861149619325,
+            "ema_alignment": 0.0,
+            "ema_slope": 0.0,
             "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 0.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 161.02200317382812,
-          "ema_fast": 160.9075742717408,
-          "ema_slow": 160.77610105940263,
-          "ema_slow_slope_pct": 0.0395,
-          "rsi14": 56.932580557440694,
-          "atr": 0.1647631379072074,
-          "atr_pct": 0.102,
-          "adx": 10.697360946759668,
-          "plus_di": 23.127100668261207,
-          "minus_di": 18.249669886669217,
-          "macd_histogram": 0.020697268478519402,
+          "close": 160.49899291992188,
+          "ema_fast": 160.86866176204376,
+          "ema_slow": 160.76523407354065,
+          "ema_slow_slope_pct": 0.0236,
+          "rsi14": 38.00748959534909,
+          "atr": 0.2047085583022283,
+          "atr_pct": 0.128,
+          "adx": 12.41201753611142,
+          "plus_di": 17.2846488997463,
+          "minus_di": 35.65662138322377,
+          "macd_histogram": -0.017482278610403218,
           "swing_high": 161.16600036621094,
-          "swing_low": 160.65499877929688,
-          "entry": 161.02200317382812,
-          "stop_loss": 160.63852246550616,
+          "swing_low": 160.36700439453125,
+          "entry": 160.49899291992188,
+          "stop_loss": 161.18647122204115,
           "take_profit": null,
           "risk_reward": null,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
@@ -21265,9 +21326,9 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": "bullish",
+      "direction": null,
       "setup_type": null,
       "status": "watchlist",
       "entry_zone": null,
@@ -21286,7 +21347,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -25124,6 +25185,12 @@
             "at": "2026-12-04 09:00:00+00:00",
             "low": 160.94900512695312,
             "high": 160.99200439453125
+          },
+          {
+            "type": "CHoCH",
+            "direction": "bearish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 160.65499877929688
           }
         ],
         "pivot_left": 3,
@@ -25135,14 +25202,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "USDCHF",
         "category": "forex",
@@ -25238,38 +25305,38 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 48.0,
-          "bullish_score": 48.0,
-          "bearish_score": 0.0,
+          "direction": "bearish",
+          "score": 37.0,
+          "bullish_score": 0.8,
+          "bearish_score": 37.0,
           "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 1.0130008111707056,
+            "ema_alignment": 0.0,
+            "ema_slope": 0.0,
             "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 0.0,
+            "structure": 7.0,
             "volume_confirmation": null
           },
-          "close": 0.8537899851799011,
-          "ema_fast": 0.8524416968870688,
-          "ema_slow": 0.8505815314196634,
-          "ema_slow_slope_pct": 0.0844,
-          "rsi14": 60.6033228447318,
-          "atr": 0.0012417051956611802,
-          "atr_pct": 0.145,
-          "adx": 14.784079104272507,
-          "plus_di": 23.465936147294475,
-          "minus_di": 17.282063679230927,
-          "macd_histogram": 7.906114420924584e-05,
+          "close": 0.8509799838066101,
+          "ema_fast": 0.8523024861175014,
+          "ema_slow": 0.8505971570034653,
+          "ema_slow_slope_pct": 0.0668,
+          "rsi14": 45.31760934725496,
+          "atr": 0.0015258688227921234,
+          "atr_pct": 0.179,
+          "adx": 15.87326624095361,
+          "plus_di": 17.73186842795399,
+          "minus_di": 32.95428976033192,
+          "macd_histogram": -0.00011503903387404359,
           "swing_high": 0.8544999957084656,
-          "swing_low": 0.8496999740600586,
-          "entry": 0.8537899851799011,
-          "stop_loss": 0.8505858042462114,
+          "swing_low": 0.8489999771118164,
+          "entry": 0.8509799838066101,
+          "stop_loss": 0.8546525825907448,
           "take_profit": null,
           "risk_reward": null,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
@@ -25278,9 +25345,9 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": "bullish",
+      "direction": null,
       "setup_type": null,
       "status": "watchlist",
       "entry_zone": null,
@@ -25299,7 +25366,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -29221,6 +29288,12 @@
             "at": "2026-12-04 09:00:00+00:00",
             "low": 0.8530300259590149,
             "high": 0.8532999753952026
+          },
+          {
+            "type": "swing_high_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 0.8544999957084656
           }
         ],
         "pivot_left": 3,
@@ -29232,14 +29305,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "USDCAD",
         "category": "forex",
@@ -29335,39 +29408,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 48.2,
-          "bullish_score": 48.2,
-          "bearish_score": 7.0,
+          "direction": "bearish",
+          "score": 38.0,
+          "bullish_score": 0.0,
+          "bearish_score": 38.0,
           "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 0.26189757996686325,
-            "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
-            "trend_strength": 0.9782112642485163,
-            "structure": 0.0,
+            "ema_alignment": 0.0,
+            "ema_slope": 0.0014512720605264207,
+            "rsi_momentum": 8.0,
+            "macd_momentum": 15.0,
+            "trend_strength": 0.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 1.4273300170898438,
-          "ema_fast": 1.4271902253099868,
-          "ema_slow": 1.4265225539474446,
-          "ema_slow_slope_pct": 0.0218,
-          "rsi14": 52.365068707378605,
-          "atr": 0.0016191188807334073,
-          "atr_pct": 0.113,
-          "adx": 16.956422528497033,
-          "plus_di": 14.614178683249822,
-          "minus_di": 13.430492006217625,
-          "macd_histogram": 3.446548763179867e-05,
+          "close": 1.419909954071045,
+          "ema_fast": 1.4264968661443733,
+          "ema_slow": 1.426263236305233,
+          "ema_slow_slope_pct": -0.0001,
+          "rsi14": 26.59787546821032,
+          "atr": 0.002265615094954005,
+          "atr_pct": 0.16,
+          "adx": 20.107391536258632,
+          "plus_di": 9.698003516859638,
+          "minus_di": 40.1247588063826,
+          "macd_histogram": -0.0004856430418698724,
           "swing_high": 1.4287899732589722,
-          "swing_low": 1.4250999689102173,
-          "entry": 1.4273300170898438,
-          "stop_loss": 1.4249013387687437,
-          "take_profit": 1.4313199520111084,
-          "risk_reward": 1.64,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
+          "swing_low": 1.417099952697754,
+          "entry": 1.419909954071045,
+          "stop_loss": 1.4290165347684676,
+          "take_profit": null,
+          "risk_reward": null,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -29375,9 +29448,9 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": "bullish",
+      "direction": null,
       "setup_type": null,
       "status": "watchlist",
       "entry_zone": null,
@@ -29396,7 +29469,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -32154,6 +32227,12 @@
             "pivot_index": "2026-12-04 08:00:00+00:00",
             "confirmed_at": "2026-12-04 11:00:00+00:00",
             "price": 1.4257999658584595
+          },
+          {
+            "type": "CHoCH",
+            "direction": "bearish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 1.4257999658584595
           }
         ],
         "pivot_left": 3,
@@ -32165,14 +32244,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURGBP",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURGBP",
         "category": "forex",
@@ -32269,38 +32348,38 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 37.0,
-          "bullish_score": 0.2,
-          "bearish_score": 37.0,
+          "score": 22.0,
+          "bullish_score": 8.1,
+          "bearish_score": 22.0,
           "score_components": {
             "ema_alignment": 0.0,
             "ema_slope": 0.0,
-            "rsi_momentum": 15.0,
+            "rsi_momentum": 0.0,
             "macd_momentum": 15.0,
             "trend_strength": 0.0,
             "structure": 7.0,
             "volume_confirmation": null
           },
-          "close": 0.8338500261306763,
-          "ema_fast": 0.8344604218096646,
-          "ema_slow": 0.8342365405397173,
-          "ema_slow_slope_pct": 0.018,
-          "rsi14": 44.12750534007074,
-          "atr": 0.0006081375559498994,
-          "atr_pct": 0.073,
-          "adx": 17.972237679295027,
-          "plus_di": 22.875215493580903,
-          "minus_di": 24.16562064961377,
-          "macd_histogram": -1.1159133884664293e-05,
+          "close": 0.8343999981880188,
+          "ema_fast": 0.8344546671790317,
+          "ema_slow": 0.8342429506435722,
+          "ema_slow_slope_pct": 0.0124,
+          "rsi14": 50.384616089803174,
+          "atr": 0.0006461276188087724,
+          "atr_pct": 0.077,
+          "adx": 17.305629442990647,
+          "plus_di": 19.992358440253714,
+          "minus_di": 23.77361723124537,
+          "macd_histogram": -3.580899408981461e-05,
           "swing_high": 0.836139976978302,
           "swing_low": 0.8330199718475342,
-          "entry": 0.8338500261306763,
-          "stop_loss": 0.836200790733897,
-          "take_profit": null,
-          "risk_reward": null,
+          "entry": 0.8343999981880188,
+          "stop_loss": 0.8362045897401829,
+          "take_profit": 0.831279993057251,
+          "risk_reward": 1.73,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "no_valid_structural_target",
+          "execution_status": "watchlist_candidate_structural_RR",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -32308,7 +32387,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -35530,14 +35609,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURJPY",
         "category": "forex",
@@ -35633,39 +35712,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 15.0,
-          "bullish_score": 15.0,
-          "bearish_score": 0.1,
+          "direction": "bearish",
+          "score": 33.1,
+          "bullish_score": 7.0,
+          "bearish_score": 33.1,
           "score_components": {
-            "ema_alignment": 0.0,
-            "ema_slope": 0.0,
+            "ema_alignment": 25.0,
+            "ema_slope": 0.104537076404565,
             "rsi_momentum": 8.0,
-            "macd_momentum": 7.0,
+            "macd_momentum": 0.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 173.9530029296875,
-          "ema_fast": 173.9304206495588,
-          "ema_slow": 174.03768622256194,
-          "ema_slow_slope_pct": -0.0078,
-          "rsi14": 50.075231617630536,
-          "atr": 0.21173273924522726,
-          "atr_pct": 0.122,
-          "adx": 17.172054617615935,
-          "plus_di": 17.35948969116403,
-          "minus_di": 20.487696009997716,
-          "macd_histogram": 0.0260119329636955,
-          "swing_high": 174.1719970703125,
-          "swing_low": 173.66299438476562,
-          "entry": 173.9530029296875,
-          "stop_loss": 173.63540382081965,
-          "take_profit": 174.46200561523438,
-          "risk_reward": 1.6,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
+          "close": 173.9080047607422,
+          "ema_fast": 173.92828580300483,
+          "ema_slow": 174.03260067503962,
+          "ema_slow_slope_pct": -0.0087,
+          "rsi14": 48.60022726718743,
+          "atr": 0.24125182929913958,
+          "atr_pct": 0.139,
+          "adx": 17.970430574781616,
+          "plus_di": 14.147173247359552,
+          "minus_di": 25.342118008516707,
+          "macd_histogram": 0.020635223793952197,
+          "swing_high": 174.25799560546875,
+          "swing_low": 173.63299560546875,
+          "entry": 173.9080047607422,
+          "stop_loss": 174.26988250469088,
+          "take_profit": null,
+          "risk_reward": null,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -35673,29 +35752,64 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": null,
-      "setup_type": null,
-      "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
-      "targets": [],
-      "invalidation": null,
-      "expires_at": null,
-      "gross_rr": null,
+      "direction": "bearish",
+      "setup_type": "trend_pullback",
+      "status": "conditional",
+      "entry_zone": {
+        "low": 173.88387957781228,
+        "high": 173.9321299436721
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 173.9080047607422,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 174.22024743617231,
+      "targets": [
+        {
+          "price": 173.89999389648438,
+          "allocation_pct": 100,
+          "basis": "nearest_confirmed_4h_swing"
+        }
+      ],
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 174.22024743617231
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.026,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": null,
-      "score_adjusted": null,
-      "score_components": {},
-      "missing_evidence": [],
-      "risk_flags": [
-        "multi_timeframe_direction_not_aligned"
+      "score_raw": 43.87,
+      "score_adjusted": 43.87,
+      "score_components": {
+        "technical": 43.86666666666667,
+        "net_rr": null,
+        "fundamental": null,
+        "news": null,
+        "data_quality": null,
+        "independent_evidence": null,
+        "liquidity": null
+      },
+      "missing_evidence": [
+        "instrument_specific_round_trip_cost_not_configured",
+        "fundamental_score",
+        "news_score",
+        "liquidity_score",
+        "data_quality_score",
+        "independent_evidence_score"
       ],
+      "risk_flags": [
+        "net_rr_unavailable_cost_unknown"
+      ],
+      "score_coverage": [
+        "technical"
+      ],
+      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -39567,14 +39681,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURCHF",
         "category": "forex",
@@ -39671,33 +39785,33 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 55.4,
-          "bullish_score": 55.4,
+          "score": 47.4,
+          "bullish_score": 47.4,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.4391822208699381,
+            "ema_slope": 0.40709634259563643,
             "rsi_momentum": 15.0,
-            "macd_momentum": 15.0,
+            "macd_momentum": 7.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 0.9222999811172485,
-          "ema_fast": 0.921407256412232,
-          "ema_slow": 0.9207195534761641,
-          "ema_slow_slope_pct": 0.0366,
-          "rsi14": 58.27924738029874,
-          "atr": 0.0013065413991173818,
-          "atr_pct": 0.142,
-          "adx": 14.068012269432005,
-          "plus_di": 17.07000364064309,
-          "minus_di": 14.224803576911707,
-          "macd_histogram": 0.00010203501311536041,
+          "close": 0.922029972076416,
+          "ema_fast": 0.9214665626659638,
+          "ema_slow": 0.9207709424408799,
+          "ema_slow_slope_pct": 0.0339,
+          "rsi14": 55.91293074360416,
+          "atr": 0.0013346487047721182,
+          "atr_pct": 0.145,
+          "adx": 14.135166846891003,
+          "plus_di": 17.497232793606422,
+          "minus_di": 12.93057390384231,
+          "macd_histogram": 8.240320209572984e-05,
           "swing_high": 0.9229999780654907,
           "swing_low": 0.9193599820137024,
-          "entry": 0.9222999811172485,
-          "stop_loss": 0.9192293278737906,
+          "entry": 0.922029972076416,
+          "stop_loss": 0.9192265171432252,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
@@ -39710,7 +39824,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -42320,14 +42434,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURCAD",
         "category": "forex",
@@ -42424,33 +42538,33 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 40.3,
-          "bullish_score": 7.0,
-          "bearish_score": 40.3,
+          "score": 70.4,
+          "bullish_score": 0.0,
+          "bearish_score": 70.4,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.3046361399682951,
+            "ema_slope": 0.38686857194796254,
             "rsi_momentum": 15.0,
-            "macd_momentum": 0.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 0.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 1.5418699979782104,
-          "ema_fast": 1.5426094035357747,
-          "ema_slow": 1.544089792799273,
-          "ema_slow_slope_pct": -0.0254,
-          "rsi14": 45.08092142551055,
-          "atr": 0.0016299859611358743,
-          "atr_pct": 0.106,
-          "adx": 22.111905084627892,
-          "plus_di": 9.549315487052588,
-          "minus_di": 11.107985051647885,
-          "macd_histogram": 6.296939082789052e-05,
-          "swing_high": 1.543720006942749,
-          "swing_low": 1.5410699844360352,
-          "entry": 1.5418699979782104,
-          "stop_loss": 1.5443149769199143,
+          "close": 1.5384399890899658,
+          "ema_fast": 1.5422123164456976,
+          "ema_slow": 1.5438682318694963,
+          "ema_slow_slope_pct": -0.0322,
+          "rsi14": 33.45868625431346,
+          "atr": 0.001949983601528722,
+          "atr_pct": 0.127,
+          "adx": 24.08318216124656,
+          "plus_di": 7.412086228093553,
+          "minus_di": 22.06516338752086,
+          "macd_histogram": -0.00018223416072049846,
+          "swing_high": 1.5439599752426147,
+          "swing_low": 1.537850022315979,
+          "entry": 1.5384399890899658,
+          "stop_loss": 1.5439150053029018,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
@@ -42463,64 +42577,39 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": "trend_pullback",
-      "status": "conditional",
+      "status": "watchlist",
       "entry_zone": {
-        "low": 1.5417069993820969,
-        "high": 1.542032996574324
+        "low": 1.538244990729813,
+        "high": 1.5386349874501186
       },
       "entry_trigger": {
         "type": "confirmed_1h_close",
-        "close": 1.5418699979782104,
-        "timestamp": "2026-12-04T12:00:00+00:00"
+        "close": 1.5384399890899658,
+        "timestamp": "2026-12-04T13:00:00+00:00"
       },
-      "stop_loss": 1.5440460041349762,
-      "targets": [
-        {
-          "price": 1.5413399934768677,
-          "allocation_pct": 100,
-          "basis": "nearest_confirmed_4h_swing"
-        }
-      ],
+      "stop_loss": 1.5441100036630548,
+      "targets": [],
       "invalidation": {
         "type": "1h_close_beyond_stop",
-        "price": 1.5440460041349762
+        "price": 1.5441100036630548
       },
-      "expires_at": "2026-12-04T16:00:00+00:00",
-      "gross_rr": 0.244,
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": null,
       "net_rr": null,
       "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": 44.33,
-      "score_adjusted": 44.33,
-      "score_components": {
-        "technical": 44.333333333333336,
-        "net_rr": null,
-        "fundamental": null,
-        "news": null,
-        "data_quality": null,
-        "independent_evidence": null,
-        "liquidity": null
-      },
-      "missing_evidence": [
-        "instrument_specific_round_trip_cost_not_configured",
-        "fundamental_score",
-        "news_score",
-        "liquidity_score",
-        "data_quality_score",
-        "independent_evidence_score"
-      ],
+      "score_raw": null,
+      "score_adjusted": null,
+      "score_components": {},
+      "missing_evidence": [],
       "risk_flags": [
-        "net_rr_unavailable_cost_unknown"
+        "no_valid_structural_stop_or_target"
       ],
-      "score_coverage": [
-        "technical"
-      ],
-      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -45738,14 +45827,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURAUD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURAUD",
         "category": "forex",
@@ -45842,33 +45931,33 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 54.8,
-          "bullish_score": 54.8,
-          "bearish_score": 7.0,
+          "score": 54.7,
+          "bullish_score": 54.7,
+          "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 1.1412519612197691,
+            "ema_slope": 1.1535654817600438,
             "rsi_momentum": 15.0,
             "macd_momentum": 7.0,
-            "trend_strength": 6.67239840793696,
+            "trend_strength": 6.588890206842555,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 1.6433900594711304,
-          "ema_fast": 1.6395468032095608,
-          "ema_slow": 1.6375741444925964,
-          "ema_slow_slope_pct": 0.0951,
-          "rsi14": 61.99905438512317,
-          "atr": 0.002871907194802569,
-          "atr_pct": 0.175,
-          "adx": 28.34479681587392,
-          "plus_di": 28.260343792488158,
-          "minus_di": 12.121959681341357,
-          "macd_histogram": 0.0008934416630635941,
+          "close": 1.6441999673843384,
+          "ema_fast": 1.6399899617023967,
+          "ema_slow": 1.6378339806844295,
+          "ema_slow_slope_pct": 0.0961,
+          "rsi14": 63.464583294354334,
+          "atr": 0.0029903390382402203,
+          "atr_pct": 0.182,
+          "adx": 28.17778041368511,
+          "plus_di": 25.202448073031924,
+          "minus_di": 14.799352842604703,
+          "macd_histogram": 0.0007177136141815546,
           "swing_high": 1.6482800245285034,
           "swing_low": 1.6306699514389038,
-          "entry": 1.6433900594711304,
-          "stop_loss": 1.6303827607194235,
+          "entry": 1.6441999673843384,
+          "stop_loss": 1.6303709175350798,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
@@ -45881,7 +45970,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -49230,6 +49319,12 @@
             "at": "2026-12-04 10:00:00+00:00",
             "low": 1.6443699598312378,
             "high": 1.6449300050735474
+          },
+          {
+            "type": "swing_high_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 1.6482800245285034
           }
         ],
         "pivot_left": 3,
@@ -49241,14 +49336,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURNZD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURNZD",
         "category": "forex",
@@ -49345,35 +49440,35 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 54.0,
-          "bullish_score": 54.0,
+          "score": 53.2,
+          "bullish_score": 53.2,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.8227868591981213,
+            "ema_slope": 0.7864141177385875,
             "rsi_momentum": 15.0,
             "macd_momentum": 7.0,
-            "trend_strength": 6.186356211924611,
+            "trend_strength": 5.391504116583679,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 2.0106399059295654,
-          "ema_fast": 2.007920198187156,
-          "ema_slow": 2.005209246178185,
-          "ema_slow_slope_pct": 0.0686,
-          "rsi14": 61.365682167610366,
-          "atr": 0.002653480115106944,
-          "atr_pct": 0.132,
-          "adx": 27.372712423849222,
-          "plus_di": 25.65888268244976,
-          "minus_di": 11.652282072084713,
-          "macd_histogram": 0.000321431896578669,
+          "close": 2.0111000537872314,
+          "ema_fast": 2.008223041577639,
+          "ema_slow": 2.0054402582412854,
+          "ema_slow_slope_pct": 0.0655,
+          "rsi14": 62.44925393434321,
+          "atr": 0.0029117980921145115,
+          "atr_pct": 0.145,
+          "adx": 25.783008233167358,
+          "plus_di": 21.712390337965054,
+          "minus_di": 19.59856896588726,
+          "macd_histogram": 0.0002501195062760582,
           "swing_high": 2.0146100521087646,
           "swing_low": 2.000969886779785,
-          "entry": 2.0106399059295654,
-          "stop_loss": 2.003264677470667,
-          "take_profit": 2.024280071258545,
-          "risk_reward": 1.85,
+          "entry": 2.0111000537872314,
+          "stop_loss": 2.0032388456729664,
+          "take_profit": 2.024740219116211,
+          "risk_reward": 1.74,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
           "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -49384,7 +49479,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -52919,6 +53014,12 @@
             "at": "2026-12-04 08:00:00+00:00",
             "low": 2.008929967880249,
             "high": 2.009049892425537
+          },
+          {
+            "type": "swing_high_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 2.0146100521087646
           }
         ],
         "pivot_left": 3,
@@ -52930,14 +53031,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPJPY",
         "category": "forex",
@@ -53033,39 +53134,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 40.5,
-          "bullish_score": 40.5,
-          "bearish_score": 0.3,
+          "direction": "bearish",
+          "score": 33.2,
+          "bullish_score": 7.0,
+          "bearish_score": 33.2,
           "score_components": {
-            "ema_alignment": 0.0,
-            "ema_slope": 0.0,
-            "rsi_momentum": 15.0,
-            "macd_momentum": 15.0,
-            "trend_strength": 3.490497496607029,
-            "structure": 7.0,
+            "ema_alignment": 25.0,
+            "ema_slope": 0.2486071962628955,
+            "rsi_momentum": 8.0,
+            "macd_momentum": 0.0,
+            "trend_strength": 0.0,
+            "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 208.60400390625,
-          "ema_fast": 208.42122476695792,
-          "ema_slow": 208.60483412585913,
-          "ema_slow_slope_pct": -0.0256,
-          "rsi14": 54.16189051965566,
-          "atr": 0.26665335991146016,
-          "atr_pct": 0.128,
-          "adx": 21.980994993214058,
-          "plus_di": 22.905648354718576,
-          "minus_di": 22.697752251755457,
-          "macd_histogram": 0.03457396342581373,
-          "swing_high": 208.8489990234375,
+          "close": 208.41299438476562,
+          "ema_fast": 208.42044092103484,
+          "ema_slow": 208.59731099875742,
+          "ema_slow_slope_pct": -0.0207,
+          "rsi14": 48.42897105855796,
+          "atr": 0.29874979262983803,
+          "atr_pct": 0.143,
+          "adx": 21.589454587031135,
+          "plus_di": 18.984420883874144,
+          "minus_di": 26.4869351230059,
+          "macd_histogram": 0.034233899955586344,
+          "swing_high": 208.8509979248047,
           "swing_low": 208.01600646972656,
-          "entry": 208.60400390625,
-          "stop_loss": 207.98934113373542,
-          "take_profit": null,
-          "risk_reward": null,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
-          "execution_status": "no_valid_structural_target",
+          "entry": 208.41299438476562,
+          "stop_loss": 208.86111907371037,
+          "take_profit": 207.5800018310547,
+          "risk_reward": 1.86,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
+          "execution_status": "watchlist_candidate_structural_RR",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -53073,29 +53174,64 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": null,
-      "setup_type": null,
-      "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
-      "targets": [],
-      "invalidation": null,
-      "expires_at": null,
-      "gross_rr": null,
+      "direction": "bearish",
+      "setup_type": "trend_pullback",
+      "status": "conditional",
+      "entry_zone": {
+        "low": 208.38311940550264,
+        "high": 208.4428693640286
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 208.41299438476562,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 208.90874898196347,
+      "targets": [
+        {
+          "price": 208.375,
+          "allocation_pct": 100,
+          "basis": "nearest_confirmed_4h_swing"
+        }
+      ],
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 208.90874898196347
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.077,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": null,
-      "score_adjusted": null,
-      "score_components": {},
-      "missing_evidence": [],
-      "risk_flags": [
-        "multi_timeframe_direction_not_aligned"
+      "score_raw": 43.2,
+      "score_adjusted": 43.2,
+      "score_components": {
+        "technical": 43.20000000000001,
+        "net_rr": null,
+        "fundamental": null,
+        "news": null,
+        "data_quality": null,
+        "independent_evidence": null,
+        "liquidity": null
+      },
+      "missing_evidence": [
+        "instrument_specific_round_trip_cost_not_configured",
+        "fundamental_score",
+        "news_score",
+        "liquidity_score",
+        "data_quality_score",
+        "independent_evidence_score"
       ],
+      "risk_flags": [
+        "net_rr_unavailable_cost_unknown"
+      ],
+      "score_coverage": [
+        "technical"
+      ],
+      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -56884,6 +57020,12 @@
             "at": "2026-12-04 12:00:00+00:00",
             "low": 208.31500244140625,
             "high": 208.45599365234375
+          },
+          {
+            "type": "swing_low_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 208.01600646972656
           }
         ],
         "pivot_left": 3,
@@ -56895,14 +57037,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPCHF",
         "category": "forex",
@@ -56999,33 +57141,33 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 73.7,
-          "bullish_score": 73.7,
+          "score": 58.2,
+          "bullish_score": 58.2,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.2297308340266646,
+            "ema_slope": 0.26464514056190325,
             "rsi_momentum": 15.0,
             "macd_momentum": 15.0,
-            "trend_strength": 3.4252290548094564,
-            "structure": 15.0,
+            "trend_strength": 2.9531087517543178,
+            "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 1.105970025062561,
-          "ema_fast": 1.1041044064328853,
-          "ema_slow": 1.1035683045026876,
-          "ema_slow_slope_pct": 0.0191,
-          "rsi14": 60.443105852511614,
-          "atr": 0.0015894352213467692,
-          "atr_pct": 0.144,
-          "adx": 21.850458109618913,
-          "plus_di": 18.15857062354899,
-          "minus_di": 17.186409450491116,
-          "macd_histogram": 0.00013778866322861343,
-          "swing_high": 1.1061099767684937,
+          "close": 1.1049599647521973,
+          "ema_fast": 1.1041858881775817,
+          "ema_slow": 1.1036228794144332,
+          "ema_slow_slope_pct": 0.0221,
+          "rsi14": 54.50163193618449,
+          "atr": 0.0016673372232277619,
+          "atr_pct": 0.151,
+          "adx": 20.906217503508636,
+          "plus_di": 18.087375201224337,
+          "minus_di": 15.213174878530705,
+          "macd_histogram": 0.00014777382514759234,
+          "swing_high": 1.1065800189971924,
           "swing_low": 1.1013699769973755,
-          "entry": 1.105970025062561,
-          "stop_loss": 1.1012110334752407,
+          "entry": 1.1049599647521973,
+          "stop_loss": 1.1012032432750527,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
@@ -57038,64 +57180,29 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bullish",
-      "setup_type": "trend_pullback",
-      "status": "conditional",
-      "entry_zone": {
-        "low": 1.1058110815404263,
-        "high": 1.1061289685846958
-      },
-      "entry_trigger": {
-        "type": "confirmed_1h_close",
-        "close": 1.105970025062561,
-        "timestamp": "2026-12-04T12:00:00+00:00"
-      },
-      "stop_loss": 1.1010520899531062,
-      "targets": [
-        {
-          "price": 1.1077200174331665,
-          "allocation_pct": 100,
-          "basis": "nearest_confirmed_4h_swing"
-        }
-      ],
-      "invalidation": {
-        "type": "1h_close_beyond_stop",
-        "price": 1.1010520899531062
-      },
-      "expires_at": "2026-12-04T16:00:00+00:00",
-      "gross_rr": 0.356,
+      "setup_type": null,
+      "status": "watchlist",
+      "entry_zone": null,
+      "entry_trigger": null,
+      "stop_loss": null,
+      "targets": [],
+      "invalidation": null,
+      "expires_at": null,
+      "gross_rr": null,
       "net_rr": null,
-      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
+      "stop_rationale": null,
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": 53.87,
-      "score_adjusted": 53.87,
-      "score_components": {
-        "technical": 53.866666666666674,
-        "net_rr": null,
-        "fundamental": null,
-        "news": null,
-        "data_quality": null,
-        "independent_evidence": null,
-        "liquidity": null
-      },
-      "missing_evidence": [
-        "instrument_specific_round_trip_cost_not_configured",
-        "fundamental_score",
-        "news_score",
-        "liquidity_score",
-        "data_quality_score",
-        "independent_evidence_score"
-      ],
+      "score_raw": null,
+      "score_adjusted": null,
+      "score_components": {},
+      "missing_evidence": [],
       "risk_flags": [
-        "net_rr_unavailable_cost_unknown"
+        "no_confirmed_1h_setup_trigger"
       ],
-      "score_coverage": [
-        "technical"
-      ],
-      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -59905,14 +60012,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPCAD",
         "category": "forex",
@@ -60008,38 +60115,38 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 22.0,
-          "bullish_score": 22.0,
-          "bearish_score": 8.5,
+          "direction": "bearish",
+          "score": 63.5,
+          "bullish_score": 0.0,
+          "bearish_score": 63.5,
           "score_components": {
-            "ema_alignment": 0.0,
-            "ema_slope": 0.0,
-            "rsi_momentum": 0.0,
+            "ema_alignment": 25.0,
+            "ema_slope": 0.5323512311920187,
+            "rsi_momentum": 8.0,
             "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 7.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 1.8489500284194946,
-          "ema_fast": 1.8484788539360693,
-          "ema_slow": 1.8507432882722372,
-          "ema_slow_slope_pct": -0.0429,
-          "rsi14": 49.8911038522195,
-          "atr": 0.001691740878079271,
-          "atr_pct": 0.091,
-          "adx": 26.12926839736803,
-          "plus_di": 20.393375873959524,
-          "minus_di": 20.629379672250447,
-          "macd_histogram": 0.00010604432748300991,
+          "close": 1.8436199426651,
+          "ema_fast": 1.8480161004816913,
+          "ema_slow": 1.850463941385683,
+          "ema_slow_slope_pct": -0.0444,
+          "rsi14": 31.86668300854555,
+          "atr": 0.002095908470061646,
+          "atr_pct": 0.114,
+          "adx": 26.8298546174908,
+          "plus_di": 15.285018587087444,
+          "minus_di": 32.43404556592653,
+          "macd_histogram": -0.00013570949580912414,
           "swing_high": 1.8509399890899658,
-          "swing_low": 1.8448100090026855,
-          "entry": 1.8489500284194946,
-          "stop_loss": 1.8446408349148775,
+          "swing_low": 1.8431899547576904,
+          "entry": 1.8436199426651,
+          "stop_loss": 1.8487196177787688,
           "take_profit": null,
           "risk_reward": null,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
@@ -60048,20 +60155,30 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": null,
-      "setup_type": null,
+      "direction": "bearish",
+      "setup_type": "trend_pullback",
       "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
+      "entry_zone": {
+        "low": 1.843410351818094,
+        "high": 1.8438295335121062
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 1.8436199426651,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 1.851359170783978,
       "targets": [],
-      "invalidation": null,
-      "expires_at": null,
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 1.851359170783978
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
       "gross_rr": null,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
       "score_raw": null,
@@ -60069,7 +60186,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "multi_timeframe_direction_not_aligned"
+        "no_valid_structural_stop_or_target"
       ],
       "market_structure": {
         "status": "available",
@@ -63391,6 +63508,12 @@
             "at": "2026-12-04 12:00:00+00:00",
             "low": 1.8471699953079224,
             "high": 1.8481700420379639
+          },
+          {
+            "type": "BOS",
+            "direction": "bearish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 1.8448100090026855
           }
         ],
         "pivot_left": 3,
@@ -63402,14 +63525,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPAUD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPAUD",
         "category": "forex",
@@ -63506,35 +63629,35 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 46.8,
-          "bullish_score": 46.8,
+          "score": 46.6,
+          "bullish_score": 46.6,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.9288231405759184,
+            "ema_slope": 1.009882251545502,
             "rsi_momentum": 8.0,
             "macd_momentum": 7.0,
-            "trend_strength": 5.833805121159568,
+            "trend_strength": 5.597025882181153,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 1.970710039138794,
-          "ema_fast": 1.9646532543275659,
-          "ema_slow": 1.962808118176835,
-          "ema_slow_slope_pct": 0.0774,
-          "rsi14": 69.20738267300933,
-          "atr": 0.002893891670582294,
-          "atr_pct": 0.147,
-          "adx": 26.667610242319135,
-          "plus_di": 26.63287892705986,
-          "minus_di": 8.464203252208147,
-          "macd_histogram": 0.0011056653383699747,
-          "swing_high": 1.9720499515533447,
+          "close": 1.9704300165176392,
+          "ema_fast": 1.965203422155192,
+          "ema_slow": 1.9631070161509845,
+          "ema_slow_slope_pct": 0.0842,
+          "rsi14": 68.1644428924071,
+          "atr": 0.0032507640689333848,
+          "atr_pct": 0.165,
+          "adx": 26.194051764362307,
+          "plus_di": 22.01558603128952,
+          "minus_di": 14.665505393072227,
+          "macd_histogram": 0.0009536036997521242,
+          "swing_high": 1.9742300510406494,
           "swing_low": 1.955649971961975,
-          "entry": 1.970710039138794,
-          "stop_loss": 1.9646906170508982,
-          "take_profit": 1.9871100187301636,
-          "risk_reward": 2.72,
+          "entry": 1.9704300165176392,
+          "stop_loss": 1.9646549298110632,
+          "take_profit": 1.9868299961090088,
+          "risk_reward": 2.84,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
           "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -63545,7 +63668,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bullish",
       "setup_type": null,
@@ -67193,14 +67316,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPNZD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPNZD",
         "category": "forex",
@@ -67297,33 +67420,33 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 72.1,
-          "bullish_score": 72.1,
+          "score": 56.6,
+          "bullish_score": 56.6,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.6067824903255747,
+            "ema_slope": 0.6428792498427427,
             "rsi_momentum": 15.0,
             "macd_momentum": 15.0,
-            "trend_strength": 1.5061983718096617,
-            "structure": 15.0,
+            "trend_strength": 1.0062897594666342,
+            "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 2.41117000579834,
-          "ema_fast": 2.4061022869501327,
-          "ema_slow": 2.4035031778641036,
-          "ema_slow_slope_pct": 0.0506,
-          "rsi14": 66.77237877228474,
-          "atr": 0.0032182857556448566,
-          "atr_pct": 0.133,
-          "adx": 18.012396743619323,
-          "plus_di": 20.78615702573221,
-          "minus_di": 10.098962743559172,
-          "macd_histogram": 0.0004268416993462919,
-          "swing_high": 2.41156005859375,
+          "close": 2.410370111465454,
+          "ema_fast": 2.4065087464277823,
+          "ema_slow": 2.403772469377882,
+          "ema_slow_slope_pct": 0.0536,
+          "rsi14": 63.85429519606339,
+          "atr": 0.0035926971203016416,
+          "atr_pct": 0.149,
+          "adx": 17.01257951893327,
+          "plus_di": 17.289941249399817,
+          "minus_di": 15.955164995167664,
+          "macd_histogram": 0.0004270693187191463,
+          "swing_high": 2.412990093231201,
           "swing_low": 2.4010300636291504,
-          "entry": 2.41117000579834,
-          "stop_loss": 2.4012282259746063,
+          "entry": 2.410370111465454,
+          "stop_loss": 2.401190784838141,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
@@ -67336,30 +67459,20 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bullish",
-      "setup_type": "breakout_retest",
+      "setup_type": null,
       "status": "watchlist",
-      "entry_zone": {
-        "low": 2.4108481772227752,
-        "high": 2.4114918343739045
-      },
-      "entry_trigger": {
-        "type": "confirmed_1h_close",
-        "close": 2.41117000579834,
-        "timestamp": "2026-12-04T12:00:00+00:00"
-      },
-      "stop_loss": 2.4003864064780216,
+      "entry_zone": null,
+      "entry_trigger": null,
+      "stop_loss": null,
       "targets": [],
-      "invalidation": {
-        "type": "1h_close_beyond_stop",
-        "price": 2.4003864064780216
-      },
-      "expires_at": "2026-12-04T16:00:00+00:00",
+      "invalidation": null,
+      "expires_at": null,
       "gross_rr": null,
       "net_rr": null,
-      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
+      "stop_rationale": null,
       "estimated_costs": null,
       "event_risk": null,
       "score_raw": null,
@@ -67367,7 +67480,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_valid_structural_stop_or_target"
+        "no_confirmed_1h_setup_trigger"
       ],
       "market_structure": {
         "status": "available",
@@ -70598,14 +70711,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDJPY",
         "category": "forex",
@@ -70702,35 +70815,35 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 48.2,
-          "bullish_score": 7.0,
-          "bearish_score": 48.2,
+          "score": 48.3,
+          "bullish_score": 0.0,
+          "bearish_score": 48.3,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 1.2265332225966485,
+            "ema_slope": 1.2551741824524232,
             "rsi_momentum": 15.0,
             "macd_momentum": 7.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 105.8479995727539,
-          "ema_fast": 106.07781919106682,
-          "ema_slow": 106.2707949314465,
-          "ema_slow_slope_pct": -0.1022,
-          "rsi14": 40.72214900328003,
-          "atr": 0.2292500713550954,
-          "atr_pct": 0.217,
-          "adx": 24.422387929709995,
-          "plus_di": 16.530820612929418,
-          "minus_di": 26.350194290528037,
-          "macd_histogram": -0.041368156721129756,
+          "close": 105.75499725341797,
+          "ema_fast": 106.04707424462407,
+          "ema_slow": 106.25056757152382,
+          "ema_slow_slope_pct": -0.1046,
+          "rsi14": 38.55513347102462,
+          "atr": 0.24566075438609306,
+          "atr_pct": 0.232,
+          "adx": 23.213994434725535,
+          "plus_di": 19.64551810990732,
+          "minus_di": 22.83351840033613,
+          "macd_histogram": -0.03395749384083832,
           "swing_high": 106.77899932861328,
           "swing_low": 105.52799987792969,
-          "entry": 105.8479995727539,
-          "stop_loss": 106.19187467978655,
-          "take_profit": 104.59700012207031,
-          "risk_reward": 3.64,
+          "entry": 105.75499725341797,
+          "stop_loss": 106.1234883849971,
+          "take_profit": 104.50399780273438,
+          "risk_reward": 3.39,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -70741,7 +70854,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": null,
@@ -74468,6 +74581,12 @@
             "at": "2026-12-04 12:00:00+00:00",
             "low": 105.70099639892578,
             "high": 105.76399993896484
+          },
+          {
+            "type": "swing_low_confirmed",
+            "pivot_index": "2026-12-04 10:00:00+00:00",
+            "confirmed_at": "2026-12-04 13:00:00+00:00",
+            "price": 105.52799987792969
           }
         ],
         "pivot_left": 3,
@@ -74479,14 +74598,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDNZD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDNZD",
         "category": "forex",
@@ -74588,30 +74707,30 @@
           "bearish_score": 22.3,
           "score_components": {
             "ema_alignment": 0.0,
-            "ema_slope": 0.30053197738251214,
+            "ema_slope": 0.345612891715108,
             "rsi_momentum": 15.0,
             "macd_momentum": 7.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 1.2234899997711182,
-          "ema_fast": 1.2246258232532459,
-          "ema_slow": 1.224430736285054,
-          "ema_slow_slope_pct": -0.025,
-          "rsi14": 44.0728516735578,
-          "atr": 0.0018537203160405961,
-          "atr_pct": 0.152,
-          "adx": 25.69173014214231,
-          "plus_di": 14.891796188100326,
-          "minus_di": 22.121177106239898,
-          "macd_histogram": -0.00045510414281295635,
+          "close": 1.2232400178909302,
+          "ema_fast": 1.224493841790168,
+          "ema_slow": 1.2243840414460687,
+          "ema_slow_slope_pct": -0.0288,
+          "rsi14": 43.10680090121917,
+          "atr": 0.00206917294389613,
+          "atr_pct": 0.169,
+          "adx": 26.462387728270283,
+          "plus_di": 12.38824594937297,
+          "minus_di": 26.618141226707564,
+          "macd_histogram": -0.0003647227390781181,
           "swing_high": 1.2294800281524658,
-          "swing_low": 1.2214000225067139,
-          "entry": 1.2234899997711182,
-          "stop_loss": 1.226270580245179,
-          "take_profit": 1.2154099941253662,
-          "risk_reward": 2.91,
+          "swing_low": 1.2198599576950073,
+          "entry": 1.2232400178909302,
+          "stop_loss": 1.2263437773067745,
+          "take_profit": 1.2151600122451782,
+          "risk_reward": 2.6,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -74622,7 +74741,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": null,
@@ -77958,14 +78077,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDCAD",
         "category": "forex",
@@ -78062,33 +78181,33 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 48.4,
-          "bullish_score": 7.0,
-          "bearish_score": 48.4,
+          "score": 56.5,
+          "bullish_score": 0.0,
+          "bearish_score": 56.5,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 1.4317396778454228,
-            "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
+            "ema_slope": 1.5334620993116665,
+            "rsi_momentum": 8.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 0.0,
+            "structure": 7.0,
             "volume_confirmation": null
           },
-          "close": 0.9381899833679199,
-          "ema_fast": 0.9408142651506782,
-          "ema_slow": 0.9428408767518555,
-          "ema_slow_slope_pct": -0.1193,
-          "rsi14": 32.90899839417288,
-          "atr": 0.0020790747326866676,
-          "atr_pct": 0.222,
-          "adx": 29.281482831401256,
-          "plus_di": 10.08939165738635,
-          "minus_di": 21.558674375001434,
-          "macd_histogram": -0.00046988606952227995,
+          "close": 0.9355300068855286,
+          "ema_fast": 0.9403110024587592,
+          "ema_slow": 0.9425541759727838,
+          "ema_slow_slope_pct": -0.1278,
+          "rsi14": 25.864583001089684,
+          "atr": 0.0021855708374106213,
+          "atr_pct": 0.234,
+          "adx": 30.620481577938655,
+          "plus_di": 8.91221204586501,
+          "minus_di": 25.383640924865606,
+          "macd_histogram": -0.0005249014930623244,
           "swing_high": 0.9457899928092957,
-          "swing_low": 0.9354900121688843,
-          "entry": 0.9381899833679199,
-          "stop_loss": 0.9459979002825644,
+          "swing_low": 0.9350799918174744,
+          "entry": 0.9355300068855286,
+          "stop_loss": 0.9460085498930367,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
@@ -78101,7 +78220,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": null,
@@ -80561,14 +80680,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDCHF",
         "category": "forex",
@@ -80670,30 +80789,30 @@
           "bearish_score": 47.7,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.6875997130443956,
+            "ema_slope": 0.7343010463470634,
             "rsi_momentum": 15.0,
             "macd_momentum": 7.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 0.5611900091171265,
-          "ema_fast": 0.5619386297935989,
-          "ema_slow": 0.5621864421455884,
-          "ema_slow_slope_pct": -0.0573,
-          "rsi14": 44.80234050042711,
-          "atr": 0.0017425556788445429,
-          "atr_pct": 0.311,
-          "adx": 29.276362174991302,
-          "plus_di": 11.041943590188284,
-          "minus_di": 19.32770025969915,
-          "macd_histogram": -0.00024074987512580576,
+          "close": 0.56072998046875,
+          "ema_fast": 0.5618235203340896,
+          "ema_slow": 0.5621293260013986,
+          "ema_slow_slope_pct": -0.0612,
+          "rsi14": 42.735204886739915,
+          "atr": 0.00188165915526671,
+          "atr_pct": 0.336,
+          "adx": 30.068834772022797,
+          "plus_di": 9.495253123940632,
+          "minus_di": 22.352504529652045,
+          "macd_histogram": -0.00019380751949410642,
           "swing_high": 0.5653300285339355,
-          "swing_low": 0.5590199828147888,
-          "entry": 0.5611900091171265,
-          "stop_loss": 0.5638038426353933,
-          "take_profit": 0.5548799633979797,
-          "risk_reward": 2.41,
+          "swing_low": 0.5584999918937683,
+          "entry": 0.56072998046875,
+          "stop_loss": 0.56355246920165,
+          "take_profit": 0.5544199347496033,
+          "risk_reward": 2.24,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -80704,7 +80823,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -83140,14 +83259,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDJPY",
         "category": "forex",
@@ -83244,35 +83363,35 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 47.9,
-          "bullish_score": 7.0,
-          "bearish_score": 47.9,
+          "score": 55.9,
+          "bullish_score": 0.0,
+          "bearish_score": 55.9,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.9065335523259943,
+            "ema_slope": 0.8857605034085836,
             "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 86.50199890136719,
-          "ema_fast": 86.60523720353771,
-          "ema_slow": 86.77476501614251,
-          "ema_slow_slope_pct": -0.0755,
-          "rsi14": 42.47704027478726,
-          "atr": 0.16505818805739364,
-          "atr_pct": 0.191,
-          "adx": 35.49740530062353,
-          "plus_di": 14.361269512820131,
-          "minus_di": 24.88058318854196,
-          "macd_histogram": -0.00043884881987239777,
+          "close": 86.4489974975586,
+          "ema_fast": 86.59035723153971,
+          "ema_slow": 86.7619898193353,
+          "ema_slow_slope_pct": -0.0738,
+          "rsi14": 40.359469938254065,
+          "atr": 0.18619678427874053,
+          "atr_pct": 0.215,
+          "adx": 36.069799055167074,
+          "plus_di": 11.821512512473996,
+          "minus_di": 30.032637229460125,
+          "macd_histogram": -0.0007753940308278945,
           "swing_high": 86.9010009765625,
-          "swing_low": 86.33399963378906,
-          "entry": 86.50199890136719,
-          "stop_loss": 86.74958618345327,
-          "take_profit": 85.93499755859375,
-          "risk_reward": 2.29,
+          "swing_low": 86.20800018310547,
+          "entry": 86.4489974975586,
+          "stop_loss": 86.72829267397671,
+          "take_profit": 85.88199615478516,
+          "risk_reward": 2.03,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -83283,29 +83402,64 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
-      "setup_type": null,
-      "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
-      "targets": [],
-      "invalidation": null,
-      "expires_at": null,
-      "gross_rr": null,
+      "setup_type": "trend_pullback",
+      "status": "conditional",
+      "entry_zone": {
+        "low": 86.43037781913073,
+        "high": 86.46761717598646
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 86.4489974975586,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 86.93824033341825,
+      "targets": [
+        {
+          "price": 86.4209976196289,
+          "allocation_pct": 100,
+          "basis": "nearest_confirmed_4h_swing"
+        }
+      ],
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 86.93824033341825
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.057,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": null,
-      "score_adjusted": null,
-      "score_components": {},
-      "missing_evidence": [],
-      "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+      "score_raw": 52.03,
+      "score_adjusted": 52.03,
+      "score_components": {
+        "technical": 52.03333333333333,
+        "net_rr": null,
+        "fundamental": null,
+        "news": null,
+        "data_quality": null,
+        "independent_evidence": null,
+        "liquidity": null
+      },
+      "missing_evidence": [
+        "instrument_specific_round_trip_cost_not_configured",
+        "fundamental_score",
+        "news_score",
+        "liquidity_score",
+        "data_quality_score",
+        "independent_evidence_score"
       ],
+      "risk_flags": [
+        "net_rr_unavailable_cost_unknown"
+      ],
+      "score_coverage": [
+        "technical"
+      ],
+      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -87015,14 +87169,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDCAD",
         "category": "forex",
@@ -87119,38 +87273,38 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 48.1,
-          "bullish_score": 7.0,
-          "bearish_score": 48.1,
+          "score": 64.2,
+          "bullish_score": 0.0,
+          "bearish_score": 64.2,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 1.1107337515559923,
-            "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
+            "ema_slope": 1.1608691743510313,
+            "rsi_momentum": 8.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 0.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 0.7667400240898132,
-          "ema_fast": 0.7680821387826048,
-          "ema_slow": 0.7698425265137795,
-          "ema_slow_slope_pct": -0.0926,
-          "rsi14": 37.311561199588134,
-          "atr": 0.0011049432649803258,
-          "atr_pct": 0.144,
-          "adx": 33.93477360776578,
-          "plus_di": 12.975370981124641,
-          "minus_di": 22.775268329452313,
-          "macd_histogram": -8.431456889568798e-05,
+          "close": 0.764769971370697,
+          "ema_fast": 0.767766694267185,
+          "ema_slow": 0.7696436027826782,
+          "ema_slow_slope_pct": -0.0967,
+          "rsi14": 29.191687206208513,
+          "atr": 0.001263164340241305,
+          "atr_pct": 0.165,
+          "adx": 35.12024936358724,
+          "plus_di": 10.539383862819351,
+          "minus_di": 32.071044355952694,
+          "macd_histogram": -0.00018390853958534666,
           "swing_high": 0.7704700231552124,
-          "swing_low": 0.7656000256538391,
-          "entry": 0.7667400240898132,
-          "stop_loss": 0.7699605099667568,
-          "take_profit": 0.7618700265884399,
-          "risk_reward": 1.51,
+          "swing_low": 0.7641599774360657,
+          "entry": 0.764769971370697,
+          "stop_loss": 0.769976332074283,
+          "take_profit": null,
+          "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -87158,20 +87312,30 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
-      "setup_type": null,
+      "setup_type": "breakout_retest",
       "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
+      "entry_zone": {
+        "low": 0.7646436549366729,
+        "high": 0.7648962878047212
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 0.764769971370697,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 0.7707226560232606,
       "targets": [],
-      "invalidation": null,
-      "expires_at": null,
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 0.7707226560232606
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
       "gross_rr": null,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
       "score_raw": null,
@@ -87179,7 +87343,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "no_valid_structural_stop_or_target"
       ],
       "market_structure": {
         "status": "available",
@@ -90567,6 +90731,12 @@
             "pivot_index": "2026-12-04 09:00:00+00:00",
             "confirmed_at": "2026-12-04 12:00:00+00:00",
             "price": 0.7656000256538391
+          },
+          {
+            "type": "BOS",
+            "direction": "bearish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 0.7656000256538391
           }
         ],
         "pivot_left": 3,
@@ -90578,14 +90748,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDCHF",
         "category": "forex",
@@ -90682,35 +90852,35 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 47.4,
-          "bullish_score": 7.0,
-          "bearish_score": 47.4,
+          "score": 55.4,
+          "bullish_score": 0.0,
+          "bearish_score": 55.4,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.3583553138355011,
+            "ema_slope": 0.3617460807041173,
             "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
+            "macd_momentum": 15.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 0.45862001180648804,
-          "ema_fast": 0.4587663605689548,
-          "ema_slow": 0.4590309001873578,
-          "ema_slow_slope_pct": -0.0299,
-          "rsi14": 47.13013316032735,
-          "atr": 0.0009539631957960872,
-          "atr_pct": 0.208,
-          "adx": 50.42561510979215,
-          "plus_di": 8.520654116115201,
-          "minus_di": 25.93816269409472,
-          "macd_histogram": -1.5422698996200618e-05,
+          "close": 0.4582900106906891,
+          "ema_fast": 0.4587209939138819,
+          "ema_slow": 0.4590018456972924,
+          "ema_slow_slope_pct": -0.0301,
+          "rsi14": 44.004327971774174,
+          "atr": 0.001141537537297931,
+          "atr_pct": 0.249,
+          "adx": 51.78627460630321,
+          "plus_di": 6.611951747339556,
+          "minus_di": 36.70938378960442,
+          "macd_histogram": -1.5716625843979867e-05,
           "swing_high": 0.4601399898529053,
           "swing_low": 0.45500001311302185,
-          "entry": 0.45862001180648804,
-          "stop_loss": 0.4600509566001822,
-          "take_profit": 0.4534800350666046,
-          "risk_reward": 3.59,
+          "entry": 0.4582900106906891,
+          "stop_loss": 0.46000231699663596,
+          "take_profit": 0.45315003395080566,
+          "risk_reward": 3.0,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -90721,7 +90891,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -93679,14 +93849,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CADJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "CADJPY",
         "category": "forex",
@@ -93783,38 +93953,38 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 62.2,
-          "bullish_score": 62.2,
+          "score": 70.3,
+          "bullish_score": 70.3,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.21468728431326412,
+            "ema_slope": 0.28559828550660527,
             "rsi_momentum": 15.0,
             "macd_momentum": 15.0,
             "trend_strength": 0.0,
-            "structure": 7.0,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 112.81400299072266,
-          "ema_fast": 112.74167165715448,
-          "ema_slow": 112.70294660945319,
-          "ema_slow_slope_pct": 0.0179,
-          "rsi14": 54.202229306827284,
-          "atr": 0.15632683813643666,
-          "atr_pct": 0.139,
-          "adx": 11.686540829959586,
-          "plus_di": 18.273337058977173,
-          "minus_di": 14.77075223677813,
-          "macd_histogram": 0.012817554574817638,
-          "swing_high": 112.9219970703125,
+          "close": 113.03299713134766,
+          "ema_fast": 112.76941694041098,
+          "ema_slow": 112.71588976717454,
+          "ema_slow_slope_pct": 0.0238,
+          "rsi14": 63.103850155285045,
+          "atr": 0.19123182420286305,
+          "atr_pct": 0.169,
+          "adx": 13.935865985134408,
+          "plus_di": 28.251492657645002,
+          "minus_di": 11.212212136487173,
+          "macd_histogram": 0.02712966890486074,
+          "swing_high": 113.2239990234375,
           "swing_low": 112.56199645996094,
-          "entry": 112.81400299072266,
-          "stop_loss": 112.579512733518,
-          "take_profit": 113.17400360107422,
-          "risk_reward": 1.54,
+          "entry": 113.03299713134766,
+          "stop_loss": 112.6608771227555,
+          "take_profit": null,
+          "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
           "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
+          "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -93822,42 +93992,42 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bullish",
       "setup_type": "trend_pullback",
       "status": "conditional",
       "entry_zone": {
-        "low": 112.798370306909,
-        "high": 112.8296356745363
+        "low": 113.01387394892737,
+        "high": 113.05212031376794
       },
       "entry_trigger": {
         "type": "confirmed_1h_close",
-        "close": 112.81400299072266,
-        "timestamp": "2026-12-04T12:00:00+00:00"
+        "close": 113.03299713134766,
+        "timestamp": "2026-12-04T13:00:00+00:00"
       },
-      "stop_loss": 112.53073109233365,
+      "stop_loss": 112.52375009512036,
       "targets": [
         {
-          "price": 112.88800048828125,
+          "price": 113.34100341796875,
           "allocation_pct": 100,
           "basis": "nearest_confirmed_4h_swing"
         }
       ],
       "invalidation": {
         "type": "1h_close_beyond_stop",
-        "price": 112.53073109233365
+        "price": 112.52375009512036
       },
-      "expires_at": "2026-12-04T16:00:00+00:00",
-      "gross_rr": 0.261,
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.605,
       "net_rr": null,
       "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": 48.93,
-      "score_adjusted": 48.93,
+      "score_raw": 51.63,
+      "score_adjusted": 51.63,
       "score_components": {
-        "technical": 48.93333333333334,
+        "technical": 51.633333333333326,
         "net_rr": null,
         "fundamental": null,
         "news": null,
@@ -97290,6 +97460,12 @@
             "pivot_index": "2026-12-04 08:00:00+00:00",
             "confirmed_at": "2026-12-04 11:00:00+00:00",
             "price": 112.9219970703125
+          },
+          {
+            "type": "CHoCH",
+            "direction": "bullish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 112.9219970703125
           }
         ],
         "pivot_left": 3,
@@ -97301,14 +97477,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CADCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "CADCHF",
         "category": "forex",
@@ -97405,33 +97581,33 @@
         "1h": {
           "status": "ok",
           "direction": "bullish",
-          "score": 62.8,
-          "bullish_score": 62.8,
+          "score": 71.3,
+          "bullish_score": 71.3,
           "bearish_score": 0.0,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.7558747593223281,
+            "ema_slope": 0.8058720505526473,
             "rsi_momentum": 15.0,
             "macd_momentum": 15.0,
-            "trend_strength": 0.0,
-            "structure": 7.0,
+            "trend_strength": 0.5200821198473253,
+            "structure": 15.0,
             "volume_confirmation": null
           },
-          "close": 0.5981299877166748,
-          "ema_fast": 0.597239328347538,
-          "ema_slow": 0.5962212956300265,
-          "ema_slow_slope_pct": 0.063,
-          "rsi14": 58.923022041808125,
-          "atr": 0.001410446239353795,
-          "atr_pct": 0.236,
-          "adx": 14.880299635150354,
-          "plus_di": 10.801522929523857,
-          "minus_di": 10.888849405138506,
-          "macd_histogram": 4.907980304306536e-05,
-          "swing_high": 0.5983999967575073,
+          "close": 0.5992799997329712,
+          "ema_fast": 0.5974336780032936,
+          "ema_slow": 0.5963412448105341,
+          "ema_slow_slope_pct": 0.0672,
+          "rsi14": 65.43957899705711,
+          "atr": 0.0016468409801480692,
+          "atr_pct": 0.275,
+          "adx": 16.04016423969465,
+          "plus_di": 16.484001060934084,
+          "minus_di": 8.659686698591747,
+          "macd_histogram": 0.00013036197319780854,
+          "swing_high": 0.5999699831008911,
           "swing_low": 0.5949599742889404,
-          "entry": 0.5981299877166748,
-          "stop_loss": 0.5954289832042812,
+          "entry": 0.5992799997329712,
+          "stop_loss": 0.5954053437302017,
           "take_profit": null,
           "risk_reward": null,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
@@ -97444,27 +97620,27 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bullish",
       "setup_type": "trend_pullback",
       "status": "watchlist",
       "entry_zone": {
-        "low": 0.5979889430927394,
-        "high": 0.5982710323406102
+        "low": 0.5991153156349563,
+        "high": 0.599444683830986
       },
       "entry_trigger": {
         "type": "confirmed_1h_close",
-        "close": 0.5981299877166748,
-        "timestamp": "2026-12-04T12:00:00+00:00"
+        "close": 0.5992799997329712,
+        "timestamp": "2026-12-04T13:00:00+00:00"
       },
-      "stop_loss": 0.5946778850410697,
+      "stop_loss": 0.5946306060929109,
       "targets": [],
       "invalidation": {
         "type": "1h_close_beyond_stop",
-        "price": 0.5946778850410697
+        "price": 0.5946306060929109
       },
-      "expires_at": "2026-12-04T16:00:00+00:00",
+      "expires_at": "2026-12-04T17:00:00+00:00",
       "gross_rr": null,
       "net_rr": null,
       "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
@@ -99609,6 +99785,12 @@
             "pivot_index": "2026-12-04 09:00:00+00:00",
             "confirmed_at": "2026-12-04 12:00:00+00:00",
             "price": 0.5983999967575073
+          },
+          {
+            "type": "BOS",
+            "direction": "bullish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 0.5983999967575073
           }
         ],
         "pivot_left": 3,
@@ -99620,14 +99802,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CHFJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "CHFJPY",
         "category": "forex",
@@ -99725,34 +99907,34 @@
           "status": "ok",
           "direction": "bearish",
           "score": 40.5,
-          "bullish_score": 7.0,
+          "bullish_score": 16.7,
           "bearish_score": 40.5,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 0.5149523944833145,
+            "ema_slope": 0.49555633298412616,
             "rsi_momentum": 15.0,
             "macd_momentum": 0.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": null
           },
-          "close": 188.5970001220703,
-          "ema_fast": 188.73537413183965,
-          "ema_slow": 188.99113908020493,
-          "ema_slow_slope_pct": -0.0429,
-          "rsi14": 41.842081685146425,
-          "atr": 0.23706784876238013,
-          "atr_pct": 0.126,
-          "adx": 36.55274090952277,
-          "plus_di": 13.528794562181014,
-          "minus_di": 19.22486295274417,
-          "macd_histogram": 0.011140553200732567,
+          "close": 188.58299255371094,
+          "ema_fast": 188.7208616005893,
+          "ema_slow": 188.97513333406792,
+          "ema_slow_slope_pct": -0.0413,
+          "rsi14": 41.35173784766858,
+          "atr": 0.26549118148191997,
+          "atr_pct": 0.141,
+          "adx": 34.33194356051705,
+          "plus_di": 17.782263620254724,
+          "minus_di": 15.940470200970598,
+          "macd_histogram": 0.007957940110350198,
           "swing_high": 189.0709991455078,
           "swing_low": 188.21099853515625,
-          "entry": 188.5970001220703,
-          "stop_loss": 188.96470104757154,
-          "take_profit": 187.73699951171875,
-          "risk_reward": 2.34,
+          "entry": 188.58299255371094,
+          "stop_loss": 188.9812293259338,
+          "take_profit": 187.72299194335938,
+          "risk_reward": 2.16,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -99763,21 +99945,21 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": "trend_pullback",
       "status": "conditional",
       "entry_zone": {
-        "low": 188.5732933371941,
-        "high": 188.62070690694654
+        "low": 188.55644343556276,
+        "high": 188.60954167185912
       },
       "entry_trigger": {
         "type": "confirmed_1h_close",
-        "close": 188.5970001220703,
-        "timestamp": "2026-12-04T12:00:00+00:00"
+        "close": 188.58299255371094,
+        "timestamp": "2026-12-04T13:00:00+00:00"
       },
-      "stop_loss": 189.1184127152603,
+      "stop_loss": 189.1240973818042,
       "targets": [
         {
           "price": 188.52499389648438,
@@ -99787,10 +99969,10 @@
       ],
       "invalidation": {
         "type": "1h_close_beyond_stop",
-        "price": 189.1184127152603
+        "price": 189.1240973818042
       },
-      "expires_at": "2026-12-04T16:00:00+00:00",
-      "gross_rr": 0.138,
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.107,
       "net_rr": null,
       "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
@@ -103470,14 +103652,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "XAUUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "XAUUSD",
         "category": "commodity",
@@ -103574,39 +103756,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bearish",
-          "score": 49.2,
-          "bullish_score": 7.0,
-          "bearish_score": 49.2,
+          "direction": "bullish",
+          "score": 57.9,
+          "bullish_score": 57.9,
+          "bearish_score": 13.2,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 2.1849424338752588,
+            "ema_slope": 0.0,
             "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
-            "trend_strength": 0.0,
-            "structure": 0.0,
-            "volume_confirmation": 0.0
+            "macd_momentum": 0.0,
+            "trend_strength": 5.900416951632147,
+            "structure": 7.0,
+            "volume_confirmation": 5.0
           },
-          "close": 3672.10009765625,
-          "ema_fast": 3700.112964244366,
-          "ema_slow": 3700.6167216302156,
-          "ema_slow_slope_pct": -0.1821,
-          "rsi14": 39.077590549393946,
-          "atr": 19.415781361080338,
-          "atr_pct": 0.529,
-          "adx": 27.222412828297518,
-          "plus_di": 20.705557868908173,
-          "minus_di": 27.99666837185706,
-          "macd_histogram": -7.791837885209237,
-          "swing_high": 3793.199951171875,
+          "close": 3736.199951171875,
+          "ema_fast": 3703.5498201422242,
+          "ema_slow": 3702.012142396555,
+          "ema_slow_slope_pct": -0.0998,
+          "rsi14": 57.62783591455722,
+          "atr": 24.06465412100317,
+          "atr_pct": 0.644,
+          "adx": 26.800833903264294,
+          "plus_di": 32.34206684419526,
+          "minus_di": 20.974756052039403,
+          "macd_histogram": -2.194822527398438,
+          "swing_high": 3791.0,
           "swing_low": 3653.89990234375,
-          "entry": 3672.10009765625,
-          "stop_loss": 3780.641529307983,
-          "take_profit": null,
-          "risk_reward": null,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
-          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "no_valid_structural_target",
+          "entry": 3736.199951171875,
+          "stop_loss": 3651.4934369316497,
+          "take_profit": 3875.5,
+          "risk_reward": 1.64,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
+          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "execution_status": "watchlist_candidate_structural_RR",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -103614,7 +103796,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00-05:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -106860,14 +107042,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 9.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 9.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "XAGUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "XAGUSD",
         "category": "commodity",
@@ -106964,38 +107146,38 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bearish",
-          "score": 53.6,
-          "bullish_score": 7.0,
-          "bearish_score": 53.6,
+          "direction": "bullish",
+          "score": 37.0,
+          "bullish_score": 37.0,
+          "bearish_score": 16.4,
           "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 6.562220202585323,
+            "ema_alignment": 0.0,
+            "ema_slope": 0.0,
             "rsi_momentum": 15.0,
-            "macd_momentum": 7.0,
-            "trend_strength": 0.0,
-            "structure": 0.0,
-            "volume_confirmation": 0.0
+            "macd_momentum": 0.0,
+            "trend_strength": 10.0,
+            "structure": 7.0,
+            "volume_confirmation": 5.0
           },
-          "close": 43.869998931884766,
-          "ema_fast": 44.49933771957324,
-          "ema_slow": 44.750793395327,
-          "ema_slow_slope_pct": -0.5469,
-          "rsi14": 38.18313864793071,
-          "atr": 0.4442924831510474,
-          "atr_pct": 1.013,
-          "adx": 37.15138722568304,
-          "plus_di": 18.333236454729906,
-          "minus_di": 31.053642586303646,
-          "macd_histogram": -0.15284452071377613,
-          "swing_high": 47.005001068115234,
+          "close": 45.279998779296875,
+          "ema_fast": 44.57368639192787,
+          "ema_slow": 44.77154654763955,
+          "ema_slow_slope_pct": -0.3682,
+          "rsi14": 56.19768173899772,
+          "atr": 0.5329145467324737,
+          "atr_pct": 1.177,
+          "adx": 35.425198968722334,
+          "plus_di": 31.215027965014606,
+          "minus_di": 24.040265364699554,
+          "macd_histogram": -0.014177777624392762,
+          "swing_high": 46.72999954223633,
           "swing_low": 43.20000076293945,
-          "entry": 43.869998931884766,
-          "stop_loss": 46.329429095727214,
-          "take_profit": 40.064998626708984,
-          "risk_reward": 1.55,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
-          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
+          "entry": 45.279998779296875,
+          "stop_loss": 43.1467093082662,
+          "take_profit": 49.084999084472656,
+          "risk_reward": 1.78,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
+          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
@@ -107004,9 +107186,9 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00-05:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": "bearish",
+      "direction": null,
       "setup_type": null,
       "status": "watchlist",
       "entry_zone": null,
@@ -107025,7 +107207,7 @@
       "score_components": {},
       "missing_evidence": [],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "multi_timeframe_direction_not_aligned"
       ],
       "market_structure": {
         "status": "available",
@@ -110154,14 +110336,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 9.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 9.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "WTI",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "WTI",
         "category": "commodity",
@@ -110259,35 +110441,35 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 53.5,
-          "bullish_score": 0.0,
-          "bearish_score": 53.5,
+          "score": 51.6,
+          "bullish_score": 5.0,
+          "bearish_score": 51.6,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 6.465399908163905,
+            "ema_slope": 6.560472640786985,
             "rsi_momentum": 8.0,
             "macd_momentum": 7.0,
             "trend_strength": 0.0,
-            "structure": 7.0,
-            "volume_confirmation": 0.0
+            "structure": 0.0,
+            "volume_confirmation": 5.0
           },
-          "close": 82.41000366210938,
-          "ema_fast": 83.77345362283658,
-          "ema_slow": 84.73222223937776,
-          "ema_slow_slope_pct": -0.5388,
-          "rsi14": 25.90985120439366,
-          "atr": 0.5318130159816945,
-          "atr_pct": 0.645,
-          "adx": 34.657981232461594,
-          "plus_di": 11.10610595983414,
-          "minus_di": 35.238784644183724,
-          "macd_histogram": -0.10166435754607472,
-          "swing_high": 86.12000274658203,
+          "close": 82.54000091552734,
+          "ema_fast": 83.65598193642617,
+          "ema_slow": 84.64625277569735,
+          "ema_slow_slope_pct": -0.5467,
+          "rsi14": 28.513184543518932,
+          "atr": 0.5288267643518637,
+          "atr_pct": 0.641,
+          "adx": 35.38520020962887,
+          "plus_di": 12.532216144369174,
+          "minus_di": 32.906506150942405,
+          "macd_histogram": -0.07803839541968838,
+          "swing_high": 86.05999755859375,
           "swing_low": 82.0199966430664,
-          "entry": 82.41000366210938,
-          "stop_loss": 84.2931791653677,
-          "take_profit": 78.45999908447266,
-          "risk_reward": 2.1,
+          "entry": 82.54000091552734,
+          "stop_loss": 84.29288054020472,
+          "take_profit": 78.43999481201172,
+          "risk_reward": 2.34,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -110298,7 +110480,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00-05:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
       "setup_type": null,
@@ -113436,14 +113618,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 9.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 9.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "BRENT",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "BRENT",
         "category": "commodity",
@@ -113540,38 +113722,38 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "bullish",
-          "score": 19.6,
-          "bullish_score": 19.6,
-          "bearish_score": 0.2,
+          "direction": "bearish",
+          "score": 61.9,
+          "bullish_score": 12.0,
+          "bearish_score": 61.9,
           "score_components": {
-            "ema_alignment": 0.0,
-            "ema_slope": 0.0,
-            "rsi_momentum": 8.0,
-            "macd_momentum": 7.0,
-            "trend_strength": 4.577646773570672,
-            "structure": 0.0,
-            "volume_confirmation": 0.0
+            "ema_alignment": 25.0,
+            "ema_slope": 1.8917061215670827,
+            "rsi_momentum": 15.0,
+            "macd_momentum": 0.0,
+            "trend_strength": 0.0,
+            "structure": 15.0,
+            "volume_confirmation": 5.0
           },
-          "close": 90.76000213623047,
-          "ema_fast": 90.5401544166485,
-          "ema_slow": 91.01253544781869,
-          "ema_slow_slope_pct": -0.0202,
-          "rsi14": 50.772265184101215,
-          "atr": 0.6231342685154393,
-          "atr_pct": 0.687,
-          "adx": 24.155293547141344,
-          "plus_di": 25.251781000656695,
-          "minus_di": 20.01367317331096,
-          "macd_histogram": 0.19309889808178932,
+          "close": 88.22000122070312,
+          "ema_fast": 90.31918744560609,
+          "ema_slow": 90.9030243016573,
+          "ema_slow_slope_pct": -0.1576,
+          "rsi14": 32.9753232598392,
+          "atr": 0.7943392687972606,
+          "atr_pct": 0.9,
+          "adx": 24.841777314038513,
+          "plus_di": 18.394285945615536,
+          "minus_di": 37.14910371444695,
+          "macd_histogram": 0.023174473479687596,
           "swing_high": 91.72000122070312,
-          "swing_low": 88.62000274658203,
-          "entry": 90.76000213623047,
-          "stop_loss": 88.55768931973049,
+          "swing_low": 87.87999725341797,
+          "entry": 88.22000122070312,
+          "stop_loss": 91.79943514758286,
           "take_profit": null,
           "risk_reward": null,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
-          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
+          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "no_valid_structural_target",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
@@ -113580,29 +113762,64 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00-05:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
-      "direction": null,
-      "setup_type": null,
-      "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
-      "targets": [],
-      "invalidation": null,
-      "expires_at": null,
-      "gross_rr": null,
+      "direction": "bearish",
+      "setup_type": "trend_pullback",
+      "status": "conditional",
+      "entry_zone": {
+        "low": 88.1405672938234,
+        "high": 88.29943514758286
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 88.22000122070312,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 91.87886907446257,
+      "targets": [
+        {
+          "price": 88.0999984741211,
+          "allocation_pct": 100,
+          "basis": "nearest_confirmed_4h_swing"
+        }
+      ],
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 91.87886907446257
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.033,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": null,
-      "score_adjusted": null,
-      "score_components": {},
-      "missing_evidence": [],
-      "risk_flags": [
-        "multi_timeframe_direction_not_aligned"
+      "score_raw": 51.3,
+      "score_adjusted": 51.3,
+      "score_components": {
+        "technical": 51.300000000000004,
+        "net_rr": null,
+        "fundamental": null,
+        "news": null,
+        "data_quality": null,
+        "independent_evidence": null,
+        "liquidity": null
+      },
+      "missing_evidence": [
+        "instrument_specific_round_trip_cost_not_configured",
+        "fundamental_score",
+        "news_score",
+        "liquidity_score",
+        "data_quality_score",
+        "independent_evidence_score"
       ],
+      "risk_flags": [
+        "net_rr_unavailable_cost_unknown"
+      ],
+      "score_coverage": [
+        "technical"
+      ],
+      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -117073,6 +117290,12 @@
             "pivot_index": "2026-12-04 08:00:00+00:00",
             "confirmed_at": "2026-12-04 11:00:00+00:00",
             "price": 88.62000274658203
+          },
+          {
+            "type": "CHoCH",
+            "direction": "bearish",
+            "at": "2026-12-04 13:00:00+00:00",
+            "level": 88.62000274658203
           }
         ],
         "pivot_left": 3,
@@ -117084,14 +117307,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 9.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 9.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "BTCUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "BTCUSD",
         "category": "crypto",
@@ -117187,35 +117410,35 @@
         "1h": {
           "status": "ok",
           "direction": "bearish",
-          "score": 60.0,
+          "score": 59.2,
           "bullish_score": 27.0,
-          "bearish_score": 60.0,
+          "bearish_score": 59.2,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 15.0,
+            "ema_slope": 14.201997353300788,
             "rsi_momentum": 15.0,
             "macd_momentum": 0.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": 5.0
           },
-          "close": 51909.5703125,
-          "ema_fast": 52097.65302520392,
-          "ema_slow": 54322.708119842464,
-          "ema_slow_slope_pct": -1.2797,
-          "rsi14": 44.79455991856737,
-          "atr": 1115.4465448987607,
-          "atr_pct": 2.149,
-          "adx": 33.121935552525805,
-          "plus_di": 22.202287594108533,
-          "minus_di": 25.577040778508195,
-          "macd_histogram": 172.7400714287728,
+          "close": 51783.05078125,
+          "ema_fast": 52067.69090673212,
+          "ema_slow": 54223.11371440747,
+          "ema_slow_slope_pct": -1.1835,
+          "rsi14": 44.031871468267624,
+          "atr": 1094.8739122274208,
+          "atr_pct": 2.114,
+          "adx": 31.175862512227788,
+          "plus_di": 21.51023522022915,
+          "minus_di": 24.196372803724735,
+          "macd_histogram": 216.59040256790513,
           "swing_high": 54407.62109375,
           "swing_low": 50018.1484375,
-          "entry": 51909.5703125,
-          "stop_loss": 53582.74012984814,
-          "take_profit": 46929.0,
-          "risk_reward": 2.98,
+          "entry": 51783.05078125,
+          "stop_loss": 53425.361649591134,
+          "take_profit": 47393.578125,
+          "risk_reward": 2.67,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -117226,29 +117449,64 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": "bearish",
-      "setup_type": null,
-      "status": "watchlist",
-      "entry_zone": null,
-      "entry_trigger": null,
-      "stop_loss": null,
-      "targets": [],
-      "invalidation": null,
-      "expires_at": null,
-      "gross_rr": null,
+      "setup_type": "trend_pullback",
+      "status": "conditional",
+      "entry_zone": {
+        "low": 51673.56339002726,
+        "high": 51892.53817247274
+      },
+      "entry_trigger": {
+        "type": "confirmed_1h_close",
+        "close": 51783.05078125,
+        "timestamp": "2026-12-04T13:00:00+00:00"
+      },
+      "stop_loss": 54626.59587619548,
+      "targets": [
+        {
+          "price": 51085.9296875,
+          "allocation_pct": 100,
+          "basis": "nearest_confirmed_4h_swing"
+        }
+      ],
+      "invalidation": {
+        "type": "1h_close_beyond_stop",
+        "price": 54626.59587619548
+      },
+      "expires_at": "2026-12-04T17:00:00+00:00",
+      "gross_rr": 0.245,
       "net_rr": null,
-      "stop_rationale": null,
+      "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
       "event_risk": null,
-      "score_raw": null,
-      "score_adjusted": null,
-      "score_components": {},
-      "missing_evidence": [],
-      "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+      "score_raw": 62.07,
+      "score_adjusted": 62.07,
+      "score_components": {
+        "technical": 62.06666666666666,
+        "net_rr": null,
+        "fundamental": null,
+        "news": null,
+        "data_quality": null,
+        "independent_evidence": null,
+        "liquidity": null
+      },
+      "missing_evidence": [
+        "instrument_specific_round_trip_cost_not_configured",
+        "fundamental_score",
+        "news_score",
+        "liquidity_score",
+        "data_quality_score",
+        "independent_evidence_score"
       ],
+      "risk_flags": [
+        "net_rr_unavailable_cost_unknown"
+      ],
+      "score_coverage": [
+        "technical"
+      ],
+      "score_method": "weighted_available_components_renormalized; not probability; incomplete coverage cannot be active",
       "market_structure": {
         "status": "available",
         "events": [
@@ -121355,6 +121613,12 @@
             "pivot_index": "2026-12-04 08:00:00+00:00",
             "confirmed_at": "2026-12-04 11:00:00+00:00",
             "price": 50018.1484375
+          },
+          {
+            "type": "bullish_FVG",
+            "at": "2026-12-04 13:00:00+00:00",
+            "low": 51341.19921875,
+            "high": 51688.7109375
           }
         ],
         "pivot_left": 3,
@@ -121366,14 +121630,14 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "ETHUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "ETHUSD",
         "category": "crypto",
@@ -121468,39 +121732,39 @@
         },
         "1h": {
           "status": "ok",
-          "direction": "neutral",
-          "score": 22.5,
-          "bullish_score": 22.5,
-          "bearish_score": 19.4,
+          "direction": "bullish",
+          "score": 28.9,
+          "bullish_score": 28.9,
+          "bearish_score": 18.3,
           "score_components": {
             "ema_alignment": 0.0,
             "ema_slope": 0.0,
             "rsi_momentum": 0.0,
             "macd_momentum": 15.0,
-            "trend_strength": 2.463693286107942,
-            "structure": 0.0,
+            "trend_strength": 1.9486480655177463,
+            "structure": 7.0,
             "volume_confirmation": 5.0
           },
-          "close": 1578.010009765625,
-          "ema_fast": 1574.7507526890126,
-          "ema_slow": 1599.5459416404344,
-          "ema_slow_slope_pct": -0.5324,
-          "rsi14": 49.11519909443701,
-          "atr": 26.65042974562587,
-          "atr_pct": 1.689,
-          "adx": 19.927386572215884,
-          "plus_di": 26.52074700529089,
-          "minus_di": 24.497146078675435,
-          "macd_histogram": 0.7458395138578595,
+          "close": 1577.199951171875,
+          "ema_fast": 1574.9840096873804,
+          "ema_slow": 1598.6696282887262,
+          "ema_slow_slope_pct": -0.4403,
+          "rsi14": 48.87473503314418,
+          "atr": 26.414683019933843,
+          "atr_pct": 1.675,
+          "adx": 18.897296131035493,
+          "plus_di": 25.62498355389333,
+          "minus_di": 22.950366307876454,
+          "macd_histogram": 1.8838970507702584,
           "swing_high": 1660.0,
           "swing_low": 1532.760009765625,
-          "entry": null,
-          "stop_loss": null,
-          "take_profit": null,
-          "risk_reward": null,
-          "stop_basis": "not_applicable",
-          "target_basis": "not_applicable",
-          "execution_status": "direction_not_confirmed",
+          "entry": 1577.199951171875,
+          "stop_loss": 1530.1185414636316,
+          "take_profit": 1704.43994140625,
+          "risk_reward": 2.7,
+          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
+          "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
+          "execution_status": "watchlist_candidate_structural_RR",
           "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
           "score_type": "multi_factor_rule_based_strength_not_probability"
         }
@@ -121508,7 +121772,7 @@
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
         "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "1h": "2026-12-04T13:00:00+00:00"
       },
       "direction": null,
       "setup_type": null,
@@ -125499,6 +125763,12 @@
             "at": "2026-12-04 11:00:00+00:00",
             "low": 1551.4599609375,
             "high": 1560.1199951171875
+          },
+          {
+            "type": "bullish_FVG",
+            "at": "2026-12-04 13:00:00+00:00",
+            "low": 1570.199951171875,
+            "high": 1570.6500244140625
           }
         ],
         "pivot_left": 3,
@@ -125510,13 +125780,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 57.6,
-      "daily_context_age_hours": 14.0
+      "quote_age_minutes": 3.9,
+      "daily_context_age_hours": 14.1
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRR",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRR",
@@ -125578,7 +125848,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "GOLD_18K_IRR",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "GOLD_18K_IRR",
@@ -125640,7 +125910,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USDT_IRR",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USDT_IRR",
@@ -125702,7 +125972,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRR_FREE",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRR_FREE",
@@ -125764,7 +126034,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRT_FREE",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRT_FREE",
@@ -125826,7 +126096,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "BTC_IRT",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "BTC_IRT",
@@ -125888,7 +126158,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "ETH_IRT",
-      "analysis_cutoff_utc": "2026-12-04T13:57:34.434579+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "ETH_IRT",
