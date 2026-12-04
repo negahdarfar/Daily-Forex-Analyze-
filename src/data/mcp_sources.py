@@ -38,14 +38,21 @@ def _decode_tool_result(result: Any) -> Any:
     if isinstance(structured, (dict, list)):
         return structured
     content = getattr(result, "content", None) or []
+    previews: list[str] = []
     for item in content:
         text = getattr(item, "text", None)
         if isinstance(text, str):
+            compact = " ".join(text.split())
+            if compact:
+                previews.append(compact[:240])
+            if compact.lower().startswith("error:"):
+                raise ValueError(f"MCP tool returned an error: {compact[:240]}")
             try:
                 return json.loads(text)
             except json.JSONDecodeError:
                 continue
-    raise ValueError("MCP tool returned no structured JSON content")
+    detail = f"; response: {previews[0]}" if previews else ""
+    raise ValueError(f"MCP tool returned no structured JSON content{detail}")
 
 
 def normalize_okx_candles(
