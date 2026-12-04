@@ -45,10 +45,16 @@ class ProjectConfigurationTests(unittest.TestCase):
             "source_status": {"Yahoo Finance": "available", "OKX via fin-data-mcp": "available"},
             "source_candidates": 1,
             "mcp_quote_proxy_crosscheck": compact,
+            "mcp_status_detail": None,
         })
         self.assertEqual(row["sources_checked"], ["Yahoo Finance", "CohenD/fin-data-mcp", "OKX"])
         self.assertEqual(row["provider_status"]["OKX via fin-data-mcp"], "available")
         self.assertEqual(row["mcp_quote_proxy_crosscheck"]["difference_pct_vs_yahoo_usd"], 0.05)
+        error_row = _manifest_market_source_row({
+            "provider": "Yahoo Finance", "status": "available",
+            "mcp_status_detail": {"status": "error", "reason": "TimeoutError: provider did not respond"},
+        })
+        self.assertEqual(error_row["mcp_status_detail"]["status"], "error")
 
 
     def test_asset_universe_has_expected_coverage(self):
