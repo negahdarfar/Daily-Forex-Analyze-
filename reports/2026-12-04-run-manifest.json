@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "98df399a92c110bfb94e",
-  "analysis_cutoff_utc": "2026-12-04T13:45:05.183695+00:00",
-  "generated_at_utc": "2026-12-04T13:47:56.538512+00:00",
+  "run_id": "c2146548e9245671851f",
+  "analysis_cutoff_utc": "2026-12-04T13:51:33.141021+00:00",
+  "generated_at_utc": "2026-12-04T13:54:26.692394+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -27,7 +27,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GBPUSD": {
         "provider": "Yahoo Finance",
@@ -40,7 +41,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "AUDUSD": {
         "provider": "Yahoo Finance",
@@ -53,7 +55,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "NZDUSD": {
         "provider": "Yahoo Finance",
@@ -66,7 +69,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "USDJPY": {
         "provider": "Yahoo Finance",
@@ -79,7 +83,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "USDCHF": {
         "provider": "Yahoo Finance",
@@ -92,7 +97,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "USDCAD": {
         "provider": "Yahoo Finance",
@@ -105,7 +111,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "EURGBP": {
         "provider": "Yahoo Finance",
@@ -118,7 +125,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "EURJPY": {
         "provider": "Yahoo Finance",
@@ -131,7 +139,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "EURCHF": {
         "provider": "Yahoo Finance",
@@ -144,7 +153,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "EURCAD": {
         "provider": "Yahoo Finance",
@@ -157,7 +167,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "EURAUD": {
         "provider": "Yahoo Finance",
@@ -170,7 +181,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "EURNZD": {
         "provider": "Yahoo Finance",
@@ -183,7 +195,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GBPJPY": {
         "provider": "Yahoo Finance",
@@ -196,7 +209,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GBPCHF": {
         "provider": "Yahoo Finance",
@@ -209,7 +223,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GBPCAD": {
         "provider": "Yahoo Finance",
@@ -222,7 +237,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GBPAUD": {
         "provider": "Yahoo Finance",
@@ -235,7 +251,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GBPNZD": {
         "provider": "Yahoo Finance",
@@ -248,7 +265,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "AUDJPY": {
         "provider": "Yahoo Finance",
@@ -261,7 +279,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "AUDNZD": {
         "provider": "Yahoo Finance",
@@ -274,7 +293,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "AUDCAD": {
         "provider": "Yahoo Finance",
@@ -287,7 +307,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "AUDCHF": {
         "provider": "Yahoo Finance",
@@ -300,7 +321,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "NZDJPY": {
         "provider": "Yahoo Finance",
@@ -313,7 +335,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "NZDCAD": {
         "provider": "Yahoo Finance",
@@ -326,7 +349,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "NZDCHF": {
         "provider": "Yahoo Finance",
@@ -339,7 +363,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "CADJPY": {
         "provider": "Yahoo Finance",
@@ -352,7 +377,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "CADCHF": {
         "provider": "Yahoo Finance",
@@ -365,7 +391,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "CHFJPY": {
         "provider": "Yahoo Finance",
@@ -378,7 +405,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "XAUUSD": {
         "provider": "Yahoo Finance",
@@ -391,7 +419,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "XAGUSD": {
         "provider": "Yahoo Finance",
@@ -404,7 +433,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "WTI": {
         "provider": "Yahoo Finance",
@@ -417,7 +447,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "BRENT": {
         "provider": "Yahoo Finance",
@@ -430,7 +461,8 @@
           "Yahoo Finance": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "BTCUSD": {
         "provider": "Yahoo Finance",
@@ -446,7 +478,11 @@
           "OKX via fin-data-mcp": "error"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": {
+          "status": "error",
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"
+        }
       },
       "ETHUSD": {
         "provider": "Yahoo Finance",
@@ -462,7 +498,11 @@
           "OKX via fin-data-mcp": "error"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": {
+          "status": "error",
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"
+        }
       },
       "USD_IRR": {
         "provider": "not_configured",
@@ -471,7 +511,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "GOLD_18K_IRR": {
         "provider": "not_configured",
@@ -480,7 +521,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "USDT_IRR": {
         "provider": "not_configured",
@@ -489,7 +531,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "USD_IRR_FREE": {
         "provider": "not_configured",
@@ -498,7 +541,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "USD_IRT_FREE": {
         "provider": "not_configured",
@@ -507,7 +551,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "BTC_IRT": {
         "provider": "not_configured",
@@ -516,7 +561,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       },
       "ETH_IRT": {
         "provider": "not_configured",
@@ -525,7 +571,8 @@
         "sources_checked": [],
         "provider_status": {},
         "source_candidates": null,
-        "mcp_quote_proxy_crosscheck": null
+        "mcp_quote_proxy_crosscheck": null,
+        "mcp_status_detail": null
       }
     },
     "global_calendar": "available",
@@ -536,14 +583,14 @@
     "market_assets": 41,
     "available_assets": 34,
     "news_items": 61,
-    "analysis_candidates": 6,
+    "analysis_candidates": 8,
     "ranked_fx_pairs": 10,
     "verified_expert_symbols": 0
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "5d97672617efa545ab8d79db523e4c56120550b8da0d45b1e1b0348bf8c79c9a",
-  "opportunities_json_sha256": "ee5f3cfe04e282bf46904c06526369099150ff0a96f479be37b2f169bedd55f1",
+  "report_sha256": "8e41fb3e4dc27e4e322a1d89e46826bd41bddc50265d79c4df2fdb7c6dbbe96d",
+  "opportunities_json_sha256": "f01b11532be3b836bc87193b8181bfc9ad6fb4014403e80838c2dbb12025fbba",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
