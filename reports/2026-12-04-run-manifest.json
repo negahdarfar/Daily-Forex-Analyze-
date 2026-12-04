@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "5940b8c7e64c39358bef",
-  "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
-  "generated_at_utc": "2026-12-04T14:12:44.280148+00:00",
+  "run_id": "c57810ffcd3247cdb9a1",
+  "analysis_cutoff_utc": "2026-12-04T14:15:26.838086+00:00",
+  "generated_at_utc": "2026-12-04T14:18:18.088639+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -469,13 +469,29 @@
         "status": "available",
         "market_timestamp": "2026-12-04T00:00:00+00:00",
         "sources_checked": [
-          "Yahoo Finance"
+          "Yahoo Finance",
+          "CohenD/fin-data-mcp",
+          "OKX"
         ],
         "provider_status": {
-          "Yahoo Finance": "available"
+          "Yahoo Finance": "available",
+          "OKX via fin-data-mcp": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null,
+        "mcp_quote_proxy_crosscheck": {
+          "provider": "OKX via fin-data-mcp",
+          "status": "available",
+          "market_timestamp": "2026-12-03T16:00:00+00:00",
+          "close": 54679.5,
+          "market_quote_currency": "USDT",
+          "quote_currency_proxy": true,
+          "quote_proxy_note": "OKX USDT-quoted spot proxy; not an exact USD-quoted instrument.",
+          "difference_pct_vs_yahoo_usd": 3.63642,
+          "sources_checked": [
+            "CohenD/fin-data-mcp",
+            "OKX"
+          ]
+        },
         "mcp_status_detail": null
       },
       "ETHUSD": {
@@ -483,13 +499,29 @@
         "status": "available",
         "market_timestamp": "2026-12-04T00:00:00+00:00",
         "sources_checked": [
-          "Yahoo Finance"
+          "Yahoo Finance",
+          "CohenD/fin-data-mcp",
+          "OKX"
         ],
         "provider_status": {
-          "Yahoo Finance": "available"
+          "Yahoo Finance": "available",
+          "OKX via fin-data-mcp": "available"
         },
         "source_candidates": 1,
-        "mcp_quote_proxy_crosscheck": null,
+        "mcp_quote_proxy_crosscheck": {
+          "provider": "OKX via fin-data-mcp",
+          "status": "available",
+          "market_timestamp": "2026-12-03T16:00:00+00:00",
+          "close": 1611.27,
+          "market_quote_currency": "USDT",
+          "quote_currency_proxy": true,
+          "quote_proxy_note": "OKX USDT-quoted spot proxy; not an exact USD-quoted instrument.",
+          "difference_pct_vs_yahoo_usd": 0.01956,
+          "sources_checked": [
+            "CohenD/fin-data-mcp",
+            "OKX"
+          ]
+        },
         "mcp_status_detail": null
       },
       "USD_IRR": {
@@ -577,8 +609,8 @@
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "b7ae742f5ceb48fcabf5b0b559aa33bcb1da46e85fb23f201d157d0623b7bf9e",
-  "opportunities_json_sha256": "11aa5f4be745a090f159a7cb35323f2b6990afd74a1f414fd93f26357a14e2a1",
+  "report_sha256": "f6ff0c62dd9a59a41c653798936f160468a98750a8531c9ecb0bc1fcd3d652b7",
+  "opportunities_json_sha256": "d1315b8cd3ed4b74c0d6bb6ade28ead4a1ce04a13fc1e933ce14e42384173570",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
