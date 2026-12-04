@@ -164,6 +164,17 @@ def _exclude_unfinished_daily_bar(result: dict[str, Any], interval: str) -> dict
     })
     return updated
 
+def _candidate_timestamp(item: dict[str, Any]) -> float:
+    """Return a sortable UTC timestamp; incomplete optional feeds sort last."""
+    try:
+        stamp = pd.Timestamp(item.get("market_timestamp"))
+        if pd.isna(stamp):
+            return float("-inf")
+        return float(stamp.timestamp())
+    except (TypeError, ValueError, OverflowError):
+        return float("-inf")
+
+
 def fetch_asset_history(
     asset: dict[str, Any], period: str = "6mo", interval: str = "1d", timeout: int = 10
 ) -> dict[str, Any]:
