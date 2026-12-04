@@ -15,11 +15,42 @@ from src.data.source_registry import load_source_registry, summarize_source_regi
 from src.data.official_data import fetch_ecb_reference_rates, fetch_world_bank_inflation, fetch_bls_macro, fetch_cftc_cot, fetch_fred_public_series
 from src.experts.forecast_tracking import evaluate_forecast
 from src.experts.analysis_ingestion import extract_analysis_candidates
+from src.main import _compact_mcp_quote_proxy, _manifest_market_source_row
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class ProjectConfigurationTests(unittest.TestCase):
+    def test_run_manifest_records_mcp_proxy_and_checked_sources(self):
+        proxy = {
+            "provider": "OKX via fin-data-mcp",
+            "status": "available",
+            "market_timestamp": "2026-12-04T12:00:00+00:00",
+            "close": 100050.0,
+            "history": object(),
+            "market_quote_currency": "USDT",
+            "quote_currency_proxy": True,
+            "quote_proxy_note": "USDT proxy",
+            "difference_pct_vs_yahoo_usd": 0.05,
+            "sources_checked": ["CohenD/fin-data-mcp", "OKX"],
+        }
+        compact = _compact_mcp_quote_proxy(proxy)
+        self.assertNotIn("history", compact)
+        self.assertEqual(compact["provider"], "OKX via fin-data-mcp")
+        row = _manifest_market_source_row({
+            "provider": "Yahoo Finance",
+            "status": "available",
+            "market_timestamp": "2026-12-04T00:00:00+00:00",
+            "sources_checked": "Yahoo Finance, CohenD/fin-data-mcp, OKX",
+            "source_status": {"Yahoo Finance": "available", "OKX via fin-data-mcp": "available"},
+            "source_candidates": 1,
+            "mcp_quote_proxy_crosscheck": compact,
+        })
+        self.assertEqual(row["sources_checked"], ["Yahoo Finance", "CohenD/fin-data-mcp", "OKX"])
+        self.assertEqual(row["provider_status"]["OKX via fin-data-mcp"], "available")
+        self.assertEqual(row["mcp_quote_proxy_crosscheck"]["difference_pct_vs_yahoo_usd"], 0.05)
+
+
     def test_asset_universe_has_expected_coverage(self):
         assets = json.loads((ROOT / "config/assets.json").read_text(encoding="utf-8"))
         self.assertEqual(len(assets["forex"]), 28)

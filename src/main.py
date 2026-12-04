@@ -66,6 +66,32 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _compact_mcp_quote_proxy(value: Any) -> dict[str, Any] | None:
+    """Keep MCP cross-check provenance in reports without serializing candle frames."""
+    if not isinstance(value, dict):
+        return None
+    keys = (
+        "provider", "status", "market_timestamp", "close",
+        "market_quote_currency", "quote_currency_proxy", "quote_proxy_note",
+        "difference_pct_vs_yahoo_usd", "sources_checked",
+    )
+    return {key: value[key] for key in keys if key in value}
+
+
+def _manifest_market_source_row(row: dict[str, Any]) -> dict[str, Any]:
+    """Capture selected and checked provider evidence for reproducible source audits."""
+    checked = row.get("sources_checked") or ""
+    return {
+        "provider": row.get("provider"),
+        "status": row.get("status"),
+        "market_timestamp": row.get("market_timestamp"),
+        "sources_checked": [item.strip() for item in checked.split(",") if item.strip()],
+        "provider_status": row.get("source_status", {}),
+        "source_candidates": row.get("source_candidates"),
+        "mcp_quote_proxy_crosscheck": row.get("mcp_quote_proxy_crosscheck"),
+    }
+
+
 def main() -> None:
     assets = load_json(ROOT / "config" / "assets.json")
     settings = load_json(ROOT / "config" / "settings.json")
@@ -134,6 +160,9 @@ def main() -> None:
             "source_trust": fetched.get("source_trust"),
             "source_status": fetched.get("source_status", {}),
             "source_candidates": fetched.get("source_candidates"),
+            "mcp_quote_proxy_crosscheck": _compact_mcp_quote_proxy(
+                fetched.get("mcp_quote_proxy_crosscheck")
+            ),
             "reason": fetched.get("reason", "—")
         }
         if fetched.get("status") == "available":
@@ -472,11 +501,8 @@ def main() -> None:
     json_out.write_text(json_text, encoding="utf-8")
     source_statuses = {
         "market_assets": {
-            row.get("asset"): {
-                "provider": row.get("provider"),
-                "status": row.get("status"),
-                "market_timestamp": row.get("market_timestamp"),
-            } for row in results
+            row.get("asset"): _manifest_market_source_row(row)
+            for row in results
         },
         "global_calendar": economic_calendar.get("status"),
         "BIS_policy_rates": policy_rates.get("status"),
