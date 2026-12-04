@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "run_id": "b53e58110739d7085bab",
-  "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
-  "generated_at_utc": "2026-12-04T14:06:46.803186+00:00",
+  "run_id": "5940b8c7e64c39358bef",
+  "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
+  "generated_at_utc": "2026-12-04T14:12:44.135034+00:00",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
     "settings.json": "0db3a17abb05eaf948426f8a351c334f8aa066958eb386fa86fc6e53c32c3b39",
@@ -15,7 +15,7 @@
   },
   "ranking": {
     "schema_version": "1.0.0",
-    "ranked_at_utc": "2026-12-04T14:06:46.801341+00:00",
+    "ranked_at_utc": "2026-12-04T14:12:44.133255+00:00",
     "count": 0,
     "opportunities": [],
     "conditional_count": 7,
@@ -28,7 +28,7 @@
   },
   "fx_ranking": {
     "schema_version": "1.0.0",
-    "generated_at_utc": "2026-12-04T14:06:46.801288+00:00",
+    "generated_at_utc": "2026-12-04T14:12:44.133216+00:00",
     "ranking_type": "FX research shortlist; not an entry signal",
     "requested_max_pairs": 10,
     "ranked_count": 10,
@@ -37,7 +37,7 @@
       {
         "symbol": "USDCHF",
         "direction": "bullish",
-        "score": 77.16,
+        "score": 77.0,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -84,7 +84,7 @@
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 60.89,
           "market_structure": 90.0
@@ -107,7 +107,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 0.8483499884605408,
         "rsi": 67.01076004685225,
         "adx": 21.17874250587492,
@@ -121,7 +121,7 @@
       {
         "symbol": "NZDCAD",
         "direction": "bearish",
-        "score": 75.13,
+        "score": 75.0,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -168,7 +168,7 @@
           "cot_positioning": 55.75,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 54.644999999999996,
           "market_structure": 90.0
@@ -191,7 +191,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 0.7726600170135498,
         "rsi": 23.596203577473673,
         "adx": 25.713343780086166,
@@ -205,7 +205,7 @@
       {
         "symbol": "GBPNZD",
         "direction": "bullish",
-        "score": 74.38,
+        "score": 74.24,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -252,7 +252,7 @@
           "cot_positioning": 59.275,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 50.075,
           "market_structure": 90.0
@@ -275,7 +275,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 2.39667010307312,
         "rsi": 57.21685279885793,
         "adx": 20.636571987776726,
@@ -289,7 +289,7 @@
       {
         "symbol": "AUDNZD",
         "direction": "bearish",
-        "score": 73.9,
+        "score": 73.77,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -336,7 +336,7 @@
           "cot_positioning": 68.725,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 55.39,
           "market_structure": 90.0
@@ -359,7 +359,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 1.2218199968338013,
         "rsi": 46.973641927794276,
         "adx": 19.668536241782768,
@@ -373,7 +373,7 @@
       {
         "symbol": "NZDJPY",
         "direction": "bearish",
-        "score": 73.81,
+        "score": 73.68,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -420,7 +420,7 @@
           "cot_positioning": 65.4,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 55.905,
           "market_structure": 60.0
@@ -443,7 +443,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 87.18900299072266,
         "rsi": 41.703263149154985,
         "adx": 27.364161851072488,
@@ -457,7 +457,7 @@
       {
         "symbol": "USDJPY",
         "direction": "bullish",
-        "score": 72.65,
+        "score": 72.49,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -504,7 +504,7 @@
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 53.97,
           "market_structure": 90.0
@@ -527,7 +527,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 160.5780029296875,
         "rsi": 66.09494864217106,
         "adx": 12.414959176761355,
@@ -541,7 +541,7 @@
       {
         "symbol": "NZDUSD",
         "direction": "bearish",
-        "score": 70.78,
+        "score": 70.62,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -588,7 +588,7 @@
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 59.875,
           "market_structure": 60.0
@@ -611,7 +611,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 0.5430915951728821,
         "rsi": 31.796977833154315,
         "adx": 41.975794235119906,
@@ -625,7 +625,7 @@
       {
         "symbol": "CHFJPY",
         "direction": "bearish",
-        "score": 69.89,
+        "score": 69.76,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -672,7 +672,7 @@
           "cot_positioning": 47.45,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 56.92,
           "market_structure": 90.0
@@ -695,7 +695,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 189.25791931152344,
         "rsi": 40.696810473310016,
         "adx": 17.92699896847432,
@@ -709,7 +709,7 @@
       {
         "symbol": "CADCHF",
         "direction": "bullish",
-        "score": 69.69,
+        "score": 69.56,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -756,7 +756,7 @@
           "cot_positioning": 37.8,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 55.66,
           "market_structure": 75.0
@@ -779,7 +779,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 0.5960599780082703,
         "rsi": 71.10489391052636,
         "adx": 16.87333903908284,
@@ -793,7 +793,7 @@
       {
         "symbol": "GBPCHF",
         "direction": "bullish",
-        "score": 69.24,
+        "score": 69.11,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -840,7 +840,7 @@
           "cot_positioning": 41.325,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 84.88333333333334,
+          "data_freshness": 82.65555555555557,
           "calendar_risk": 100.0,
           "currency_strength": 51.09,
           "market_structure": 90.0
@@ -863,7 +863,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 14.1,
+        "data_age_hours": 14.2,
         "price": 1.104159951210022,
         "rsi": 54.79602036999321,
         "adx": 16.929318295356705,
@@ -904,7 +904,7 @@
       "expert_consensus_threshold": 2,
       "us_calendar_status": "available",
       "us_calendar_scope": "major_fx_high_medium_with_us_official_schedule_supplement",
-      "us_calendar_updated_at": "2026-12-04T14:06:45+00:00",
+      "us_calendar_updated_at": "2026-12-04T14:12:43+00:00",
       "non_us_calendar_covered": false
     },
     "limitations": [
@@ -939,11 +939,11 @@
       "CHF"
     ],
     "coverage": "major_fx_high_medium_with_us_official_schedule_supplement",
-    "collected_at": "2026-12-04T14:06:45.586709+00:00",
-    "server_time": "2026-12-04T14:06:45+00:00",
-    "updated_at": "2026-12-04T14:06:45+00:00",
+    "collected_at": "2026-12-04T14:12:42.778599+00:00",
+    "server_time": "2026-12-04T14:12:43+00:00",
+    "updated_at": "2026-12-04T14:12:43+00:00",
     "age_minutes": 0.0,
-    "server_clock_delta_minutes": 0.01,
+    "server_clock_delta_minutes": 0.0,
     "events": [
       {
         "source": "dol",
@@ -3346,7 +3346,7 @@
       "AUD",
       "NZD"
     ],
-    "collected_at": "2026-12-04T14:06:46.272370+00:00",
+    "collected_at": "2026-12-04T14:12:43.406028+00:00",
     "start_period": "2025-10-30",
     "max_age_days": 14,
     "available_currency_count": 8,
@@ -3865,7 +3865,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "EURUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURUSD",
@@ -7686,13 +7686,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPUSD",
@@ -12143,13 +12143,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDUSD",
@@ -16588,13 +16588,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDUSD",
@@ -21183,13 +21183,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "USDJPY",
@@ -25202,13 +25202,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDCHF",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "USDCHF",
@@ -29305,13 +29305,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDCAD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "USDCAD",
@@ -32244,13 +32244,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURGBP",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURGBP",
@@ -35609,13 +35609,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURJPY",
@@ -39681,13 +39681,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURCHF",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURCHF",
@@ -42434,13 +42434,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURCAD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURCAD",
@@ -45827,13 +45827,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURAUD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURAUD",
@@ -49336,13 +49336,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURNZD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "EURNZD",
@@ -53031,13 +53031,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPJPY",
@@ -57037,13 +57037,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPCHF",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPCHF",
@@ -60012,13 +60012,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPCAD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPCAD",
@@ -63525,13 +63525,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPAUD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPAUD",
@@ -67316,13 +67316,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPNZD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "GBPNZD",
@@ -70711,13 +70711,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDJPY",
@@ -74598,13 +74598,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDNZD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDNZD",
@@ -78077,13 +78077,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDCAD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDCAD",
@@ -80680,13 +80680,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDCHF",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "AUDCHF",
@@ -83259,13 +83259,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDJPY",
@@ -87169,13 +87169,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDCAD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDCAD",
@@ -90748,13 +90748,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDCHF",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "NZDCHF",
@@ -93849,13 +93849,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CADJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "CADJPY",
@@ -97477,13 +97477,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CADCHF",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "CADCHF",
@@ -99802,13 +99802,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CHFJPY",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "CHFJPY",
@@ -103652,13 +103652,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "XAUUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "XAUUSD",
@@ -103765,27 +103765,27 @@
             "ema_slope": 0.0,
             "rsi_momentum": 15.0,
             "macd_momentum": 0.0,
-            "trend_strength": 5.900416951632147,
+            "trend_strength": 5.91442435933476,
             "structure": 7.0,
             "volume_confirmation": 5.0
           },
-          "close": 3736.199951171875,
-          "ema_fast": 3703.5498201422242,
-          "ema_slow": 3702.012142396555,
-          "ema_slow_slope_pct": -0.0998,
-          "rsi14": 57.62783591455722,
-          "atr": 24.06465412100317,
-          "atr_pct": 0.644,
-          "adx": 26.800833903264294,
-          "plus_di": 32.34206684419526,
-          "minus_di": 20.974756052039403,
-          "macd_histogram": -2.194822527398438,
+          "close": 3733.5,
+          "ema_fast": 3703.292681935379,
+          "ema_slow": 3701.9062619584424,
+          "ema_slow_slope_pct": -0.1026,
+          "rsi14": 57.077334878893296,
+          "atr": 24.128932859842458,
+          "atr_pct": 0.646,
+          "adx": 26.82884871866952,
+          "plus_di": 32.52230550791858,
+          "minus_di": 20.918879943704304,
+          "macd_histogram": -2.3671271036092456,
           "swing_high": 3791.0,
           "swing_low": 3653.89990234375,
-          "entry": 3736.199951171875,
-          "stop_loss": 3651.4934369316497,
-          "take_profit": 3875.5,
-          "risk_reward": 1.64,
+          "entry": 3733.5,
+          "stop_loss": 3651.4870090577656,
+          "take_profit": 3872.800048828125,
+          "risk_reward": 1.7,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
           "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -107042,13 +107042,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 9.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 9.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "XAGUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "XAGUSD",
@@ -107159,23 +107159,23 @@
             "structure": 7.0,
             "volume_confirmation": 5.0
           },
-          "close": 45.279998779296875,
-          "ema_fast": 44.57368639192787,
-          "ema_slow": 44.77154654763955,
-          "ema_slow_slope_pct": -0.3682,
-          "rsi14": 56.19768173899772,
-          "atr": 0.5329145467324737,
-          "atr_pct": 1.177,
-          "adx": 35.425198968722334,
-          "plus_di": 31.215027965014606,
-          "minus_di": 24.040265364699554,
-          "macd_histogram": -0.014177777624392762,
+          "close": 45.334999084472656,
+          "ema_fast": 44.57892451623033,
+          "ema_slow": 44.77370342235233,
+          "ema_slow_slope_pct": -0.3634,
+          "rsi14": 56.6900051259328,
+          "atr": 0.5507716895896165,
+          "atr_pct": 1.215,
+          "adx": 35.78056721341229,
+          "plus_di": 33.44517721790836,
+          "minus_di": 23.260830871142108,
+          "macd_histogram": -0.010667786638815402,
           "swing_high": 46.72999954223633,
           "swing_low": 43.20000076293945,
-          "entry": 45.279998779296875,
-          "stop_loss": 43.1467093082662,
-          "take_profit": 49.084999084472656,
-          "risk_reward": 1.78,
+          "entry": 45.334999084472656,
+          "stop_loss": 43.144923593980494,
+          "take_profit": 49.13999938964844,
+          "risk_reward": 1.74,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_low",
           "target_basis": "nearest_overhead_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -110336,13 +110336,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 9.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 9.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "WTI",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "WTI",
@@ -110446,30 +110446,30 @@
           "bearish_score": 51.6,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 6.560472640786985,
+            "ema_slope": 6.554942384402418,
             "rsi_momentum": 8.0,
             "macd_momentum": 7.0,
             "trend_strength": 0.0,
             "structure": 0.0,
             "volume_confirmation": 5.0
           },
-          "close": 82.54000091552734,
-          "ema_fast": 83.65598193642617,
-          "ema_slow": 84.64625277569735,
-          "ema_slow_slope_pct": -0.5467,
-          "rsi14": 28.513184543518932,
-          "atr": 0.5288267643518637,
-          "atr_pct": 0.641,
-          "adx": 35.38520020962887,
-          "plus_di": 12.532216144369174,
-          "minus_di": 32.906506150942405,
-          "macd_histogram": -0.07803839541968838,
+          "close": 82.55000305175781,
+          "ema_fast": 83.65693452082908,
+          "ema_slow": 84.64664501633385,
+          "ema_slow_slope_pct": -0.5462,
+          "rsi14": 28.70592874330437,
+          "atr": 0.5402550524029239,
+          "atr_pct": 0.654,
+          "adx": 34.915500420228916,
+          "plus_di": 14.382466363490712,
+          "minus_di": 32.21041820252932,
+          "macd_histogram": -0.0774000824522807,
           "swing_high": 86.05999755859375,
           "swing_low": 82.0199966430664,
-          "entry": 82.54000091552734,
-          "stop_loss": 84.29288054020472,
-          "take_profit": 78.43999481201172,
-          "risk_reward": 2.34,
+          "entry": 82.55000305175781,
+          "stop_loss": 84.29402336900982,
+          "take_profit": 78.44999694824219,
+          "risk_reward": 2.35,
           "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
           "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
           "execution_status": "watchlist_candidate_structural_RR",
@@ -113618,13 +113618,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 9.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 9.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "BRENT",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "BRENT",
@@ -113728,27 +113728,27 @@
           "bearish_score": 61.9,
           "score_components": {
             "ema_alignment": 25.0,
-            "ema_slope": 1.8917061215670827,
+            "ema_slope": 1.8762007868898145,
             "rsi_momentum": 15.0,
             "macd_momentum": 0.0,
             "trend_strength": 0.0,
             "structure": 15.0,
             "volume_confirmation": 5.0
           },
-          "close": 88.22000122070312,
-          "ema_fast": 90.31918744560609,
-          "ema_slow": 90.9030243016573,
-          "ema_slow_slope_pct": -0.1576,
-          "rsi14": 32.9753232598392,
+          "close": 88.25,
+          "ema_fast": 90.32204447220579,
+          "ema_slow": 90.90420072437482,
+          "ema_slow_slope_pct": -0.1564,
+          "rsi14": 33.11240489530307,
           "atr": 0.7943392687972606,
           "atr_pct": 0.9,
           "adx": 24.841777314038513,
           "plus_di": 18.394285945615536,
           "minus_di": 37.14910371444695,
-          "macd_histogram": 0.023174473479687596,
+          "macd_histogram": 0.025088925491800695,
           "swing_high": 91.72000122070312,
           "swing_low": 87.87999725341797,
-          "entry": 88.22000122070312,
+          "entry": 88.25,
           "stop_loss": 91.79943514758286,
           "take_profit": null,
           "risk_reward": null,
@@ -113768,12 +113768,12 @@
       "setup_type": "trend_pullback",
       "status": "conditional",
       "entry_zone": {
-        "low": 88.1405672938234,
-        "high": 88.29943514758286
+        "low": 88.17056607312027,
+        "high": 88.32943392687973
       },
       "entry_trigger": {
         "type": "confirmed_1h_close",
-        "close": 88.22000122070312,
+        "close": 88.25,
         "timestamp": "2026-12-04T13:00:00+00:00"
       },
       "stop_loss": 91.87886907446257,
@@ -113789,7 +113789,7 @@
         "price": 91.87886907446257
       },
       "expires_at": "2026-12-04T17:00:00+00:00",
-      "gross_rr": 0.033,
+      "gross_rr": 0.041,
       "net_rr": null,
       "stop_rationale": "20-candle 1H swing extreme plus configured ATR buffer",
       "estimated_costs": null,
@@ -117307,13 +117307,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 9.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 9.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "BTCUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "BTCUSD",
@@ -121630,13 +121630,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "ETHUSD",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": "2026-12-04T14:00:00+00:00",
       "instrument": {
         "symbol": "ETHUSD",
@@ -125780,13 +125780,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 3.9,
-      "daily_context_age_hours": 14.1
+      "quote_age_minutes": 9.8,
+      "daily_context_age_hours": 14.2
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRR",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRR",
@@ -125848,7 +125848,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "GOLD_18K_IRR",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "GOLD_18K_IRR",
@@ -125910,7 +125910,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USDT_IRR",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USDT_IRR",
@@ -125972,7 +125972,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRR_FREE",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRR_FREE",
@@ -126034,7 +126034,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRT_FREE",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRT_FREE",
@@ -126096,7 +126096,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "BTC_IRT",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "BTC_IRT",
@@ -126158,7 +126158,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "ETH_IRT",
-      "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
+      "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "ETH_IRT",

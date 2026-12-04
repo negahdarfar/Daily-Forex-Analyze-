@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "b53e58110739d7085bab",
-  "analysis_cutoff_utc": "2026-12-04T14:03:56.688373+00:00",
-  "generated_at_utc": "2026-12-04T14:06:46.949776+00:00",
+  "run_id": "5940b8c7e64c39358bef",
+  "analysis_cutoff_utc": "2026-12-04T14:09:49.477166+00:00",
+  "generated_at_utc": "2026-12-04T14:12:44.280148+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -469,40 +469,28 @@
         "status": "available",
         "market_timestamp": "2026-12-04T00:00:00+00:00",
         "sources_checked": [
-          "Yahoo Finance",
-          "CohenD/fin-data-mcp",
-          "OKX"
+          "Yahoo Finance"
         ],
         "provider_status": {
-          "Yahoo Finance": "available",
-          "OKX via fin-data-mcp": "error"
+          "Yahoo Finance": "available"
         },
         "source_candidates": 1,
         "mcp_quote_proxy_crosscheck": null,
-        "mcp_status_detail": {
-          "status": "error",
-          "reason": "ValueError: MCP tool returned no structured JSON content; response: [ [ \"1796313600000\", \"54679.5\", \"55063.2\", \"50100\", \"52007.9\", \"31984.77954382\", \"1669928430.370355843\", \"1669928430.370355843\", \"0\" ], [ \"1796227200000\", \"59701.6\", \"60203.1\", \"50847\", \"54679.5\", \"37365.62335152\", \"2031810957.572188921\", \""
-        }
+        "mcp_status_detail": null
       },
       "ETHUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
         "market_timestamp": "2026-12-04T00:00:00+00:00",
         "sources_checked": [
-          "Yahoo Finance",
-          "CohenD/fin-data-mcp",
-          "OKX"
+          "Yahoo Finance"
         ],
         "provider_status": {
-          "Yahoo Finance": "available",
-          "OKX via fin-data-mcp": "error"
+          "Yahoo Finance": "available"
         },
         "source_candidates": 1,
         "mcp_quote_proxy_crosscheck": null,
-        "mcp_status_detail": {
-          "status": "error",
-          "reason": "ValueError: MCP tool returned no structured JSON content; response: [ [ \"1796313600000\", \"1611.19\", \"1665.31\", \"1534.73\", \"1583.73\", \"214193.312416\", \"340582836.49551096\", \"340582836.49551096\", \"0\" ], [ \"1796227200000\", \"1667.67\", \"1684.3\", \"1479.07\", \"1611.27\", \"324174.223512\", \"505572351.00236359\", \"50557"
-        }
+        "mcp_status_detail": null
       },
       "USD_IRR": {
         "provider": "not_configured",
@@ -589,8 +577,8 @@
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "881dfb5f8263d376c42c7090a860ee1eb8d72b23cff75e9cd9d3af8163d08222",
-  "opportunities_json_sha256": "6aaf0b02d432a0e1b65817eec10c7f736f5ea3b0f526e7696ec8b5230339e1e7",
+  "report_sha256": "b7ae742f5ceb48fcabf5b0b559aa33bcb1da46e85fb23f201d157d0623b7bf9e",
+  "opportunities_json_sha256": "11aa5f4be745a090f159a7cb35323f2b6990afd74a1f414fd93f26357a14e2a1",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
