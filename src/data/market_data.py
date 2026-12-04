@@ -251,6 +251,11 @@ def fetch_asset_history(
         for item in ([yahoo] + ([central] if central is not None else []) + ([mcp_crypto] if mcp_crypto is not None else []) + ([binance] if binance else []))
     }
     selected["source_candidates"] = len(candidates)
+    if mcp_crypto is not None and mcp_crypto.get("status") != "available":
+        selected["mcp_status_detail"] = {
+            "status": mcp_crypto.get("status"),
+            "reason": str(mcp_crypto.get("reason", "No detail provided."))[:400],
+        }
     if mcp_quote_proxy_crosscheck is not None:
         proxy = dict(mcp_quote_proxy_crosscheck)
         if yahoo.get("status") == "available" and yahoo.get("close"):
