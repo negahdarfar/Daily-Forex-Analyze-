@@ -122,7 +122,11 @@ class FxRankerTests(unittest.TestCase):
         event_time = (datetime.now(timezone.utc) + timedelta(minutes=10)).isoformat()
         calendar = {
             "status": "available",
-            "events": [{"scheduled_at_utc": event_time, "name": "FOMC", "importance": "high"}],
+            "covered_currencies": ["USD"],
+            "events": [{
+                "scheduled_at_utc": event_time, "name": "FOMC",
+                "currency": "USD", "importance": "high",
+            }],
         }
         usd_pair = rank_fx_pairs([row("EURUSD")], economic_calendar=calendar)["opportunities"][0]
         non_us_pair = rank_fx_pairs([row("EURJPY")], economic_calendar=calendar)["opportunities"][0]
