@@ -101,13 +101,22 @@ def normalize_okx_candles(
     }
 
 
+def _mcp_server_command() -> tuple[str, list[str]]:
+    """Use a locally built, pinned server in CI; retain the upstream npx fallback."""
+    entrypoint = os.getenv("KOROUSH_FIN_DATA_MCP_ENTRYPOINT", "").strip()
+    if entrypoint:
+        return "node", [entrypoint]
+    return "npx", ["--yes", "github:CohenD/fin-data-mcp"]
+
+
 async def _call_crypto_candles(inst_id: str, bar: str, limit: int) -> Any:
     from mcp import ClientSession, StdioServerParameters
     from mcp.client.stdio import stdio_client
 
+    command, args = _mcp_server_command()
     params = StdioServerParameters(
-        command="npx",
-        args=["--yes", "github:CohenD/fin-data-mcp#b4060af854e8ea4292156c675a1de9718893d5cb"],
+        command=command,
+        args=args,
         env={**os.environ, "NO_COLOR": "1"},
     )
     async with stdio_client(params) as (read_stream, write_stream):
