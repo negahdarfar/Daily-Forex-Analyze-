@@ -117,6 +117,13 @@ class CentralSourceTests(unittest.TestCase):
 
 
 class MCPMarketDataTests(unittest.TestCase):
+    def test_mcp_non_json_error_content_is_preserved_in_bounded_exception(self):
+        from types import SimpleNamespace
+        from src.data.mcp_sources import _decode_tool_result
+        result = SimpleNamespace(content=[SimpleNamespace(text="Error: HTTP 403 region blocked")])
+        with self.assertRaisesRegex(ValueError, "HTTP 403 region blocked"):
+            _decode_tool_result(result)
+
     def test_exception_group_unwraps_nested_mcp_transport_error(self):
         from src.data.mcp_sources import _exception_detail
         error = ExceptionGroup(
