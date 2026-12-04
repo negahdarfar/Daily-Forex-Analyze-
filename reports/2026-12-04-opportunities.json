@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "run_id": "498111457fc0e69050a1",
-  "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
-  "generated_at_utc": "2026-12-04T13:28:40.604904+00:00",
+  "run_id": "6974de68cd5c9503a457",
+  "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
+  "generated_at_utc": "2026-12-04T13:39:46.595560+00:00",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
     "settings.json": "0db3a17abb05eaf948426f8a351c334f8aa066958eb386fa86fc6e53c32c3b39",
@@ -15,12 +15,12 @@
   },
   "ranking": {
     "schema_version": "1.0.0",
-    "ranked_at_utc": "2026-12-04T13:28:40.603252+00:00",
+    "ranked_at_utc": "2026-12-04T13:39:46.593760+00:00",
     "count": 0,
     "opportunities": [],
     "conditional_count": 4,
-    "watchlist_count": 30,
-    "unrankable_count": 7,
+    "watchlist_count": 29,
+    "unrankable_count": 8,
     "correlation_checked_count": 0,
     "correlation_unavailable_count": 0,
     "total_diversification_penalty_points": 0.0,
@@ -28,7 +28,7 @@
   },
   "fx_ranking": {
     "schema_version": "1.0.0",
-    "generated_at_utc": "2026-12-04T13:28:40.603201+00:00",
+    "generated_at_utc": "2026-12-04T13:39:46.593722+00:00",
     "ranking_type": "FX research shortlist; not an entry signal",
     "requested_max_pairs": 10,
     "ranked_count": 10,
@@ -37,7 +37,7 @@
       {
         "symbol": "GBPNZD",
         "direction": "bullish",
-        "score": 74.25,
+        "score": 73.99,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -84,7 +84,7 @@
           "cot_positioning": 59.275,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 100.0,
           "currency_strength": 50.075,
           "market_structure": 90.0
@@ -107,7 +107,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 2.39667010307312,
         "rsi": 57.21685279885793,
         "adx": 20.636571987776726,
@@ -121,7 +121,7 @@
       {
         "symbol": "AUDNZD",
         "direction": "bearish",
-        "score": 73.48,
+        "score": 73.22,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -168,7 +168,7 @@
           "cot_positioning": 68.725,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 100.0,
           "currency_strength": 55.39,
           "market_structure": 90.0
@@ -191,7 +191,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 1.2218199968338013,
         "rsi": 46.973641927794276,
         "adx": 19.668536241782768,
@@ -203,94 +203,9 @@
         "rank": 2
       },
       {
-        "symbol": "USDCHF",
-        "direction": "bullish",
-        "score": 73.25,
-        "consensus": {
-          "status": "available",
-          "direction": "bullish",
-          "score": 72.99,
-          "coverage_pct": 100.0,
-          "conflict_ratio": 0.0,
-          "domains": {
-            "technical": {
-              "status": "included",
-              "score": 68.8,
-              "weight": 1.0,
-              "direction": null,
-              "source": "current-run technical analysis",
-              "as_of": null
-            },
-            "macro": {
-              "status": "included",
-              "score": 89.27,
-              "weight": 1.0,
-              "direction": null,
-              "source": "Bank for International Settlements (BIS)",
-              "as_of": null
-            },
-            "currency_strength": {
-              "status": "included",
-              "score": 60.89,
-              "weight": 1.0,
-              "direction": null,
-              "source": "current-run relative FX closes",
-              "as_of": null
-            }
-          },
-          "score_type": "pair_aligned_evidence_index_not_probability",
-          "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
-          "pair_direction": "bullish",
-          "alignment_status": "strong_alignment"
-        },
-        "score_type": "provisional_evidence_weighted_shortlist_not_probability",
-        "score_coverage_pct": 71.0,
-        "score_components": {
-          "technical": 68.8,
-          "mtf_confluence": 82.18666666666667,
-          "fundamental": 89.26544728477735,
-          "cot_positioning": null,
-          "news": null,
-          "expert_consensus": null,
-          "data_freshness": 77.8,
-          "calendar_risk": 0.0,
-          "currency_strength": 60.89,
-          "market_structure": 90.0
-        },
-        "available_components": [
-          "calendar_risk",
-          "currency_strength",
-          "data_freshness",
-          "fundamental",
-          "market_structure",
-          "mtf_confluence",
-          "technical"
-        ],
-        "missing_evidence": [
-          "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
-          "paired_currency_cot_positioning",
-          "directional_currency_news",
-          "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
-          "two_or_more_independent_named_forex_analysts",
-          "high_impact_us_event_blackout_window"
-        ],
-        "expert_publishers": 0,
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
-        "price": 0.8483499884605408,
-        "rsi": 67.01076004685225,
-        "adx": 21.17874250587492,
-        "atr_pct": 0.855,
-        "confluence": "technical_only_or_insufficient_confirmation",
-        "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
-        "calendar_status": "high_impact_us_event_blackout",
-        "execution_status": "not_trade_qualified",
-        "rank": 3
-      },
-      {
         "symbol": "NZDJPY",
         "direction": "bearish",
-        "score": 73.24,
+        "score": 72.98,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -337,7 +252,7 @@
           "cot_positioning": 65.4,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 100.0,
           "currency_strength": 55.905,
           "market_structure": 60.0
@@ -360,7 +275,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 87.18900299072266,
         "rsi": 41.703263149154985,
         "adx": 27.364161851072488,
@@ -369,12 +284,97 @@
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
         "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
+        "rank": 3
+      },
+      {
+        "symbol": "USDCHF",
+        "direction": "bullish",
+        "score": 72.95,
+        "consensus": {
+          "status": "available",
+          "direction": "bullish",
+          "score": 72.99,
+          "coverage_pct": 100.0,
+          "conflict_ratio": 0.0,
+          "domains": {
+            "technical": {
+              "status": "included",
+              "score": 68.8,
+              "weight": 1.0,
+              "direction": null,
+              "source": "current-run technical analysis",
+              "as_of": null
+            },
+            "macro": {
+              "status": "included",
+              "score": 89.27,
+              "weight": 1.0,
+              "direction": null,
+              "source": "Bank for International Settlements (BIS)",
+              "as_of": null
+            },
+            "currency_strength": {
+              "status": "included",
+              "score": 60.89,
+              "weight": 1.0,
+              "direction": null,
+              "source": "current-run relative FX closes",
+              "as_of": null
+            }
+          },
+          "score_type": "pair_aligned_evidence_index_not_probability",
+          "warning": "Consensus is a research filter, not a forecast probability or trade instruction.",
+          "pair_direction": "bullish",
+          "alignment_status": "strong_alignment"
+        },
+        "score_type": "provisional_evidence_weighted_shortlist_not_probability",
+        "score_coverage_pct": 71.0,
+        "score_components": {
+          "technical": 68.8,
+          "mtf_confluence": 82.18666666666667,
+          "fundamental": 89.26544728477735,
+          "cot_positioning": null,
+          "news": null,
+          "expert_consensus": null,
+          "data_freshness": 73.4888888888889,
+          "calendar_risk": 0.0,
+          "currency_strength": 60.89,
+          "market_structure": 90.0
+        },
+        "available_components": [
+          "calendar_risk",
+          "currency_strength",
+          "data_freshness",
+          "fundamental",
+          "market_structure",
+          "mtf_confluence",
+          "technical"
+        ],
+        "missing_evidence": [
+          "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
+          "paired_currency_cot_positioning",
+          "directional_currency_news",
+          "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
+          "two_or_more_independent_named_forex_analysts",
+          "high_impact_us_event_blackout_window"
+        ],
+        "expert_publishers": 0,
+        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "data_age_hours": 13.6,
+        "price": 0.8483499884605408,
+        "rsi": 67.01076004685225,
+        "adx": 21.17874250587492,
+        "atr_pct": 0.855,
+        "confluence": "technical_only_or_insufficient_confirmation",
+        "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
+        "calendar_status": "high_impact_us_event_blackout",
+        "execution_status": "not_trade_qualified",
         "rank": 4
       },
       {
         "symbol": "NZDUSD",
         "direction": "bearish",
-        "score": 70.25,
+        "score": 69.95,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -421,7 +421,7 @@
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 0.0,
           "currency_strength": 59.875,
           "market_structure": 90.0
@@ -445,7 +445,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 0.5430915951728821,
         "rsi": 31.796977833154315,
         "adx": 41.975794235119906,
@@ -459,7 +459,7 @@
       {
         "symbol": "CHFJPY",
         "direction": "bearish",
-        "score": 69.47,
+        "score": 69.21,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -506,7 +506,7 @@
           "cot_positioning": 47.45,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 100.0,
           "currency_strength": 56.92,
           "market_structure": 90.0
@@ -529,7 +529,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 189.25791931152344,
         "rsi": 40.696810473310016,
         "adx": 17.92699896847432,
@@ -543,7 +543,7 @@
       {
         "symbol": "GBPCHF",
         "direction": "bullish",
-        "score": 69.11,
+        "score": 68.86,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -590,7 +590,7 @@
           "cot_positioning": 41.325,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 100.0,
           "currency_strength": 51.09,
           "market_structure": 90.0
@@ -613,7 +613,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 1.104159951210022,
         "rsi": 54.79602036999321,
         "adx": 16.929318295356705,
@@ -627,7 +627,7 @@
       {
         "symbol": "USDJPY",
         "direction": "bullish",
-        "score": 68.54,
+        "score": 68.24,
         "consensus": {
           "status": "available",
           "direction": "bullish",
@@ -674,7 +674,7 @@
           "cot_positioning": null,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 0.0,
           "currency_strength": 53.97,
           "market_structure": 90.0
@@ -698,7 +698,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 160.5780029296875,
         "rsi": 66.09494864217106,
         "adx": 12.414959176761355,
@@ -712,7 +712,7 @@
       {
         "symbol": "NZDCAD",
         "direction": "bearish",
-        "score": 68.45,
+        "score": 68.19,
         "consensus": {
           "status": "available",
           "direction": "bearish",
@@ -759,7 +759,7 @@
           "cot_positioning": 55.75,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
+          "data_freshness": 73.4888888888889,
           "calendar_risk": 0.0,
           "currency_strength": 54.644999999999996,
           "market_structure": 90.0
@@ -782,7 +782,7 @@
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
+        "data_age_hours": 13.6,
         "price": 0.7726600170135498,
         "rsi": 23.596203577473673,
         "adx": 25.713343780086166,
@@ -794,19 +794,19 @@
         "rank": 9
       },
       {
-        "symbol": "EURUSD",
+        "symbol": "EURGBP",
         "direction": "bearish",
-        "score": 65.86,
+        "score": 64.27,
         "consensus": {
           "status": "available",
           "direction": "bearish",
-          "score": 63.36,
+          "score": 56.55,
           "coverage_pct": 100.0,
           "conflict_ratio": 0.0,
           "domains": {
             "technical": {
               "status": "included",
-              "score": 60.7,
+              "score": 48.8,
               "weight": 1.0,
               "direction": null,
               "source": "current-run technical analysis",
@@ -814,7 +814,7 @@
             },
             "macro": {
               "status": "included",
-              "score": 69.38,
+              "score": 70.64,
               "weight": 1.0,
               "direction": null,
               "source": "Bank for International Settlements (BIS)",
@@ -822,7 +822,7 @@
             },
             "currency_strength": {
               "status": "included",
-              "score": 60.01,
+              "score": 50.21,
               "weight": 1.0,
               "direction": null,
               "source": "current-run relative FX closes",
@@ -835,21 +835,22 @@
           "alignment_status": "strong_alignment"
         },
         "score_type": "provisional_evidence_weighted_shortlist_not_probability",
-        "score_coverage_pct": 71.0,
+        "score_coverage_pct": 84.0,
         "score_components": {
-          "technical": 60.7,
-          "mtf_confluence": 78.01333333333334,
-          "fundamental": 69.38214055307537,
-          "cot_positioning": null,
+          "technical": 48.8,
+          "mtf_confluence": 55.44,
+          "fundamental": 70.64234095258684,
+          "cot_positioning": 77.125,
           "news": null,
           "expert_consensus": null,
-          "data_freshness": 77.8,
-          "calendar_risk": 0.0,
-          "currency_strength": 60.010000000000005,
-          "market_structure": 90.0
+          "data_freshness": 73.4888888888889,
+          "calendar_risk": 100.0,
+          "currency_strength": 50.209999999999994,
+          "market_structure": 60.0
         },
         "available_components": [
           "calendar_risk",
+          "cot_positioning",
           "currency_strength",
           "data_freshness",
           "fundamental",
@@ -859,22 +860,20 @@
         ],
         "missing_evidence": [
           "inflation_growth_labor_and_market_consensus_surprise_not_integrated",
-          "paired_currency_cot_positioning",
           "directional_currency_news",
           "independently_verified_expert_trade_history_missing_or_below_sample_threshold",
-          "two_or_more_independent_named_forex_analysts",
-          "high_impact_us_event_blackout_window"
+          "two_or_more_independent_named_forex_analysts"
         ],
         "expert_publishers": 0,
         "market_timestamp": "2026-12-04T00:00:00+00:00",
-        "data_age_hours": 13.4,
-        "price": 1.0844104290008545,
-        "rsi": 25.10047171732127,
-        "adx": 40.87096029256763,
-        "atr_pct": 0.637,
-        "confluence": "technical_only_or_insufficient_confirmation",
+        "data_age_hours": 13.6,
+        "price": 0.8330299854278564,
+        "rsi": 36.174878663962986,
+        "adx": 27.352813344520616,
+        "atr_pct": 0.309,
+        "confluence": "technical_and_nonprice_evidence_aligned",
         "fundamental_status": "policy_rate_carry_and_90d_change_proxy",
-        "calendar_status": "high_impact_us_event_blackout",
+        "calendar_status": "covered_pair_currencies_no_near_scheduled_release",
         "execution_status": "not_trade_qualified",
         "rank": 10
       }
@@ -908,7 +907,7 @@
       "expert_consensus_threshold": 2,
       "us_calendar_status": "available",
       "us_calendar_scope": "major_fx_high_medium_with_us_official_schedule_supplement",
-      "us_calendar_updated_at": "2026-12-04T13:28:39+00:00",
+      "us_calendar_updated_at": "2026-12-04T13:39:45+00:00",
       "non_us_calendar_covered": false
     },
     "limitations": [
@@ -943,11 +942,11 @@
       "CHF"
     ],
     "coverage": "major_fx_high_medium_with_us_official_schedule_supplement",
-    "collected_at": "2026-12-04T13:28:39.096412+00:00",
-    "server_time": "2026-12-04T13:28:39+00:00",
-    "updated_at": "2026-12-04T13:28:39+00:00",
+    "collected_at": "2026-12-04T13:39:44.644546+00:00",
+    "server_time": "2026-12-04T13:39:45+00:00",
+    "updated_at": "2026-12-04T13:39:45+00:00",
     "age_minutes": 0.0,
-    "server_clock_delta_minutes": 0.0,
+    "server_clock_delta_minutes": 0.01,
     "events": [
       {
         "source": "dol",
@@ -1255,8 +1254,8 @@
         "importance": "high",
         "scheduled_at_utc": "2026-12-04T13:30:00+00:00",
         "period": "November 2026",
-        "previous": "165.0000",
-        "actual": null,
+        "previous": "144.0000",
+        "actual": "-6.0000",
         "forecast": null,
         "unit": "thousands, monthly change",
         "url": "https://xoomar.com/markets/calendar/jobs-report",
@@ -3306,7 +3305,7 @@
       "AUD",
       "NZD"
     ],
-    "collected_at": "2026-12-04T13:28:39.855539+00:00",
+    "collected_at": "2026-12-04T13:39:45.918278+00:00",
     "start_period": "2025-10-30",
     "max_age_days": 14,
     "available_currency_count": 8,
@@ -3825,13 +3824,13 @@
     {
       "schema_version": "1.0.0",
       "symbol": "EURUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
-      "quote_timestamp": "2026-12-04T13:00:00+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
+      "quote_timestamp": null,
       "instrument": {
         "symbol": "EURUSD",
         "category": "forex",
         "provider_symbol": "EURUSD=X",
-        "provider": "Yahoo Finance",
+        "provider": "multi-source",
         "enabled": true,
         "execution_capability": "not_established",
         "market": "OTC_FX",
@@ -3883,90 +3882,22 @@
           "score_type": "multi_factor_rule_based_strength_not_probability"
         },
         "4h": {
-          "status": "ok",
-          "direction": "bearish",
-          "score": 42.0,
-          "bullish_score": 0.0,
-          "bearish_score": 42.0,
-          "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 1.9969702306215975,
-            "rsi_momentum": 8.0,
-            "macd_momentum": 7.0,
-            "trend_strength": 0.0,
-            "structure": 0.0,
-            "volume_confirmation": null
-          },
-          "close": 1.080964207649231,
-          "ema_fast": 1.0845603309623144,
-          "ema_slow": 1.0895394440411543,
-          "ema_slow_slope_pct": -0.1664,
-          "rsi14": 29.981093758598163,
-          "atr": 0.001965785732793464,
-          "atr_pct": 0.182,
-          "adx": 36.50687563799373,
-          "plus_di": 11.13452947885373,
-          "minus_di": 31.072504338671155,
-          "macd_histogram": -5.625188235983255e-05,
-          "swing_high": 1.0927767753601074,
-          "swing_low": 1.079563856124878,
-          "entry": 1.080964207649231,
-          "stop_loss": 1.0877441192379522,
-          "take_profit": 1.0685677528381348,
-          "risk_reward": 1.83,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
-          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
-          "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
-          "score_type": "multi_factor_rule_based_strength_not_probability"
+          "status": "invalid_ohlc",
+          "rows": 0
         },
         "1h": {
-          "status": "ok",
-          "direction": "bearish",
-          "score": 40.6,
-          "bullish_score": 15.0,
-          "bearish_score": 40.6,
-          "score_components": {
-            "ema_alignment": 25.0,
-            "ema_slope": 0.5617391322746634,
-            "rsi_momentum": 15.0,
-            "macd_momentum": 0.0,
-            "trend_strength": 0.0,
-            "structure": 0.0,
-            "volume_confirmation": null
-          },
-          "close": 1.0804970264434814,
-          "ema_fast": 1.0812588586432397,
-          "ema_slow": 1.082814379763969,
-          "ema_slow_slope_pct": -0.0468,
-          "rsi14": 41.977710911317686,
-          "atr": 0.0009752908379030389,
-          "atr_pct": 0.09,
-          "adx": 18.21613187489512,
-          "plus_di": 14.94548375110936,
-          "minus_di": 19.71520910909355,
-          "macd_histogram": 1.824852921965465e-05,
-          "swing_high": 1.0824854373931885,
-          "swing_low": 1.079563856124878,
-          "entry": 1.0804970264434814,
-          "stop_loss": 1.0819972912374158,
-          "take_profit": 1.0766372680664062,
-          "risk_reward": 2.57,
-          "stop_basis": "ATR_buffer_and_latest_confirmed_pivot_high",
-          "target_basis": "nearest_underfoot_pivot_or_20_bar_range_projection",
-          "execution_status": "watchlist_candidate_structural_RR",
-          "method": "EMA alignment+slope, RSI, MACD histogram, ADX/DI, 20-bar structure and optional volume; daily OHLC",
-          "score_type": "multi_factor_rule_based_strength_not_probability"
+          "status": "invalid_ohlc",
+          "rows": 0
         }
       },
       "last_candle_index_utc": {
         "1d": "2026-12-03T00:00:00+00:00",
-        "4h": "2026-12-04T12:00:00+00:00",
-        "1h": "2026-12-04T12:00:00+00:00"
+        "4h": null,
+        "1h": null
       },
-      "direction": "bearish",
+      "direction": null,
       "setup_type": null,
-      "status": "watchlist",
+      "status": "unrankable",
       "entry_zone": null,
       "entry_trigger": null,
       "stop_loss": null,
@@ -3981,3672 +3912,27 @@
       "score_raw": null,
       "score_adjusted": null,
       "score_components": {},
-      "missing_evidence": [],
+      "missing_evidence": [
+        "insufficient_or_invalid_ohlc_for_1d_4h_1h"
+      ],
       "risk_flags": [
-        "no_confirmed_1h_setup_trigger"
+        "hourly_data_unavailable"
       ],
       "market_structure": {
-        "status": "available",
-        "events": [
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-14 03:00:00+00:00",
-            "low": 1.1584800481796265,
-            "high": 1.1587486267089844
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-14 04:00:00+00:00",
-            "low": 1.1574074029922485,
-            "high": 1.1584800481796265
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-14 07:00:00+00:00",
-            "low": 1.1560693979263306,
-            "high": 1.156738042831421
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-14 08:00:00+00:00",
-            "low": 1.1547343730926514,
-            "high": 1.155401587486267
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-14 08:00:00+00:00",
-            "confirmed_at": "2026-09-14 11:00:00+00:00",
-            "price": 1.1538017988204956
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-14 12:00:00+00:00",
-            "level": 1.1538017988204956
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-14 13:00:00+00:00",
-            "low": 1.154068112373352,
-            "high": 1.154334545135498
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-14 12:00:00+00:00",
-            "confirmed_at": "2026-09-14 15:00:00+00:00",
-            "price": 1.1555349826812744
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-09-14 16:00:00+00:00",
-            "level": 1.1555349826812744
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-14 16:00:00+00:00",
-            "low": 1.1546010971069336,
-            "high": 1.1551345586776733
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-14 17:00:00+00:00",
-            "low": 1.1552680730819702,
-            "high": 1.1558021306991577
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-14 16:00:00+00:00",
-            "confirmed_at": "2026-09-14 19:00:00+00:00",
-            "price": 1.156738042831421
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-14 20:00:00+00:00",
-            "low": 1.155401587486267,
-            "high": 1.1559356451034546
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-15 00:00:00+00:00",
-            "low": 1.1551345586776733,
-            "high": 1.1552680730819702
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-15 01:00:00+00:00",
-            "low": 1.1547343730926514,
-            "high": 1.155001163482666
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-15 02:00:00+00:00",
-            "low": 1.1544678211212158,
-            "high": 1.1546010971069336
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-15 06:00:00+00:00",
-            "confirmed_at": "2026-09-15 09:00:00+00:00",
-            "price": 1.1530035734176636
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-15 21:00:00+00:00",
-            "confirmed_at": "2026-09-16 00:00:00+00:00",
-            "price": 1.1551345586776733
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-16 00:00:00+00:00",
-            "low": 1.1542012691497803,
-            "high": 1.154334545135498
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-16 03:00:00+00:00",
-            "low": 1.1539349555969238,
-            "high": 1.154334545135498
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-09-16 05:00:00+00:00",
-            "level": 1.1551345586776733
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-16 09:00:00+00:00",
-            "low": 1.1547343730926514,
-            "high": 1.155001163482666
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-16 07:00:00+00:00",
-            "confirmed_at": "2026-09-16 10:00:00+00:00",
-            "price": 1.1559356451034546
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-16 15:00:00+00:00",
-            "confirmed_at": "2026-09-16 18:00:00+00:00",
-            "price": 1.1546010971069336
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-09-16 18:00:00+00:00",
-            "level": 1.1530035734176636
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-16 18:00:00+00:00",
-            "low": 1.1532695293426514,
-            "high": 1.1538017988204956
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-16 19:00:00+00:00",
-            "low": 1.148369312286377,
-            "high": 1.15340256690979
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-16 21:00:00+00:00",
-            "confirmed_at": "2026-09-17 00:00:00+00:00",
-            "price": 1.1461317539215088
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-17 01:00:00+00:00",
-            "low": 1.1467890739440918,
-            "high": 1.1469204425811768
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-17 00:00:00+00:00",
-            "confirmed_at": "2026-09-17 03:00:00+00:00",
-            "price": 1.1475785970687866
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-17 05:00:00+00:00",
-            "low": 1.1463946104049683,
-            "high": 1.1466574668884277
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-09-17 06:00:00+00:00",
-            "level": 1.1475785970687866
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-17 07:00:00+00:00",
-            "low": 1.1470520496368408,
-            "high": 1.147315263748169
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-17 06:00:00+00:00",
-            "confirmed_at": "2026-09-17 09:00:00+00:00",
-            "price": 1.1486331224441528
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-09-17 12:00:00+00:00",
-            "level": 1.1486331224441528
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-17 13:00:00+00:00",
-            "low": 1.1482374668121338,
-            "high": 1.1488970518112183
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-17 16:00:00+00:00",
-            "low": 1.1482374668121338,
-            "high": 1.1488970518112183
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-17 14:00:00+00:00",
-            "confirmed_at": "2026-09-17 17:00:00+00:00",
-            "price": 1.1500862836837769
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-17 21:00:00+00:00",
-            "confirmed_at": "2026-09-18 00:00:00+00:00",
-            "price": 1.1485011577606201
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-09-18 01:00:00+00:00",
-            "level": 1.1485011577606201
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-18 04:00:00+00:00",
-            "low": 1.1485011577606201,
-            "high": 1.1490291357040405
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-18 06:00:00+00:00",
-            "low": 1.1487650871276855,
-            "high": 1.1490291357040405
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-18 04:00:00+00:00",
-            "confirmed_at": "2026-09-18 07:00:00+00:00",
-            "price": 1.1495574712753296
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-18 08:00:00+00:00",
-            "confirmed_at": "2026-09-18 11:00:00+00:00",
-            "price": 1.1494252681732178
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-18 11:00:00+00:00",
-            "low": 1.1479737758636475,
-            "high": 1.1485011577606201
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-18 12:00:00+00:00",
-            "low": 1.147315263748169,
-            "high": 1.147446870803833
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-18 12:00:00+00:00",
-            "confirmed_at": "2026-09-18 15:00:00+00:00",
-            "price": 1.1458691358566284
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-18 17:00:00+00:00",
-            "low": 1.1471836566925049,
-            "high": 1.1477103233337402
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-18 18:00:00+00:00",
-            "low": 1.1478420495986938,
-            "high": 1.148369312286377
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-18 20:00:00+00:00",
-            "low": 1.1486331224441528,
-            "high": 1.1488970518112183
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-18 19:00:00+00:00",
-            "confirmed_at": "2026-09-20 23:00:00+00:00",
-            "price": 1.1492931842803955
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-20 23:00:00+00:00",
-            "low": 1.148369312286377,
-            "high": 1.1488970518112183
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-21 00:00:00+00:00",
-            "low": 1.1487650871276855,
-            "high": 1.1488970518112183
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-21 03:00:00+00:00",
-            "low": 1.1481056213378906,
-            "high": 1.148369312286377
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-21 14:00:00+00:00",
-            "low": 1.1478420495986938,
-            "high": 1.1487650871276855
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-21 12:00:00+00:00",
-            "confirmed_at": "2026-09-21 15:00:00+00:00",
-            "price": 1.1498217582702637
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-21 18:00:00+00:00",
-            "confirmed_at": "2026-09-21 21:00:00+00:00",
-            "price": 1.1465259790420532
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-22 04:00:00+00:00",
-            "low": 1.147446870803833,
-            "high": 1.1475785970687866
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-22 06:00:00+00:00",
-            "low": 1.147446870803833,
-            "high": 1.1475785970687866
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-09-22 07:00:00+00:00",
-            "level": 1.1465259790420532
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-22 07:00:00+00:00",
-            "low": 1.1467890739440918,
-            "high": 1.147446870803833
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-22 08:00:00+00:00",
-            "confirmed_at": "2026-09-22 11:00:00+00:00",
-            "price": 1.1437721252441406
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-22 10:00:00+00:00",
-            "confirmed_at": "2026-09-22 13:00:00+00:00",
-            "price": 1.147315263748169
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-22 14:00:00+00:00",
-            "low": 1.145737886428833,
-            "high": 1.1458691358566284
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-22 15:00:00+00:00",
-            "level": 1.1437721252441406
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-22 15:00:00+00:00",
-            "low": 1.144688606262207,
-            "high": 1.1456066370010376
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-22 16:00:00+00:00",
-            "low": 1.144164800643921,
-            "high": 1.1442956924438477
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-22 16:00:00+00:00",
-            "confirmed_at": "2026-09-22 19:00:00+00:00",
-            "price": 1.1432491540908813
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-22 19:00:00+00:00",
-            "low": 1.144426703453064,
-            "high": 1.1445575952529907
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-22 20:00:00+00:00",
-            "low": 1.144688606262207,
-            "high": 1.145081877708435
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-22 19:00:00+00:00",
-            "confirmed_at": "2026-09-22 22:00:00+00:00",
-            "price": 1.145737886428833
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-23 02:00:00+00:00",
-            "low": 1.144164800643921,
-            "high": 1.144819736480713
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-23 03:00:00+00:00",
-            "level": 1.1432491540908813
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-23 03:00:00+00:00",
-            "low": 1.1437721252441406,
-            "high": 1.144164800643921
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-23 04:00:00+00:00",
-            "low": 1.143379807472229,
-            "high": 1.1436413526535034
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-23 17:00:00+00:00",
-            "confirmed_at": "2026-09-23 20:00:00+00:00",
-            "price": 1.1373976469039917
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-24 02:00:00+00:00",
-            "confirmed_at": "2026-09-24 05:00:00+00:00",
-            "price": 1.137268304824829
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-24 09:00:00+00:00",
-            "low": 1.1384334564208984,
-            "high": 1.1386927366256714
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-24 10:00:00+00:00",
-            "low": 1.1379153728485107,
-            "high": 1.1383039951324463
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-24 11:00:00+00:00",
-            "level": 1.137268304824829
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-24 13:00:00+00:00",
-            "confirmed_at": "2026-09-24 16:00:00+00:00",
-            "price": 1.1363636255264282
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-24 16:00:00+00:00",
-            "confirmed_at": "2026-09-24 19:00:00+00:00",
-            "price": 1.1393414735794067
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-24 18:00:00+00:00",
-            "confirmed_at": "2026-09-24 21:00:00+00:00",
-            "price": 1.1363636255264282
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-24 21:00:00+00:00",
-            "confirmed_at": "2026-09-25 00:00:00+00:00",
-            "price": 1.1386927366256714
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-25 03:00:00+00:00",
-            "low": 1.1375269889831543,
-            "high": 1.1377859115600586
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-25 01:00:00+00:00",
-            "confirmed_at": "2026-09-25 04:00:00+00:00",
-            "price": 1.1385631561279297
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-25 04:00:00+00:00",
-            "low": 1.1373976469039917,
-            "high": 1.1375269889831543
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-09-25 06:00:00+00:00",
-            "level": 1.1385631561279297
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-25 06:00:00+00:00",
-            "low": 1.1373976469039917,
-            "high": 1.1379153728485107
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-25 07:00:00+00:00",
-            "low": 1.1379153728485107,
-            "high": 1.1381744146347046
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-25 11:00:00+00:00",
-            "low": 1.1397310495376587,
-            "high": 1.1401208639144897
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-25 11:00:00+00:00",
-            "confirmed_at": "2026-09-25 14:00:00+00:00",
-            "price": 1.1411616802215576
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-25 15:00:00+00:00",
-            "confirmed_at": "2026-09-25 18:00:00+00:00",
-            "price": 1.1389521360397339
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-25 16:00:00+00:00",
-            "confirmed_at": "2026-09-25 19:00:00+00:00",
-            "price": 1.141291856765747
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-25 19:00:00+00:00",
-            "low": 1.1397310495376587,
-            "high": 1.1398608684539795
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-25 21:00:00+00:00",
-            "low": 1.139211654663086,
-            "high": 1.1398608684539795
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-09-27 23:00:00+00:00",
-            "level": 1.1389521360397339
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-27 23:00:00+00:00",
-            "low": 1.1383039951324463,
-            "high": 1.1394712924957275
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-28 00:00:00+00:00",
-            "low": 1.1389521360397339,
-            "high": 1.139211654663086
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-28 01:00:00+00:00",
-            "low": 1.1383039951324463,
-            "high": 1.1386927366256714
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-27 23:00:00+00:00",
-            "confirmed_at": "2026-09-28 02:00:00+00:00",
-            "price": 1.1376564502716064
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-28 02:00:00+00:00",
-            "low": 1.1389521360397339,
-            "high": 1.1390818357467651
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-28 03:00:00+00:00",
-            "confirmed_at": "2026-09-28 06:00:00+00:00",
-            "price": 1.1394712924957275
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-28 06:00:00+00:00",
-            "low": 1.1384334564208984,
-            "high": 1.1389521360397339
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-28 12:00:00+00:00",
-            "level": 1.1376564502716064
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-28 12:00:00+00:00",
-            "confirmed_at": "2026-09-28 15:00:00+00:00",
-            "price": 1.1383039951324463
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-28 14:00:00+00:00",
-            "confirmed_at": "2026-09-28 17:00:00+00:00",
-            "price": 1.1358473300933838
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-28 16:00:00+00:00",
-            "confirmed_at": "2026-09-28 19:00:00+00:00",
-            "price": 1.1390818357467651
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-29 00:00:00+00:00",
-            "low": 1.137268304824829,
-            "high": 1.1373976469039917
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-28 22:00:00+00:00",
-            "confirmed_at": "2026-09-29 01:00:00+00:00",
-            "price": 1.1377859115600586
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-29 01:00:00+00:00",
-            "low": 1.137268304824829,
-            "high": 1.1373976469039917
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-29 04:00:00+00:00",
-            "low": 1.1367511749267578,
-            "high": 1.1370097398757935
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-29 07:00:00+00:00",
-            "level": 1.1358473300933838
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-29 08:00:00+00:00",
-            "low": 1.135589361190796,
-            "high": 1.1361054182052612
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-29 09:00:00+00:00",
-            "confirmed_at": "2026-09-29 12:00:00+00:00",
-            "price": 1.1336582899093628
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-29 12:00:00+00:00",
-            "confirmed_at": "2026-09-29 15:00:00+00:00",
-            "price": 1.1361054182052612
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-09-29 16:00:00+00:00",
-            "level": 1.1336582899093628
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-29 16:00:00+00:00",
-            "low": 1.1339154243469238,
-            "high": 1.1341726779937744
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-29 17:00:00+00:00",
-            "low": 1.1322463750839233,
-            "high": 1.133144497871399
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-29 19:00:00+00:00",
-            "low": 1.1322463750839233,
-            "high": 1.1339154243469238
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-29 21:00:00+00:00",
-            "confirmed_at": "2026-09-30 00:00:00+00:00",
-            "price": 1.1348161697387695
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-30 04:00:00+00:00",
-            "low": 1.1336582899093628,
-            "high": 1.1337867975234985
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-09-30 06:00:00+00:00",
-            "level": 1.1348161697387695
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-09-30 06:00:00+00:00",
-            "low": 1.1336582899093628,
-            "high": 1.1349449157714844
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-09-30 04:00:00+00:00",
-            "confirmed_at": "2026-09-30 07:00:00+00:00",
-            "price": 1.1332728862762451
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-09-30 12:00:00+00:00",
-            "confirmed_at": "2026-09-30 15:00:00+00:00",
-            "price": 1.1381744146347046
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-30 16:00:00+00:00",
-            "low": 1.1348161697387695,
-            "high": 1.1349449157714844
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-30 17:00:00+00:00",
-            "low": 1.134429931640625,
-            "high": 1.1346874237060547
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-09-30 19:00:00+00:00",
-            "level": 1.1332728862762451
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-09-30 19:00:00+00:00",
-            "low": 1.133529782295227,
-            "high": 1.1339154243469238
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-01 01:00:00+00:00",
-            "confirmed_at": "2026-10-01 04:00:00+00:00",
-            "price": 1.1340440511703491
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-01 05:00:00+00:00",
-            "low": 1.13237464427948,
-            "high": 1.132502794265747
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-01 08:00:00+00:00",
-            "low": 1.1307101249694824,
-            "high": 1.1310937404632568
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-01 10:00:00+00:00",
-            "confirmed_at": "2026-10-01 13:00:00+00:00",
-            "price": 1.1270145177841187
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-01 11:00:00+00:00",
-            "confirmed_at": "2026-10-01 14:00:00+00:00",
-            "price": 1.1313496828079224
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-10-01 14:00:00+00:00",
-            "level": 1.1270145177841187
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-01 15:00:00+00:00",
-            "low": 1.1267606019973755,
-            "high": 1.1285407543182373
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-01 16:00:00+00:00",
-            "low": 1.1247328519821167,
-            "high": 1.1265066862106323
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-01 20:00:00+00:00",
-            "low": 1.1242270469665527,
-            "high": 1.12447988986969
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-02 01:00:00+00:00",
-            "low": 1.1238480806350708,
-            "high": 1.1246063709259033
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-02 03:00:00+00:00",
-            "low": 1.1238480806350708,
-            "high": 1.1247328519821167
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-02 01:00:00+00:00",
-            "confirmed_at": "2026-10-02 04:00:00+00:00",
-            "price": 1.1234692335128784
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-02 04:00:00+00:00",
-            "low": 1.1247328519821167,
-            "high": 1.1254924535751343
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-02 07:00:00+00:00",
-            "low": 1.1256190538406372,
-            "high": 1.1257457733154297
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-02 09:00:00+00:00",
-            "low": 1.1254924535751343,
-            "high": 1.1257457733154297
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-02 08:00:00+00:00",
-            "confirmed_at": "2026-10-02 11:00:00+00:00",
-            "price": 1.1271415948867798
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-02 11:00:00+00:00",
-            "low": 1.12447988986969,
-            "high": 1.124985933303833
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-02 13:00:00+00:00",
-            "level": 1.1271415948867798
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-02 13:00:00+00:00",
-            "low": 1.12447988986969,
-            "high": 1.1247328519821167
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-02 14:00:00+00:00",
-            "low": 1.126633644104004,
-            "high": 1.1275228261947632
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-02 12:00:00+00:00",
-            "confirmed_at": "2026-10-02 15:00:00+00:00",
-            "price": 1.1224603652954102
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-02 16:00:00+00:00",
-            "low": 1.1263798475265503,
-            "high": 1.1275228261947632
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-02 14:00:00+00:00",
-            "confirmed_at": "2026-10-02 17:00:00+00:00",
-            "price": 1.1287955045700073
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-02 18:00:00+00:00",
-            "confirmed_at": "2026-10-02 21:00:00+00:00",
-            "price": 1.1252391338348389
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-05 00:00:00+00:00",
-            "level": 1.1252391338348389
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-05 01:00:00+00:00",
-            "low": 1.1246063709259033,
-            "high": 1.1254924535751343
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-05 02:00:00+00:00",
-            "low": 1.1234692335128784,
-            "high": 1.12447988986969
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-05 03:00:00+00:00",
-            "low": 1.118943691253662,
-            "high": 1.1232168674468994
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-05 04:00:00+00:00",
-            "confirmed_at": "2026-10-05 07:00:00+00:00",
-            "price": 1.1165698766708374
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-05 09:00:00+00:00",
-            "confirmed_at": "2026-10-05 12:00:00+00:00",
-            "price": 1.1223344802856445
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-05 14:00:00+00:00",
-            "confirmed_at": "2026-10-05 17:00:00+00:00",
-            "price": 1.11906898021698
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-05 19:00:00+00:00",
-            "low": 1.1213276386260986,
-            "high": 1.1217050552368164
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-05 20:00:00+00:00",
-            "level": 1.1223344802856445
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-05 20:00:00+00:00",
-            "low": 1.1218308210372925,
-            "high": 1.1220825910568237
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-05 21:00:00+00:00",
-            "confirmed_at": "2026-10-06 00:00:00+00:00",
-            "price": 1.1234692335128784
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-06 01:00:00+00:00",
-            "confirmed_at": "2026-10-06 04:00:00+00:00",
-            "price": 1.1233429908752441
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-06 06:00:00+00:00",
-            "low": 1.1215791702270508,
-            "high": 1.121956706047058
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-10-06 07:00:00+00:00",
-            "level": 1.1233429908752441
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-06 08:00:00+00:00",
-            "low": 1.1215791702270508,
-            "high": 1.12296462059021
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-06 12:00:00+00:00",
-            "low": 1.125112533569336,
-            "high": 1.1261261701583862
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-06 12:00:00+00:00",
-            "confirmed_at": "2026-10-06 15:00:00+00:00",
-            "price": 1.1279042959213257
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-06 21:00:00+00:00",
-            "confirmed_at": "2026-10-07 00:00:00+00:00",
-            "price": 1.126887559890747
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-07 00:00:00+00:00",
-            "low": 1.1257457733154297,
-            "high": 1.1261261701583862
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-07 01:00:00+00:00",
-            "low": 1.125112533569336,
-            "high": 1.1254924535751343
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-07 02:00:00+00:00",
-            "low": 1.1242270469665527,
-            "high": 1.125112533569336
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-07 05:00:00+00:00",
-            "low": 1.123721718788147,
-            "high": 1.1238480806350708
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-07 08:00:00+00:00",
-            "low": 1.1203227043151855,
-            "high": 1.1225864887237549
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-07 11:00:00+00:00",
-            "level": 1.11906898021698
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-07 12:00:00+00:00",
-            "confirmed_at": "2026-10-07 15:00:00+00:00",
-            "price": 1.1168192625045776
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-07 23:00:00+00:00",
-            "low": 1.1201971769332886,
-            "high": 1.1203227043151855
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-07 21:00:00+00:00",
-            "confirmed_at": "2026-10-08 00:00:00+00:00",
-            "price": 1.1186933517456055
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-08 02:00:00+00:00",
-            "confirmed_at": "2026-10-08 05:00:00+00:00",
-            "price": 1.1215791702270508
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-10-08 09:00:00+00:00",
-            "level": 1.1186933517456055
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-08 11:00:00+00:00",
-            "confirmed_at": "2026-10-08 14:00:00+00:00",
-            "price": 1.1175681352615356
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-08 14:00:00+00:00",
-            "confirmed_at": "2026-10-08 17:00:00+00:00",
-            "price": 1.1228384971618652
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-09 01:00:00+00:00",
-            "level": 1.1228384971618652
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-09 01:00:00+00:00",
-            "low": 1.1215791702270508,
-            "high": 1.1222084760665894
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-09 02:00:00+00:00",
-            "low": 1.1222084760665894,
-            "high": 1.1224603652954102
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-09 05:00:00+00:00",
-            "low": 1.1230907440185547,
-            "high": 1.1233429908752441
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-09 05:00:00+00:00",
-            "confirmed_at": "2026-10-09 08:00:00+00:00",
-            "price": 1.1246063709259033
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-09 09:00:00+00:00",
-            "low": 1.1225864887237549,
-            "high": 1.12271249294281
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-09 11:00:00+00:00",
-            "low": 1.1218308210372925,
-            "high": 1.121956706047058
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-09 13:00:00+00:00",
-            "low": 1.1203227043151855,
-            "high": 1.1209505796432495
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-09 18:00:00+00:00",
-            "low": 1.1196954250335693,
-            "high": 1.1200717687606812
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-09 16:00:00+00:00",
-            "confirmed_at": "2026-10-09 19:00:00+00:00",
-            "price": 1.1191942691802979
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-12 00:00:00+00:00",
-            "low": 1.1205737590789795,
-            "high": 1.120824933052063
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-12 01:00:00+00:00",
-            "low": 1.120824933052063,
-            "high": 1.1213276386260986
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-12 01:00:00+00:00",
-            "confirmed_at": "2026-10-12 04:00:00+00:00",
-            "price": 1.121956706047058
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-12 09:00:00+00:00",
-            "level": 1.1191942691802979
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-12 09:00:00+00:00",
-            "low": 1.1196954250335693,
-            "high": 1.1204482316970825
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-12 10:00:00+00:00",
-            "low": 1.1188185214996338,
-            "high": 1.1193194389343262
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-12 11:00:00+00:00",
-            "low": 1.11831796169281,
-            "high": 1.1184431314468384
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-12 16:00:00+00:00",
-            "low": 1.1164453029632568,
-            "high": 1.1173185110092163
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-12 21:00:00+00:00",
-            "confirmed_at": "2026-10-13 00:00:00+00:00",
-            "price": 1.115200161933899
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-13 02:00:00+00:00",
-            "low": 1.1163206100463867,
-            "high": 1.117193579673767
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-13 03:00:00+00:00",
-            "low": 1.1174432039260864,
-            "high": 1.1175681352615356
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-13 07:00:00+00:00",
-            "low": 1.1181930303573608,
-            "high": 1.11831796169281
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-13 07:00:00+00:00",
-            "confirmed_at": "2026-10-13 10:00:00+00:00",
-            "price": 1.1199462413787842
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-13 13:00:00+00:00",
-            "confirmed_at": "2026-10-13 16:00:00+00:00",
-            "price": 1.1206992864608765
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-13 19:00:00+00:00",
-            "low": 1.1196954250335693,
-            "high": 1.1200717687606812
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-13 18:00:00+00:00",
-            "confirmed_at": "2026-10-13 21:00:00+00:00",
-            "price": 1.1206992864608765
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-14 01:00:00+00:00",
-            "level": 1.1206992864608765
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-14 01:00:00+00:00",
-            "low": 1.1204482316970825,
-            "high": 1.1205737590789795
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-14 09:00:00+00:00",
-            "low": 1.1200717687606812,
-            "high": 1.1201971769332886
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-14 10:00:00+00:00",
-            "low": 1.1195701360702515,
-            "high": 1.1198208332061768
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-14 12:00:00+00:00",
-            "level": 1.115200161933899
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-14 13:00:00+00:00",
-            "low": 1.1140819787979126,
-            "high": 1.1191942691802979
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-14 18:00:00+00:00",
-            "low": 1.1127183437347412,
-            "high": 1.1140819787979126
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-14 19:00:00+00:00",
-            "low": 1.1143302917480469,
-            "high": 1.1153244972229004
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-14 23:00:00+00:00",
-            "low": 1.1161960363388062,
-            "high": 1.117193579673767
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-15 00:00:00+00:00",
-            "low": 1.117817997932434,
-            "high": 1.11906898021698
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-15 02:00:00+00:00",
-            "low": 1.1205737590789795,
-            "high": 1.1209505796432495
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-15 03:00:00+00:00",
-            "low": 1.121956706047058,
-            "high": 1.12271249294281
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-15 02:00:00+00:00",
-            "confirmed_at": "2026-10-15 05:00:00+00:00",
-            "price": 1.1243535280227661
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-15 05:00:00+00:00",
-            "low": 1.1220825910568237,
-            "high": 1.12271249294281
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-15 06:00:00+00:00",
-            "confirmed_at": "2026-10-15 09:00:00+00:00",
-            "price": 1.1204482316970825
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-15 08:00:00+00:00",
-            "confirmed_at": "2026-10-15 11:00:00+00:00",
-            "price": 1.1232168674468994
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-15 12:00:00+00:00",
-            "confirmed_at": "2026-10-15 15:00:00+00:00",
-            "price": 1.119444727897644
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-15 14:00:00+00:00",
-            "confirmed_at": "2026-10-15 17:00:00+00:00",
-            "price": 1.12271249294281
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-15 21:00:00+00:00",
-            "low": 1.1217050552368164,
-            "high": 1.1218308210372925
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-16 03:00:00+00:00",
-            "level": 1.12271249294281
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-16 04:00:00+00:00",
-            "low": 1.1223344802856445,
-            "high": 1.12271249294281
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-16 03:00:00+00:00",
-            "confirmed_at": "2026-10-16 06:00:00+00:00",
-            "price": 1.1243535280227661
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-16 07:00:00+00:00",
-            "low": 1.1232168674468994,
-            "high": 1.1238480806350708
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-10-16 08:00:00+00:00",
-            "level": 1.1243535280227661
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-16 08:00:00+00:00",
-            "low": 1.1241008043289185,
-            "high": 1.1242270469665527
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-16 10:00:00+00:00",
-            "low": 1.124985933303833,
-            "high": 1.1257457733154297
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-16 10:00:00+00:00",
-            "confirmed_at": "2026-10-16 13:00:00+00:00",
-            "price": 1.127268671989441
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-16 16:00:00+00:00",
-            "low": 1.1234692335128784,
-            "high": 1.1256190538406372
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-16 14:00:00+00:00",
-            "confirmed_at": "2026-10-16 17:00:00+00:00",
-            "price": 1.1263798475265503
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-16 16:00:00+00:00",
-            "confirmed_at": "2026-10-16 19:00:00+00:00",
-            "price": 1.1217050552368164
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-16 20:00:00+00:00",
-            "low": 1.123721718788147,
-            "high": 1.1238480806350708
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-16 21:00:00+00:00",
-            "low": 1.1242270469665527,
-            "high": 1.1243535280227661
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-18 23:00:00+00:00",
-            "low": 1.12296462059021,
-            "high": 1.1238480806350708
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-19 00:00:00+00:00",
-            "low": 1.1233429908752441,
-            "high": 1.1243535280227661
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-18 23:00:00+00:00",
-            "confirmed_at": "2026-10-19 02:00:00+00:00",
-            "price": 1.1214534044265747
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-19 07:00:00+00:00",
-            "level": 1.1214534044265747
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-19 08:00:00+00:00",
-            "low": 1.121956706047058,
-            "high": 1.1220825910568237
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-19 07:00:00+00:00",
-            "confirmed_at": "2026-10-19 10:00:00+00:00",
-            "price": 1.11906898021698
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-19 11:00:00+00:00",
-            "low": 1.1220825910568237,
-            "high": 1.1222084760665894
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-19 11:00:00+00:00",
-            "confirmed_at": "2026-10-19 14:00:00+00:00",
-            "price": 1.1233429908752441
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-19 16:00:00+00:00",
-            "confirmed_at": "2026-10-19 19:00:00+00:00",
-            "price": 1.1206992864608765
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-20 00:00:00+00:00",
-            "low": 1.1217050552368164,
-            "high": 1.1218308210372925
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-20 03:00:00+00:00",
-            "low": 1.1223344802856445,
-            "high": 1.12296462059021
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-20 04:00:00+00:00",
-            "level": 1.1233429908752441
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-20 04:00:00+00:00",
-            "low": 1.1230907440185547,
-            "high": 1.1232168674468994
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-20 05:00:00+00:00",
-            "confirmed_at": "2026-10-20 08:00:00+00:00",
-            "price": 1.1238480806350708
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-20 09:00:00+00:00",
-            "low": 1.1224603652954102,
-            "high": 1.1228384971618652
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-20 10:00:00+00:00",
-            "low": 1.1222084760665894,
-            "high": 1.1224603652954102
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-20 09:00:00+00:00",
-            "confirmed_at": "2026-10-20 12:00:00+00:00",
-            "price": 1.120824933052063
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-20 13:00:00+00:00",
-            "low": 1.1215791702270508,
-            "high": 1.1224603652954102
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-10-20 14:00:00+00:00",
-            "level": 1.1238480806350708
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-20 14:00:00+00:00",
-            "confirmed_at": "2026-10-20 17:00:00+00:00",
-            "price": 1.1263798475265503
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-20 23:00:00+00:00",
-            "low": 1.1232168674468994,
-            "high": 1.1235954761505127
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-20 21:00:00+00:00",
-            "confirmed_at": "2026-10-21 00:00:00+00:00",
-            "price": 1.1247328519821167
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-21 02:00:00+00:00",
-            "confirmed_at": "2026-10-21 05:00:00+00:00",
-            "price": 1.1234692335128784
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-10-21 10:00:00+00:00",
-            "level": 1.1234692335128784
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-21 11:00:00+00:00",
-            "low": 1.1228384971618652,
-            "high": 1.1230907440185547
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-21 09:00:00+00:00",
-            "confirmed_at": "2026-10-21 12:00:00+00:00",
-            "price": 1.1217050552368164
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-21 15:00:00+00:00",
-            "low": 1.1228384971618652,
-            "high": 1.12296462059021
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-21 13:00:00+00:00",
-            "confirmed_at": "2026-10-21 16:00:00+00:00",
-            "price": 1.123974323272705
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-10-21 17:00:00+00:00",
-            "level": 1.123974323272705
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-21 17:00:00+00:00",
-            "low": 1.1228384971618652,
-            "high": 1.1233429908752441
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-21 15:00:00+00:00",
-            "confirmed_at": "2026-10-21 18:00:00+00:00",
-            "price": 1.1218308210372925
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-21 18:00:00+00:00",
-            "confirmed_at": "2026-10-21 21:00:00+00:00",
-            "price": 1.1243535280227661
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-21 19:00:00+00:00",
-            "confirmed_at": "2026-10-21 22:00:00+00:00",
-            "price": 1.121956706047058
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-10-22 02:00:00+00:00",
-            "level": 1.1243535280227661
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-22 03:00:00+00:00",
-            "low": 1.123721718788147,
-            "high": 1.1243535280227661
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-22 01:00:00+00:00",
-            "confirmed_at": "2026-10-22 04:00:00+00:00",
-            "price": 1.1230907440185547
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-22 03:00:00+00:00",
-            "confirmed_at": "2026-10-22 06:00:00+00:00",
-            "price": 1.1257457733154297
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-22 09:00:00+00:00",
-            "level": 1.1230907440185547
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-22 10:00:00+00:00",
-            "low": 1.12271249294281,
-            "high": 1.1230907440185547
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-22 11:00:00+00:00",
-            "low": 1.1218308210372925,
-            "high": 1.1222084760665894
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-22 12:00:00+00:00",
-            "low": 1.1213276386260986,
-            "high": 1.1217050552368164
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-22 16:00:00+00:00",
-            "low": 1.1201971769332886,
-            "high": 1.1214534044265747
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-22 14:00:00+00:00",
-            "confirmed_at": "2026-10-22 17:00:00+00:00",
-            "price": 1.1193194389343262
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-22 17:00:00+00:00",
-            "low": 1.1215791702270508,
-            "high": 1.1222084760665894
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-22 17:00:00+00:00",
-            "confirmed_at": "2026-10-22 20:00:00+00:00",
-            "price": 1.1233429908752441
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-23 02:00:00+00:00",
-            "low": 1.1218308210372925,
-            "high": 1.1223344802856445
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-23 00:00:00+00:00",
-            "confirmed_at": "2026-10-23 03:00:00+00:00",
-            "price": 1.12296462059021
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-23 08:00:00+00:00",
-            "low": 1.1205737590789795,
-            "high": 1.1212018728256226
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-23 08:00:00+00:00",
-            "confirmed_at": "2026-10-23 11:00:00+00:00",
-            "price": 1.118943691253662
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-23 12:00:00+00:00",
-            "confirmed_at": "2026-10-23 15:00:00+00:00",
-            "price": 1.1213276386260986
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-23 17:00:00+00:00",
-            "low": 1.1196954250335693,
-            "high": 1.1199462413787842
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-23 17:00:00+00:00",
-            "confirmed_at": "2026-10-23 20:00:00+00:00",
-            "price": 1.1193194389343262
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-23 21:00:00+00:00",
-            "low": 1.1199462413787842,
-            "high": 1.1204482316970825
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-26 00:00:00+00:00",
-            "level": 1.1213276386260986
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-26 00:00:00+00:00",
-            "low": 1.1209505796432495,
-            "high": 1.1217050552368164
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-26 01:00:00+00:00",
-            "low": 1.120824933052063,
-            "high": 1.1220825910568237
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-26 02:00:00+00:00",
-            "low": 1.1222084760665894,
-            "high": 1.1223344802856445
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-26 02:00:00+00:00",
-            "confirmed_at": "2026-10-26 05:00:00+00:00",
-            "price": 1.12296462059021
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-26 08:00:00+00:00",
-            "low": 1.1214534044265747,
-            "high": 1.1217050552368164
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-26 11:00:00+00:00",
-            "low": 1.1203227043151855,
-            "high": 1.120824933052063
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-26 13:00:00+00:00",
-            "level": 1.1193194389343262
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-26 13:00:00+00:00",
-            "low": 1.1195701360702515,
-            "high": 1.1196954250335693
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-26 14:00:00+00:00",
-            "low": 1.118943691253662,
-            "high": 1.11906898021698
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-26 13:00:00+00:00",
-            "confirmed_at": "2026-10-26 16:00:00+00:00",
-            "price": 1.1176930665969849
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-26 17:00:00+00:00",
-            "confirmed_at": "2026-10-26 20:00:00+00:00",
-            "price": 1.1198208332061768
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-26 20:00:00+00:00",
-            "low": 1.118067979812622,
-            "high": 1.1185681819915771
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-10-27 00:00:00+00:00",
-            "level": 1.1176930665969849
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-27 01:00:00+00:00",
-            "confirmed_at": "2026-10-27 04:00:00+00:00",
-            "price": 1.1166945695877075
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-27 05:00:00+00:00",
-            "low": 1.117193579673767,
-            "high": 1.1173185110092163
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-10-27 06:00:00+00:00",
-            "level": 1.1166945695877075
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-27 08:00:00+00:00",
-            "low": 1.1161960363388062,
-            "high": 1.1164453029632568
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-27 09:00:00+00:00",
-            "confirmed_at": "2026-10-27 12:00:00+00:00",
-            "price": 1.1139578819274902
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-10-27 17:00:00+00:00",
-            "level": 1.1139578819274902
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-27 18:00:00+00:00",
-            "low": 1.1139578819274902,
-            "high": 1.1140819787979126
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-27 21:00:00+00:00",
-            "low": 1.1132138967514038,
-            "high": 1.113709807395935
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-27 20:00:00+00:00",
-            "confirmed_at": "2026-10-27 23:00:00+00:00",
-            "price": 1.1125946044921875
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-10-28 04:00:00+00:00",
-            "level": 1.1125946044921875
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-28 07:00:00+00:00",
-            "confirmed_at": "2026-10-28 10:00:00+00:00",
-            "price": 1.1117286682128906
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-28 12:00:00+00:00",
-            "low": 1.1132138967514038,
-            "high": 1.1133378744125366
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-28 16:00:00+00:00",
-            "low": 1.1138337850570679,
-            "high": 1.1142061948776245
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-28 19:00:00+00:00",
-            "low": 1.115200161933899,
-            "high": 1.1153244972229004
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-28 18:00:00+00:00",
-            "confirmed_at": "2026-10-28 21:00:00+00:00",
-            "price": 1.117193579673767
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-28 18:00:00+00:00",
-            "confirmed_at": "2026-10-28 21:00:00+00:00",
-            "price": 1.113089919090271
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-29 00:00:00+00:00",
-            "confirmed_at": "2026-10-29 03:00:00+00:00",
-            "price": 1.113709807395935
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-29 05:00:00+00:00",
-            "low": 1.1147029399871826,
-            "high": 1.1148271560668945
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-29 06:00:00+00:00",
-            "low": 1.1143302917480469,
-            "high": 1.1144545078277588
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-29 09:00:00+00:00",
-            "confirmed_at": "2026-10-29 12:00:00+00:00",
-            "price": 1.1129660606384277
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-29 13:00:00+00:00",
-            "low": 1.1138337850570679,
-            "high": 1.1143302917480469
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-29 15:00:00+00:00",
-            "low": 1.1138337850570679,
-            "high": 1.115946888923645
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-29 13:00:00+00:00",
-            "confirmed_at": "2026-10-29 16:00:00+00:00",
-            "price": 1.1113580465316772
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-10-29 20:00:00+00:00",
-            "level": 1.117193579673767
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-29 21:00:00+00:00",
-            "low": 1.117193579673767,
-            "high": 1.1176930665969849
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-29 23:00:00+00:00",
-            "low": 1.1181930303573608,
-            "high": 1.1185681819915771
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-30 01:00:00+00:00",
-            "low": 1.1195701360702515,
-            "high": 1.1196954250335693
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-30 01:00:00+00:00",
-            "confirmed_at": "2026-10-30 04:00:00+00:00",
-            "price": 1.1217050552368164
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-30 08:00:00+00:00",
-            "low": 1.1193194389343262,
-            "high": 1.1195701360702515
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-30 06:00:00+00:00",
-            "confirmed_at": "2026-10-30 09:00:00+00:00",
-            "price": 1.118067979812622
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-10-30 12:00:00+00:00",
-            "level": 1.118067979812622
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-30 12:00:00+00:00",
-            "low": 1.1198208332061768,
-            "high": 1.1201971769332886
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-10-30 10:00:00+00:00",
-            "confirmed_at": "2026-10-30 13:00:00+00:00",
-            "price": 1.120824933052063
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-30 13:00:00+00:00",
-            "low": 1.117817997932434,
-            "high": 1.1195701360702515
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-30 14:00:00+00:00",
-            "low": 1.116071343421936,
-            "high": 1.1174432039260864
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-10-30 14:00:00+00:00",
-            "confirmed_at": "2026-10-30 17:00:00+00:00",
-            "price": 1.1139578819274902
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-10-30 19:00:00+00:00",
-            "low": 1.1163206100463867,
-            "high": 1.1166945695877075
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-10-30 21:00:00+00:00",
-            "low": 1.1165698766708374,
-            "high": 1.1166945695877075
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 01:00:00+00:00",
-            "low": 1.1165698766708374,
-            "high": 1.1169440746307373
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-02 00:00:00+00:00",
-            "confirmed_at": "2026-11-02 03:00:00+00:00",
-            "price": 1.116071343421936
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 04:00:00+00:00",
-            "low": 1.1173185110092163,
-            "high": 1.1174432039260864
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 05:00:00+00:00",
-            "low": 1.1173185110092163,
-            "high": 1.1179429292678833
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 06:00:00+00:00",
-            "low": 1.117817997932434,
-            "high": 1.1181930303573608
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 07:00:00+00:00",
-            "low": 1.1188185214996338,
-            "high": 1.118943691253662
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-02 08:00:00+00:00",
-            "level": 1.120824933052063
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 08:00:00+00:00",
-            "low": 1.11906898021698,
-            "high": 1.1196954250335693
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-02 09:00:00+00:00",
-            "low": 1.1200717687606812,
-            "high": 1.1220825910568237
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-02 11:00:00+00:00",
-            "low": 1.1214534044265747,
-            "high": 1.1220825910568237
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-02 09:00:00+00:00",
-            "confirmed_at": "2026-11-02 12:00:00+00:00",
-            "price": 1.123974323272705
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-02 13:00:00+00:00",
-            "confirmed_at": "2026-11-02 16:00:00+00:00",
-            "price": 1.1232168674468994
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-02 16:00:00+00:00",
-            "low": 1.1206992864608765,
-            "high": 1.1212018728256226
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-02 22:00:00+00:00",
-            "confirmed_at": "2026-11-03 01:00:00+00:00",
-            "price": 1.1181930303573608
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-03 02:00:00+00:00",
-            "confirmed_at": "2026-11-03 05:00:00+00:00",
-            "price": 1.118067979812622
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-03 10:00:00+00:00",
-            "low": 1.1193194389343262,
-            "high": 1.119444727897644
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-03 11:00:00+00:00",
-            "low": 1.1186933517456055,
-            "high": 1.1188185214996338
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-03 11:00:00+00:00",
-            "confirmed_at": "2026-11-03 14:00:00+00:00",
-            "price": 1.117817997932434
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-03 14:00:00+00:00",
-            "low": 1.1185681819915771,
-            "high": 1.1188185214996338
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-03 18:00:00+00:00",
-            "confirmed_at": "2026-11-03 21:00:00+00:00",
-            "price": 1.1203227043151855
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-11-03 23:00:00+00:00",
-            "level": 1.1203227043151855
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-04 00:00:00+00:00",
-            "low": 1.1196954250335693,
-            "high": 1.1203227043151855
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-03 22:00:00+00:00",
-            "confirmed_at": "2026-11-04 01:00:00+00:00",
-            "price": 1.11831796169281
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-04 01:00:00+00:00",
-            "low": 1.121076226234436,
-            "high": 1.121956706047058
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-04 02:00:00+00:00",
-            "low": 1.12271249294281,
-            "high": 1.1232168674468994
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-04 01:00:00+00:00",
-            "confirmed_at": "2026-11-04 04:00:00+00:00",
-            "price": 1.1263798475265503
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-04 07:00:00+00:00",
-            "confirmed_at": "2026-11-04 10:00:00+00:00",
-            "price": 1.12271249294281
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-11-04 12:00:00+00:00",
-            "level": 1.1263798475265503
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-04 13:00:00+00:00",
-            "low": 1.1259993314743042,
-            "high": 1.1262530088424683
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-04 15:00:00+00:00",
-            "low": 1.1252391338348389,
-            "high": 1.1262530088424683
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-04 13:00:00+00:00",
-            "confirmed_at": "2026-11-04 16:00:00+00:00",
-            "price": 1.1275228261947632
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-04 16:00:00+00:00",
-            "level": 1.12271249294281
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-04 16:00:00+00:00",
-            "low": 1.123974323272705,
-            "high": 1.125112533569336
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-04 16:00:00+00:00",
-            "confirmed_at": "2026-11-04 19:00:00+00:00",
-            "price": 1.1217050552368164
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-04 21:00:00+00:00",
-            "low": 1.12271249294281,
-            "high": 1.1230907440185547
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-05 01:00:00+00:00",
-            "low": 1.123974323272705,
-            "high": 1.1248594522476196
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-05 02:00:00+00:00",
-            "low": 1.125112533569336,
-            "high": 1.1253657341003418
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-05 04:00:00+00:00",
-            "low": 1.1259993314743042,
-            "high": 1.1263798475265503
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-05 04:00:00+00:00",
-            "confirmed_at": "2026-11-05 07:00:00+00:00",
-            "price": 1.1271415948867798
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-05 08:00:00+00:00",
-            "low": 1.125112533569336,
-            "high": 1.1262530088424683
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-05 10:00:00+00:00",
-            "low": 1.1238480806350708,
-            "high": 1.1242270469665527
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-05 12:00:00+00:00",
-            "low": 1.1228384971618652,
-            "high": 1.1230907440185547
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-05 14:00:00+00:00",
-            "confirmed_at": "2026-11-05 17:00:00+00:00",
-            "price": 1.1206992864608765
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-05 18:00:00+00:00",
-            "confirmed_at": "2026-11-05 21:00:00+00:00",
-            "price": 1.1246063709259033
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 02:00:00+00:00",
-            "low": 1.1215791702270508,
-            "high": 1.1223344802856445
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-06 00:00:00+00:00",
-            "confirmed_at": "2026-11-06 03:00:00+00:00",
-            "price": 1.123721718788147
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-06 03:00:00+00:00",
-            "level": 1.1206992864608765
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 03:00:00+00:00",
-            "low": 1.1212018728256226,
-            "high": 1.1213276386260986
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 04:00:00+00:00",
-            "low": 1.1203227043151855,
-            "high": 1.1209505796432495
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 07:00:00+00:00",
-            "low": 1.1188185214996338,
-            "high": 1.1199462413787842
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-06 07:00:00+00:00",
-            "confirmed_at": "2026-11-06 10:00:00+00:00",
-            "price": 1.1170687675476074
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 10:00:00+00:00",
-            "low": 1.117817997932434,
-            "high": 1.118067979812622
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-06 13:00:00+00:00",
-            "level": 1.1170687675476074
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 13:00:00+00:00",
-            "low": 1.1173185110092163,
-            "high": 1.1174432039260864
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 14:00:00+00:00",
-            "low": 1.1153244972229004,
-            "high": 1.1166945695877075
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-06 14:00:00+00:00",
-            "confirmed_at": "2026-11-06 17:00:00+00:00",
-            "price": 1.1135857105255127
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-06 20:00:00+00:00",
-            "low": 1.1145787239074707,
-            "high": 1.1147029399871826
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 00:00:00+00:00",
-            "low": 1.1145787239074707,
-            "high": 1.114951491355896
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 01:00:00+00:00",
-            "low": 1.1143302917480469,
-            "high": 1.1150758266448975
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 02:00:00+00:00",
-            "low": 1.1154489517211914,
-            "high": 1.1155734062194824
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 05:00:00+00:00",
-            "low": 1.1158223152160645,
-            "high": 1.116071343421936
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 06:00:00+00:00",
-            "low": 1.1161960363388062,
-            "high": 1.1163206100463867
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 07:00:00+00:00",
-            "low": 1.1163206100463867,
-            "high": 1.1168192625045776
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 08:00:00+00:00",
-            "low": 1.1169440746307373,
-            "high": 1.1174432039260864
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 09:00:00+00:00",
-            "low": 1.1176930665969849,
-            "high": 1.1188185214996338
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 10:00:00+00:00",
-            "low": 1.1193194389343262,
-            "high": 1.119444727897644
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 17:00:00+00:00",
-            "low": 1.1201971769332886,
-            "high": 1.1204482316970825
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-09 20:00:00+00:00",
-            "low": 1.121076226234436,
-            "high": 1.1223344802856445
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-10 07:00:00+00:00",
-            "level": 1.123721718788147
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-10 08:00:00+00:00",
-            "low": 1.1234692335128784,
-            "high": 1.123974323272705
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-10 10:00:00+00:00",
-            "low": 1.1232168674468994,
-            "high": 1.123974323272705
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-10 08:00:00+00:00",
-            "confirmed_at": "2026-11-10 11:00:00+00:00",
-            "price": 1.1253657341003418
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-10 14:00:00+00:00",
-            "low": 1.1196954250335693,
-            "high": 1.1215791702270508
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-10 16:00:00+00:00",
-            "low": 1.1161960363388062,
-            "high": 1.1181930303573608
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-10 16:00:00+00:00",
-            "confirmed_at": "2026-11-10 19:00:00+00:00",
-            "price": 1.114951491355896
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-10 19:00:00+00:00",
-            "low": 1.115946888923645,
-            "high": 1.1165698766708374
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-10 22:00:00+00:00",
-            "confirmed_at": "2026-11-11 01:00:00+00:00",
-            "price": 1.116071343421936
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-11 06:00:00+00:00",
-            "level": 1.116071343421936
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-11 06:00:00+00:00",
-            "low": 1.1163206100463867,
-            "high": 1.1165698766708374
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-11 09:00:00+00:00",
-            "low": 1.115200161933899,
-            "high": 1.1154489517211914
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-11 14:00:00+00:00",
-            "low": 1.1104941368103027,
-            "high": 1.1134617328643799
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-11 15:00:00+00:00",
-            "low": 1.1100010871887207,
-            "high": 1.1107407808303833
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-11 15:00:00+00:00",
-            "confirmed_at": "2026-11-11 18:00:00+00:00",
-            "price": 1.1086474657058716
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-11 23:00:00+00:00",
-            "low": 1.109385371208191,
-            "high": 1.1095085144042969
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-11 23:00:00+00:00",
-            "confirmed_at": "2026-11-12 02:00:00+00:00",
-            "price": 1.1103708744049072
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-12 02:00:00+00:00",
-            "level": 1.1086474657058716
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-12 03:00:00+00:00",
-            "low": 1.108033299446106,
-            "high": 1.1095085144042969
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-12 08:00:00+00:00",
-            "low": 1.1085245609283447,
-            "high": 1.1088933944702148
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-12 09:00:00+00:00",
-            "low": 1.1090162992477417,
-            "high": 1.109385371208191
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-12 10:00:00+00:00",
-            "confirmed_at": "2026-11-12 13:00:00+00:00",
-            "price": 1.1106175184249878
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-12 15:00:00+00:00",
-            "low": 1.1077877283096313,
-            "high": 1.1079105138778687
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-12 16:00:00+00:00",
-            "low": 1.107051968574524,
-            "high": 1.1077877283096313
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-12 17:00:00+00:00",
-            "confirmed_at": "2026-11-12 20:00:00+00:00",
-            "price": 1.1048502922058105
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-13 02:00:00+00:00",
-            "low": 1.1057054996490479,
-            "high": 1.1059499979019165
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-13 00:00:00+00:00",
-            "confirmed_at": "2026-11-13 03:00:00+00:00",
-            "price": 1.1050944328308105
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-13 07:00:00+00:00",
-            "confirmed_at": "2026-11-13 10:00:00+00:00",
-            "price": 1.107419729232788
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-13 15:00:00+00:00",
-            "level": 1.1050944328308105
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-13 13:00:00+00:00",
-            "confirmed_at": "2026-11-13 16:00:00+00:00",
-            "price": 1.107051968574524
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-13 16:00:00+00:00",
-            "low": 1.1038745641708374,
-            "high": 1.1047282218933105
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-13 15:00:00+00:00",
-            "confirmed_at": "2026-11-13 18:00:00+00:00",
-            "price": 1.1029006242752075
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-13 19:00:00+00:00",
-            "level": 1.1029006242752075
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-13 20:00:00+00:00",
-            "low": 1.1027790307998657,
-            "high": 1.1030223369598389
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-16 00:00:00+00:00",
-            "confirmed_at": "2026-11-16 03:00:00+00:00",
-            "price": 1.1030223369598389
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-16 09:00:00+00:00",
-            "confirmed_at": "2026-11-16 12:00:00+00:00",
-            "price": 1.103265643119812
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-16 15:00:00+00:00",
-            "confirmed_at": "2026-11-16 18:00:00+00:00",
-            "price": 1.1020498275756836
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-16 18:00:00+00:00",
-            "confirmed_at": "2026-11-16 21:00:00+00:00",
-            "price": 1.0993843078613281
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-17 01:00:00+00:00",
-            "low": 1.0998680591583252,
-            "high": 1.0999890565872192
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-17 03:00:00+00:00",
-            "low": 1.0998680591583252,
-            "high": 1.100594401359558
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-17 01:00:00+00:00",
-            "confirmed_at": "2026-11-17 04:00:00+00:00",
-            "price": 1.0987803936004639
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-17 05:00:00+00:00",
-            "confirmed_at": "2026-11-17 08:00:00+00:00",
-            "price": 1.1015641689300537
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-17 11:00:00+00:00",
-            "low": 1.0997470617294312,
-            "high": 1.1002310514450073
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-17 13:00:00+00:00",
-            "level": 1.0987803936004639
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-17 13:00:00+00:00",
-            "confirmed_at": "2026-11-17 16:00:00+00:00",
-            "price": 1.0972130298614502
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-17 16:00:00+00:00",
-            "level": 1.1015641689300537
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-17 16:00:00+00:00",
-            "low": 1.0997470617294312,
-            "high": 1.100594401359558
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-17 17:00:00+00:00",
-            "low": 1.1013215780258179,
-            "high": 1.1016855239868164
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-17 19:00:00+00:00",
-            "low": 1.1015641689300537,
-            "high": 1.1016855239868164
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-17 20:00:00+00:00",
-            "low": 1.1012003421783447,
-            "high": 1.1015641689300537
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-17 18:00:00+00:00",
-            "confirmed_at": "2026-11-17 21:00:00+00:00",
-            "price": 1.1025358438491821
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-17 21:00:00+00:00",
-            "low": 1.1009578704833984,
-            "high": 1.101078987121582
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-17 22:00:00+00:00",
-            "low": 1.100594401359558,
-            "high": 1.1007153987884521
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-18 00:00:00+00:00",
-            "low": 1.0993843078613281,
-            "high": 1.0998680591583252
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-18 00:00:00+00:00",
-            "confirmed_at": "2026-11-18 03:00:00+00:00",
-            "price": 1.0984183549880981
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-18 06:00:00+00:00",
-            "low": 1.098659634590149,
-            "high": 1.0987803936004639
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-18 07:00:00+00:00",
-            "level": 1.0984183549880981
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-18 08:00:00+00:00",
-            "low": 1.098056435585022,
-            "high": 1.0981770753860474
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-18 12:00:00+00:00",
-            "low": 1.0969723463058472,
-            "high": 1.0973334312438965
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-18 12:00:00+00:00",
-            "confirmed_at": "2026-11-18 15:00:00+00:00",
-            "price": 1.0957703590393066
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-18 14:00:00+00:00",
-            "confirmed_at": "2026-11-18 17:00:00+00:00",
-            "price": 1.0984183549880981
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-18 18:00:00+00:00",
-            "low": 1.0970927476882935,
-            "high": 1.0978153944015503
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-18 16:00:00+00:00",
-            "confirmed_at": "2026-11-18 19:00:00+00:00",
-            "price": 1.0963709354400635
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-18 18:00:00+00:00",
-            "confirmed_at": "2026-11-18 21:00:00+00:00",
-            "price": 1.0982975959777832
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-19 03:00:00+00:00",
-            "level": 1.0963709354400635
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-19 03:00:00+00:00",
-            "low": 1.0963709354400635,
-            "high": 1.0970927476882935
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-19 05:00:00+00:00",
-            "low": 1.0963709354400635,
-            "high": 1.096611499786377
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-19 03:00:00+00:00",
-            "confirmed_at": "2026-11-19 06:00:00+00:00",
-            "price": 1.0958904027938843
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-19 07:00:00+00:00",
-            "level": 1.0982975959777832
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-19 07:00:00+00:00",
-            "low": 1.0969723463058472,
-            "high": 1.0972130298614502
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-19 08:00:00+00:00",
-            "low": 1.0972130298614502,
-            "high": 1.0982975959777832
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-19 09:00:00+00:00",
-            "low": 1.0989010334014893,
-            "high": 1.0992635488510132
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-19 10:00:00+00:00",
-            "low": 1.0991426706314087,
-            "high": 1.0995051860809326
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-19 10:00:00+00:00",
-            "confirmed_at": "2026-11-19 13:00:00+00:00",
-            "price": 1.1013215780258179
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-19 16:00:00+00:00",
-            "low": 1.098538875579834,
-            "high": 1.0992635488510132
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-19 22:00:00+00:00",
-            "low": 1.0973334312438965,
-            "high": 1.0976948738098145
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-19 22:00:00+00:00",
-            "confirmed_at": "2026-11-20 01:00:00+00:00",
-            "price": 1.0957703590393066
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-20 04:00:00+00:00",
-            "low": 1.0975743532180786,
-            "high": 1.0976948738098145
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-20 02:00:00+00:00",
-            "confirmed_at": "2026-11-20 05:00:00+00:00",
-            "price": 1.0964912176132202
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-20 07:00:00+00:00",
-            "low": 1.0984183549880981,
-            "high": 1.098659634590149
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-20 09:00:00+00:00",
-            "low": 1.098056435585022,
-            "high": 1.098659634590149
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-20 07:00:00+00:00",
-            "confirmed_at": "2026-11-20 10:00:00+00:00",
-            "price": 1.0992635488510132
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-20 10:00:00+00:00",
-            "level": 1.0964912176132202
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-20 13:00:00+00:00",
-            "level": 1.0992635488510132
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-20 13:00:00+00:00",
-            "low": 1.0968520641326904,
-            "high": 1.098659634590149
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-20 13:00:00+00:00",
-            "confirmed_at": "2026-11-20 16:00:00+00:00",
-            "price": 1.1002310514450073
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-20 18:00:00+00:00",
-            "low": 1.0975743532180786,
-            "high": 1.0982975959777832
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-20 22:00:00+00:00",
-            "low": 1.0973334312438965,
-            "high": 1.0974539518356323
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-23 00:00:00+00:00",
-            "low": 1.0972130298614502,
-            "high": 1.0975743532180786
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-20 21:00:00+00:00",
-            "confirmed_at": "2026-11-23 01:00:00+00:00",
-            "price": 1.0963709354400635
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-23 01:00:00+00:00",
-            "low": 1.0974539518356323,
-            "high": 1.0981770753860474
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-23 02:00:00+00:00",
-            "low": 1.0982975959777832,
-            "high": 1.0984183549880981
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-23 06:00:00+00:00",
-            "low": 1.098538875579834,
-            "high": 1.0997470617294312
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-23 07:00:00+00:00",
-            "low": 1.0997470617294312,
-            "high": 1.0999890565872192
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-23 09:00:00+00:00",
-            "low": 1.0991426706314087,
-            "high": 1.0999890565872192
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-23 07:00:00+00:00",
-            "confirmed_at": "2026-11-23 10:00:00+00:00",
-            "price": 1.1008366346359253
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-23 10:00:00+00:00",
-            "low": 1.0978153944015503,
-            "high": 1.0991426706314087
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-23 11:00:00+00:00",
-            "level": 1.0963709354400635
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-23 11:00:00+00:00",
-            "low": 1.0968520641326904,
-            "high": 1.0976948738098145
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-23 13:00:00+00:00",
-            "low": 1.095170259475708,
-            "high": 1.0961307287216187
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-23 16:00:00+00:00",
-            "low": 1.0903936624526978,
-            "high": 1.0930156707763672
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-23 17:00:00+00:00",
-            "low": 1.089561939239502,
-            "high": 1.089680790901184
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-23 17:00:00+00:00",
-            "confirmed_at": "2026-11-23 20:00:00+00:00",
-            "price": 1.0884946584701538
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-23 20:00:00+00:00",
-            "low": 1.089561939239502,
-            "high": 1.0901559591293335
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-24 00:00:00+00:00",
-            "low": 1.0906314849853516,
-            "high": 1.0907504558563232
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-24 01:00:00+00:00",
-            "confirmed_at": "2026-11-24 04:00:00+00:00",
-            "price": 1.0921800136566162
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-24 09:00:00+00:00",
-            "level": 1.0921800136566162
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-24 09:00:00+00:00",
-            "low": 1.0909883975982666,
-            "high": 1.0917030572891235
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-24 07:00:00+00:00",
-            "confirmed_at": "2026-11-24 10:00:00+00:00",
-            "price": 1.0899182558059692
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-24 10:00:00+00:00",
-            "low": 1.0921800136566162,
-            "high": 1.093135118484497
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-24 11:00:00+00:00",
-            "low": 1.0939722061157227,
-            "high": 1.0945708751678467
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-24 12:00:00+00:00",
-            "low": 1.0945708751678467,
-            "high": 1.0954102277755737
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-24 14:00:00+00:00",
-            "low": 1.096611499786377,
-            "high": 1.0968520641326904
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-24 14:00:00+00:00",
-            "confirmed_at": "2026-11-24 17:00:00+00:00",
-            "price": 1.0982975959777832
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-24 18:00:00+00:00",
-            "confirmed_at": "2026-11-24 21:00:00+00:00",
-            "price": 1.0978153944015503
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-25 03:00:00+00:00",
-            "low": 1.0957703590393066,
-            "high": 1.0958904027938843
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-25 04:00:00+00:00",
-            "low": 1.09505033493042,
-            "high": 1.0957703590393066
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-25 02:00:00+00:00",
-            "confirmed_at": "2026-11-25 05:00:00+00:00",
-            "price": 1.0969723463058472
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-25 06:00:00+00:00",
-            "low": 1.0943313837051392,
-            "high": 1.0946906805038452
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-11-25 16:00:00+00:00",
-            "level": 1.0969723463058472
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-25 17:00:00+00:00",
-            "low": 1.095170259475708,
-            "high": 1.0981770753860474
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-25 15:00:00+00:00",
-            "confirmed_at": "2026-11-25 18:00:00+00:00",
-            "price": 1.0937328338623047
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-25 18:00:00+00:00",
-            "low": 1.0981770753860474,
-            "high": 1.098538875579834
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-25 20:00:00+00:00",
-            "low": 1.0984183549880981,
-            "high": 1.098538875579834
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-25 18:00:00+00:00",
-            "confirmed_at": "2026-11-25 21:00:00+00:00",
-            "price": 1.0995051860809326
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-25 21:00:00+00:00",
-            "low": 1.0979359149932861,
-            "high": 1.0982975959777832
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-26 04:00:00+00:00",
-            "low": 1.0964912176132202,
-            "high": 1.0968520641326904
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-26 03:00:00+00:00",
-            "confirmed_at": "2026-11-26 06:00:00+00:00",
-            "price": 1.0960105657577515
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-26 07:00:00+00:00",
-            "low": 1.0964912176132202,
-            "high": 1.0967316627502441
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-26 08:00:00+00:00",
-            "low": 1.0968520641326904,
-            "high": 1.0972130298614502
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-26 09:00:00+00:00",
-            "confirmed_at": "2026-11-26 12:00:00+00:00",
-            "price": 1.0984183549880981
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-11-26 13:00:00+00:00",
-            "level": 1.0984183549880981
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-26 11:00:00+00:00",
-            "confirmed_at": "2026-11-26 14:00:00+00:00",
-            "price": 1.0970927476882935
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-26 16:00:00+00:00",
-            "low": 1.0978153944015503,
-            "high": 1.0979359149932861
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-26 14:00:00+00:00",
-            "confirmed_at": "2026-11-26 17:00:00+00:00",
-            "price": 1.0991426706314087
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-27 00:00:00+00:00",
-            "level": 1.0970927476882935
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-26 22:00:00+00:00",
-            "confirmed_at": "2026-11-27 01:00:00+00:00",
-            "price": 1.0976948738098145
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-11-27 02:00:00+00:00",
-            "level": 1.0976948738098145
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-27 02:00:00+00:00",
-            "low": 1.0973334312438965,
-            "high": 1.0974539518356323
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-27 00:00:00+00:00",
-            "confirmed_at": "2026-11-27 03:00:00+00:00",
-            "price": 1.0963709354400635
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-27 03:00:00+00:00",
-            "low": 1.0974539518356323,
-            "high": 1.0978153944015503
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-27 05:00:00+00:00",
-            "confirmed_at": "2026-11-27 08:00:00+00:00",
-            "price": 1.0987803936004639
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-27 09:00:00+00:00",
-            "low": 1.0969723463058472,
-            "high": 1.0973334312438965
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-11-27 13:00:00+00:00",
-            "level": 1.0963709354400635
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-27 14:00:00+00:00",
-            "low": 1.095650315284729,
-            "high": 1.0964912176132202
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-27 12:00:00+00:00",
-            "confirmed_at": "2026-11-27 15:00:00+00:00",
-            "price": 1.0973334312438965
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-27 16:00:00+00:00",
-            "low": 1.0943313837051392,
-            "high": 1.0948106050491333
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-30 01:00:00+00:00",
-            "low": 1.0927767753601074,
-            "high": 1.0938525199890137
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-30 02:00:00+00:00",
-            "low": 1.0922993421554565,
-            "high": 1.0927767753601074
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-30 02:00:00+00:00",
-            "confirmed_at": "2026-11-30 05:00:00+00:00",
-            "price": 1.0907504558563232
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-11-30 09:00:00+00:00",
-            "level": 1.0907504558563232
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-30 10:00:00+00:00",
-            "low": 1.0909883975982666,
-            "high": 1.0913456678390503
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-30 09:00:00+00:00",
-            "confirmed_at": "2026-11-30 12:00:00+00:00",
-            "price": 1.0930156707763672
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-30 14:00:00+00:00",
-            "low": 1.0897995233535767,
-            "high": 1.0901559591293335
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-30 16:00:00+00:00",
-            "low": 1.0882576704025269,
-            "high": 1.0887316465377808
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-11-30 19:00:00+00:00",
-            "low": 1.0877841711044312,
-            "high": 1.0889687538146973
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-11-30 21:00:00+00:00",
-            "low": 1.0887316465377808,
-            "high": 1.0889687538146973
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-11-30 20:00:00+00:00",
-            "confirmed_at": "2026-11-30 23:00:00+00:00",
-            "price": 1.0893245935440063
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-11-30 22:00:00+00:00",
-            "confirmed_at": "2026-12-01 01:00:00+00:00",
-            "price": 1.0883761644363403
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bullish",
-            "at": "2026-12-01 02:00:00+00:00",
-            "level": 1.0893245935440063
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-12-01 03:00:00+00:00",
-            "confirmed_at": "2026-12-01 06:00:00+00:00",
-            "price": 1.0900371074676514
-          },
-          {
-            "type": "BOS",
-            "direction": "bullish",
-            "at": "2026-12-01 07:00:00+00:00",
-            "level": 1.0900371074676514
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-12-01 08:00:00+00:00",
-            "low": 1.089680790901184,
-            "high": 1.0913456678390503
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-12-01 09:00:00+00:00",
-            "low": 1.0914647579193115,
-            "high": 1.0915838479995728
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-12-01 10:00:00+00:00",
-            "confirmed_at": "2026-12-01 13:00:00+00:00",
-            "price": 1.0927767753601074
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-01 13:00:00+00:00",
-            "low": 1.091226577758789,
-            "high": 1.091941475868225
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-01 14:00:00+00:00",
-            "low": 1.0899182558059692,
-            "high": 1.0911074876785278
-          },
-          {
-            "type": "CHoCH",
-            "direction": "bearish",
-            "at": "2026-12-01 15:00:00+00:00",
-            "level": 1.0883761644363403
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-01 15:00:00+00:00",
-            "low": 1.0887316465377808,
-            "high": 1.0897995233535767
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-01 16:00:00+00:00",
-            "low": 1.0877841711044312,
-            "high": 1.0887316465377808
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-12-01 15:00:00+00:00",
-            "confirmed_at": "2026-12-01 18:00:00+00:00",
-            "price": 1.0855406522750854
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-12-01 21:00:00+00:00",
-            "confirmed_at": "2026-12-02 00:00:00+00:00",
-            "price": 1.0857763290405273
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-12-02 01:00:00+00:00",
-            "level": 1.0857763290405273
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-12-02 05:00:00+00:00",
-            "low": 1.085894227027893,
-            "high": 1.086130142211914
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-12-02 07:00:00+00:00",
-            "confirmed_at": "2026-12-02 10:00:00+00:00",
-            "price": 1.0875475406646729
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-12-02 08:00:00+00:00",
-            "confirmed_at": "2026-12-02 11:00:00+00:00",
-            "price": 1.0856584310531616
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-12-02 13:00:00+00:00",
-            "level": 1.0856584310531616
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-02 17:00:00+00:00",
-            "low": 1.0847163200378418,
-            "high": 1.0850694179534912
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-12-02 16:00:00+00:00",
-            "confirmed_at": "2026-12-02 19:00:00+00:00",
-            "price": 1.0835410356521606
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-03 01:00:00+00:00",
-            "low": 1.0835410356521606,
-            "high": 1.0840108394622803
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-12-03 02:00:00+00:00",
-            "level": 1.0835410356521606
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-03 04:00:00+00:00",
-            "low": 1.0822510719299316,
-            "high": 1.0828369855880737
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-12-03 04:00:00+00:00",
-            "confirmed_at": "2026-12-03 07:00:00+00:00",
-            "price": 1.081548810005188
-          },
-          {
-            "type": "bullish_FVG",
-            "at": "2026-12-03 10:00:00+00:00",
-            "low": 1.0828369855880737,
-            "high": 1.0833063125610352
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-03 13:00:00+00:00",
-            "low": 1.0833063125610352,
-            "high": 1.0834236145019531
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-12-03 11:00:00+00:00",
-            "confirmed_at": "2026-12-03 14:00:00+00:00",
-            "price": 1.0842459201812744
-          },
-          {
-            "type": "bearish_FVG",
-            "at": "2026-12-03 14:00:00+00:00",
-            "low": 1.0821340084075928,
-            "high": 1.082602620124817
-          },
-          {
-            "type": "swing_low_confirmed",
-            "pivot_index": "2026-12-03 14:00:00+00:00",
-            "confirmed_at": "2026-12-03 17:00:00+00:00",
-            "price": 1.0810810327529907
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-12-03 16:00:00+00:00",
-            "confirmed_at": "2026-12-03 19:00:00+00:00",
-            "price": 1.0834236145019531
-          },
-          {
-            "type": "BOS",
-            "direction": "bearish",
-            "at": "2026-12-04 00:00:00+00:00",
-            "level": 1.0810810327529907
-          },
-          {
-            "type": "swing_high_confirmed",
-            "pivot_index": "2026-12-04 08:00:00+00:00",
-            "confirmed_at": "2026-12-04 11:00:00+00:00",
-            "price": 1.0818997621536255
-          }
-        ],
-        "pivot_left": 3,
-        "pivot_right": 3,
-        "non_repainting_note": "Swing points are timestamped at confirmation, not at the pivot candle."
+        "status": "unavailable",
+        "events": []
       },
       "data_sources": {
         "daily": "Yahoo Finance",
-        "hourly": "Yahoo Finance",
-        "hourly_status": "available"
+        "hourly": "multi-source",
+        "hourly_status": "unavailable"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "GBPUSD",
@@ -12091,13 +8377,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "AUDUSD",
@@ -16530,13 +12816,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "NZDUSD",
@@ -21125,13 +17411,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "USDJPY",
@@ -25138,13 +21424,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "USDCHF",
@@ -29235,13 +25521,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USDCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "USDCAD",
@@ -32168,13 +28454,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURGBP",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "EURGBP",
@@ -35533,13 +31819,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "EURJPY",
@@ -39570,13 +35856,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "EURCHF",
@@ -42323,13 +38609,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "EURCAD",
@@ -45741,13 +42027,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURAUD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "EURAUD",
@@ -49244,13 +45530,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "EURNZD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "EURNZD",
@@ -52933,13 +49219,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "GBPJPY",
@@ -56898,13 +53184,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "GBPCHF",
@@ -59908,13 +56194,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "GBPCAD",
@@ -63405,13 +59691,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPAUD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "GBPAUD",
@@ -67196,13 +63482,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "GBPNZD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "GBPNZD",
@@ -70601,13 +66887,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "AUDJPY",
@@ -74482,13 +70768,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDNZD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "AUDNZD",
@@ -77961,13 +74247,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "AUDCAD",
@@ -80564,13 +76850,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "AUDCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "AUDCHF",
@@ -83143,13 +79429,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "NZDJPY",
@@ -87018,13 +83304,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDCAD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "NZDCAD",
@@ -90581,13 +86867,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "NZDCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "NZDCHF",
@@ -93682,13 +89968,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CADJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "CADJPY",
@@ -97304,13 +93590,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CADCHF",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "CADCHF",
@@ -99623,13 +95909,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "CHFJPY",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "CHFJPY",
@@ -103473,13 +99759,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "XAUUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "XAUUSD",
@@ -106863,13 +103149,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 8.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 8.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "XAGUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "XAGUSD",
@@ -110157,13 +106443,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 8.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 8.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "WTI",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "WTI",
@@ -113439,13 +109725,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 8.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 8.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "BRENT",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "BRENT",
@@ -117087,13 +113373,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 8.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 8.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "BTCUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "BTCUSD",
@@ -121369,13 +117655,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "ETHUSD",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": "2026-12-04T13:00:00+00:00",
       "instrument": {
         "symbol": "ETHUSD",
@@ -125513,13 +121799,13 @@
         "hourly": "Yahoo Finance",
         "hourly_status": "available"
       },
-      "quote_age_minutes": 25.4,
-      "daily_context_age_hours": 13.4
+      "quote_age_minutes": 36.8,
+      "daily_context_age_hours": 13.6
     },
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRR",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRR",
@@ -125581,7 +121867,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "GOLD_18K_IRR",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "GOLD_18K_IRR",
@@ -125643,7 +121929,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USDT_IRR",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USDT_IRR",
@@ -125705,7 +121991,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRR_FREE",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRR_FREE",
@@ -125767,7 +122053,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "USD_IRT_FREE",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "USD_IRT_FREE",
@@ -125829,7 +122115,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "BTC_IRT",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "BTC_IRT",
@@ -125891,7 +122177,7 @@
     {
       "schema_version": "1.0.0",
       "symbol": "ETH_IRT",
-      "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
+      "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
       "quote_timestamp": null,
       "instrument": {
         "symbol": "ETH_IRT",

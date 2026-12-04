@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "498111457fc0e69050a1",
-  "analysis_cutoff_utc": "2026-12-04T13:25:24.679475+00:00",
-  "generated_at_utc": "2026-12-04T13:28:40.716000+00:00",
+  "run_id": "6974de68cd5c9503a457",
+  "analysis_cutoff_utc": "2026-12-04T13:36:50.697810+00:00",
+  "generated_at_utc": "2026-12-04T13:39:46.738943+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -236,8 +236,8 @@
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "8536e775450da389620eac387b4a28f1d495b1a498f962858575edd5e9c7635f",
-  "opportunities_json_sha256": "9cf76487a95884b38336a40e15ae9af40ec1ef9ea3d484dd91b4d99b967a41bb",
+  "report_sha256": "3c035b43fdbf10bcfbd8c734c3071da9c1ada1a6c3bd3b7af2b0cbf45e69b188",
+  "opportunities_json_sha256": "4ae922d4d8e40e75d34d581d9014a2abe4ab6da6dbae9c6dd837378c87ada030",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
