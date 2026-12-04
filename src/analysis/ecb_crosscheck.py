@@ -31,7 +31,9 @@ def build_ecb_fx_cross_checks(
     for symbol, primary in sorted(result_by_symbol.items()):
         if len(symbol) != 6 or symbol[:3] not in per_eur or symbol[3:] not in per_eur:
             continue
-        quote_reference = per_eur[symbol[:3]] / per_eur[symbol[3:]]
+        # ECB values are units of each currency per EUR. Convert to the pair's
+        # quote currency per base currency (for EURUSD, USD per EUR).
+        quote_reference = per_eur[symbol[3:]] / per_eur[symbol[:3]]
         primary_close = (primary.get("analysis") or {}).get("close")
         if not isinstance(primary_close, (int, float)) or float(primary_close) <= 0:
             continue
