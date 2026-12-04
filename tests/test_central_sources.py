@@ -117,6 +117,14 @@ class CentralSourceTests(unittest.TestCase):
 
 
 class MCPMarketDataTests(unittest.TestCase):
+    def test_exception_group_unwraps_nested_mcp_transport_error(self):
+        from src.data.mcp_sources import _exception_detail
+        error = ExceptionGroup(
+            "TaskGroup",
+            [ExceptionGroup("nested", [ConnectionError("transport closed")])],
+        )
+        self.assertEqual(_exception_detail(error), "ConnectionError: transport closed")
+
     def test_okx_mcp_parser_keeps_only_confirmed_valid_candles(self):
         from src.data.mcp_sources import normalize_okx_candles
         now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
