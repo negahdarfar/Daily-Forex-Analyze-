@@ -344,6 +344,8 @@ def rank_fx_pairs(
             missing.append("directional_currency_news")
         if components["expert_consensus"] is None:
             missing.append("independently_verified_expert_trade_history_missing_or_below_sample_threshold")
+            if publishers < int(policy.get("minimum_independent_expert_publishers", 2)):
+                missing.append("two_or_more_independent_named_forex_analysts")
         if pair_strength_score is None:
             missing.append("relative_currency_strength_pair_coverage_missing")
         if structure_score is None:
