@@ -185,7 +185,8 @@ class MarketDataSourceTests(unittest.TestCase):
         self.assertEqual(result["provider"], "Binance public API")
         self.assertEqual(result["close"], 91000)
         self.assertEqual(result["source_selection"], "freshest_available_timestamp")
-        self.assertEqual(len(result["sources_checked"]), 2)
+        self.assertIn("Yahoo Finance", result["sources_checked"])
+        self.assertIn("Binance public API", result["sources_checked"])
 
     def test_non_crypto_does_not_call_binance(self):
         yahoo = {"status": "available", "provider": "Yahoo Finance"}
