@@ -89,6 +89,7 @@ def _manifest_market_source_row(row: dict[str, Any]) -> dict[str, Any]:
         "provider_status": row.get("source_status", {}),
         "source_candidates": row.get("source_candidates"),
         "mcp_quote_proxy_crosscheck": row.get("mcp_quote_proxy_crosscheck"),
+        "mcp_status_detail": row.get("mcp_status_detail"),
     }
 
 
@@ -163,6 +164,7 @@ def main() -> None:
             "mcp_quote_proxy_crosscheck": _compact_mcp_quote_proxy(
                 fetched.get("mcp_quote_proxy_crosscheck")
             ),
+            "mcp_status_detail": fetched.get("mcp_status_detail"),
             "reason": fetched.get("reason", "—")
         }
         if fetched.get("status") == "available":
