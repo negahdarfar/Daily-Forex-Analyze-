@@ -1,13 +1,13 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "4da00b43d806dad31cc9",
-  "analysis_cutoff_utc": "2026-12-04T20:42:11.274275+00:00",
-  "generated_at_utc": "2026-12-04T20:44:59.315186+00:00",
+  "run_id": "facc216589f2eb99535b",
+  "analysis_cutoff_utc": "2026-12-04T22:42:28.055895+00:00",
+  "generated_at_utc": "2026-12-04T22:45:16.223131+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
     "settings.json": "0db3a17abb05eaf948426f8a351c334f8aa066958eb386fa86fc6e53c32c3b39",
-    "ranking.json": "d17adee153c5bec749dde43567ea501816843d1902b2666f39fb2e1a9beafb07",
+    "ranking.json": "9706087ece1c14973a295341c99a253cc9d2fad545b1276ffbd68bb972ad7da0",
     "risk.json": "7df2be1de64db1c114ef168c9e37bd0c20a766956d332e9ae9ac1f2bd8edefe4",
     "markets.json": "6755226abc6bd4fe3ec0991d0263f41c178b0a99b50d53118b699785a135efb0",
     "backtest.json": "ec9fb57c022f706586875643bd72ea70692732b1024cece8b6704df0badb3d00",
@@ -603,14 +603,14 @@
     "market_assets": 41,
     "available_assets": 34,
     "news_items": 61,
-    "analysis_candidates": 10,
+    "analysis_candidates": 9,
     "ranked_fx_pairs": 10,
     "verified_expert_symbols": 0
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "b1b463759992e36d77081eb168231da081efb92595e78b9086e59c7ca0142662",
-  "opportunities_json_sha256": "c634bc91b6a639b2895d731af1d28461fbc8d77ac5526cede8891f2008cca7f2",
+  "report_sha256": "1f2ab4e63aadcea247bea19426e97ab82162a3f2307efcd2e142d5c0cf69a2f0",
+  "opportunities_json_sha256": "1717ef12ff612ee6700aaf8ab1f10840c5c0b10bef61b9812d6fa1437c11a52c",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
