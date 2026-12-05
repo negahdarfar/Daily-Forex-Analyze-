@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "1.0.0",
-  "run_id": "facc216589f2eb99535b",
-  "analysis_cutoff_utc": "2026-12-04T22:42:28.055895+00:00",
-  "generated_at_utc": "2026-12-04T22:45:16.223131+00:00",
+  "run_id": "a5a34fec28f0252d51b5",
+  "analysis_cutoff_utc": "2026-12-05T07:18:43.253061+00:00",
+  "generated_at_utc": "2026-12-05T07:21:57.487814+00:00",
   "python_version": "3.11.18",
   "config_sha256": {
     "assets.json": "fbda9e3a1cd27dab26e37ca5e9822e6cbe03286933e771404248d7633443a2a2",
@@ -19,7 +19,7 @@
       "EURUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -33,7 +33,7 @@
       "GBPUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -47,7 +47,7 @@
       "AUDUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -61,7 +61,7 @@
       "NZDUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -75,7 +75,7 @@
       "USDJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -89,7 +89,7 @@
       "USDCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -103,7 +103,7 @@
       "USDCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -117,7 +117,7 @@
       "EURGBP": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -131,7 +131,7 @@
       "EURJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -145,7 +145,7 @@
       "EURCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -159,7 +159,7 @@
       "EURCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -173,7 +173,7 @@
       "EURAUD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -187,7 +187,7 @@
       "EURNZD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -201,7 +201,7 @@
       "GBPJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -215,7 +215,7 @@
       "GBPCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -229,7 +229,7 @@
       "GBPCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -243,7 +243,7 @@
       "GBPAUD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -257,7 +257,7 @@
       "GBPNZD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -271,7 +271,7 @@
       "AUDJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -285,7 +285,7 @@
       "AUDNZD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -299,7 +299,7 @@
       "AUDCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -313,7 +313,7 @@
       "AUDCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -327,7 +327,7 @@
       "NZDJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -341,7 +341,7 @@
       "NZDCAD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -355,7 +355,7 @@
       "NZDCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -369,7 +369,7 @@
       "CADJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -383,7 +383,7 @@
       "CADCHF": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -397,7 +397,7 @@
       "CHFJPY": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -411,7 +411,7 @@
       "XAUUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "market_timestamp": "2026-12-05T05:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -425,7 +425,7 @@
       "XAGUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "market_timestamp": "2026-12-05T05:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -439,7 +439,7 @@
       "WTI": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "market_timestamp": "2026-12-05T05:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -453,7 +453,7 @@
       "BRENT": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T05:00:00+00:00",
+        "market_timestamp": "2026-12-05T05:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance"
         ],
@@ -467,7 +467,7 @@
       "BTCUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance",
           "CohenD/fin-data-mcp",
@@ -486,7 +486,7 @@
           "market_quote_currency": "USDT",
           "quote_currency_proxy": true,
           "quote_proxy_note": "OKX USDT-quoted spot proxy; not an exact USD-quoted instrument.",
-          "difference_pct_vs_yahoo_usd": -3.05471,
+          "difference_pct_vs_yahoo_usd": 12.76704,
           "sources_checked": [
             "CohenD/fin-data-mcp",
             "OKX"
@@ -497,7 +497,7 @@
       "ETHUSD": {
         "provider": "Yahoo Finance",
         "status": "available",
-        "market_timestamp": "2026-12-04T00:00:00+00:00",
+        "market_timestamp": "2026-12-05T00:00:00+00:00",
         "sources_checked": [
           "Yahoo Finance",
           "CohenD/fin-data-mcp",
@@ -516,7 +516,7 @@
           "market_quote_currency": "USDT",
           "quote_currency_proxy": true,
           "quote_proxy_note": "OKX USDT-quoted spot proxy; not an exact USD-quoted instrument.",
-          "difference_pct_vs_yahoo_usd": -3.3238,
+          "difference_pct_vs_yahoo_usd": 10.2708,
           "sources_checked": [
             "CohenD/fin-data-mcp",
             "OKX"
@@ -609,8 +609,8 @@
   },
   "backtest_status": "awaiting_timestamped_signal_records",
   "paper_trading_status": "forward_paper_validation_not_yet_run",
-  "report_sha256": "1f2ab4e63aadcea247bea19426e97ab82162a3f2307efcd2e142d5c0cf69a2f0",
-  "opportunities_json_sha256": "1717ef12ff612ee6700aaf8ab1f10840c5c0b10bef61b9812d6fa1437c11a52c",
+  "report_sha256": "655793705c4470a752bfb91a9445e03a9b4eab890640b55f7f2f9f19d6871eb6",
+  "opportunities_json_sha256": "0767104c8ddf2c5d8be875300a1c30178ef2f3c0527f6d102c25dc9c694dee15",
   "secret_values_included": false,
   "reproducibility_note": "Captures config fingerprints, source timestamps/statuses and output hashes. Third-party market feeds can revise historical data; exact replay requires archived raw source payloads and terms permitting storage."
 }
