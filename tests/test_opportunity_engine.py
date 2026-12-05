@@ -6,6 +6,7 @@ import pandas as pd
 
 from src.analysis.opportunity_engine import resample_completed_4h, completed_hourly_candles, rank_opportunities, build_opportunity, calculate_net_rr, _weighted_score
 from src.analysis.laplace_tail import fit_laplace, laplace_upper_tail, estimate_terminal_target_probability
+from src.analysis.laplace_validation import non_overlapping_log_returns, evaluate_laplace_walk_forward
 
 
 class LaplaceTailTests(unittest.TestCase):
@@ -58,6 +59,37 @@ class LaplaceTailTests(unittest.TestCase):
             laplace_weight_pct=10.0,
         )
         self.assertEqual(score, 80.0)
+
+    def test_historical_four_hour_returns_are_non_overlapping_and_epoch_aligned(self):
+        index = pd.date_range("2026-01-01T00:00:00Z", periods=12, freq="h")
+        close = pd.Series(np.arange(100.0, 112.0), index=index)
+        returns = non_overlapping_log_returns(close, horizon_bars=4)
+        self.assertEqual(len(returns), 2)
+        self.assertEqual(list(returns.index), [
+            pd.Timestamp("2026-01-01T04:00:00Z"),
+            pd.Timestamp("2026-01-01T08:00:00Z"),
+        ])
+
+    def test_walk_forward_probability_evaluation_uses_prior_history_and_future_close(self):
+        index = pd.date_range("2026-01-01T00:00:00Z", periods=300, freq="h")
+        increments = 0.0004 * np.sin(np.arange(300) / 5.0) + 0.0001
+        close = pd.Series(100.0 * np.exp(np.cumsum(increments)), index=index)
+        positions = [120, 140, 160, 180, 200, 220, 240, 260]
+        signals = pd.DataFrame({
+            "signal_time": [index[pos] for pos in positions],
+            "entry": [close.iloc[pos] for pos in positions],
+            "target": [close.iloc[pos] * 1.001 for pos in positions],
+            "direction": ["bullish"] * len(positions),
+        })
+        result = evaluate_laplace_walk_forward(
+            signals, close, min_history=20, max_history=100, min_forecasts=5
+        )
+        self.assertEqual(result["status"], "evaluated")
+        self.assertEqual(result["forecast_count"], len(positions))
+        self.assertIn("brier_score", result["metrics"]["laplace"])
+        self.assertIn("brier_score", result["metrics"]["gaussian"])
+        self.assertIn("brier_score", result["metrics"]["empirical"])
+        self.assertTrue(all(row["history_count"] >= 20 for row in result["forecasts"]))
 
 
 class MultiTimeframeDataTests(unittest.TestCase):
@@ -192,6 +224,7 @@ class OpportunityRankingTests(unittest.TestCase):
             self.assertNotEqual(result["status"], "active")
             self.assertIn("instrument_specific_round_trip_cost_not_configured", result["missing_evidence"])
             self.assertEqual(result["laplace_terminal_target"]["metric"], "probability_4h_close_beyond_target")
+            self.assertEqual(result["laplace_terminal_target"]["sample_policy"], "consecutive_non_overlapping_4h_candles")
             self.assertFalse(result["laplace_terminal_target"]["calibrated"])
             self.assertTrue(result["laplace_terminal_target"]["use_in_ranking"])
             self.assertIn("laplace_probability", result["score_components"])

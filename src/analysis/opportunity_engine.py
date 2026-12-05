@@ -309,8 +309,10 @@ def build_opportunity(
     # Estimate a 4-hour terminal-close tail from completed hourly candles only.
     # This remains informational until separately calibrated; it never changes
     # the score, status, stop, target, or position size.
-    hourly_close = hourly["Close"].astype(float)
-    horizon_returns = np.log(hourly_close / hourly_close.shift(4)).replace([np.inf, -np.inf], np.nan).dropna()
+    four_hour_close = four["Close"].astype(float)
+    four_hour_returns = np.log(four_hour_close / four_hour_close.shift(1))
+    four_hour_gaps = four_hour_close.index.to_series().diff()
+    horizon_returns = four_hour_returns.loc[four_hour_gaps == pd.Timedelta(hours=4)].dropna()
     laplace = estimate_terminal_target_probability(
         horizon_returns.iloc[-500:], entry, target, direction, min_samples=100
     )
@@ -318,8 +320,9 @@ def build_opportunity(
         **laplace,
         "status": laplace["status"],
         "metric": "probability_4h_close_beyond_target",
-        "forecast_horizon_bars": 4,
-        "base_timeframe": "1h",
+        "forecast_horizon_bars": 1,
+        "base_timeframe": "4h",
+        "sample_policy": "consecutive_non_overlapping_4h_candles",
         "calibrated": False,
         "use_in_ranking": True,
         "ranking_weight_pct": float(settings.get("ranking", {}).get("laplace_probability_weight", 10.0)),
